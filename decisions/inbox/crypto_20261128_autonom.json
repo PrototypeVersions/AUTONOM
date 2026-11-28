@@ -1,0 +1,20 @@
+{
+  "id": "crypto_20261128_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-11-28T22:30:56.273Z",
+  "thesis": "Strategy v1 (2026-11-11). HOLD $1,000 cash; reassess next completed UTC Coinbase bar, multiweek allocation horizon. Collector Nov 28 10:29 UTC: Nov 27 completed BTC close $59,858.49 versus SMA20 $65,149.838 (8.12% below), down from $69,327.3735 five days earlier. Five-day return -2.132858%, versus +0.68164% Nov 26. Prior two-bar stabilization test failed on momentum despite close above $59,740.87. Investing.com Nov 28 updated 12:52 PM reports BTC near $59,500, a current snapshot not a completed Coinbase candle. Crypto Briefing via TradingView and Farside-derived reporting indicate $389m Friday ETF outflows, eighth negative session, though preliminary reports differ; CoinDesk Nov 26 reported $5.39bn month-to-date through Nov 25. Demand proxy remains weak, not causal proof. A 5-15% BTC starter would reduce missed-rebound risk, and narrowing SMA gap is encouraging, but renewed negative momentum and persistent outflows favor cash. Reconsider $50-150 BTC if completed five-day returns turn positive with several stabilizing closes above $59,740.87 and demand improves, or BTC regains SMA20 with improving momentum. ETH adoption and SOL activity and LINK oracle adoption are plausible distinct theses, but no verified fresh token-value catalyst supports preference over BTC/cash after costs; SOL and LINK rose on Nov 27 while ETH fell, not sufficient evidence alone. ADA lacks corroborated catalyst; other eligible coins lack collector marks. No holdings to sell or reassess. State and ledger confirm 22 accepted HOLDs through Nov 27, no positions, pending orders or fills; today's inbox absent. Nov 27 common mark $1,000 versus BTC $787.93, $212.07 lead from cash exposure, not validated forecasting skill. Prior month null; no review due. No strategy revision.",
+  "risk_notes": "Cash risks missing a sharp rebound; falling SMA is lagging and ETF estimates may be revised. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap; estimated 0.10% fee and 0.05% slippage (~$0.15 one way), plus exit costs. Engine alone handles prospective intake and fills. Paper only; no other portfolio activity.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+    "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+    "https://www.tradingview.com/news/cryptobriefing%3A34bd919ba094b%3A0-blackrock-leads-389m-bitcoin-etf-exodus-as-november-outflows-hit-a-record/",
+    "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
+    "https://blockchainreporter.net/crypto-etf-flows/"
+  ]
+}
