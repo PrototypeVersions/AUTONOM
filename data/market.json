@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T10:26:08.792198+00:00",
+  "as_of": "2026-11-29T22:31:03.887137+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -109,8 +109,8 @@
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-11-28T00:00:00+00:00",
         "trend": {
-          "sma_20": 64377.9265,
-          "sma_20_five_days_earlier": 68520.0345,
+          "sma_20": 64171.684,
+          "sma_20_five_days_earlier": 68313.4615,
           "return_5d": -0.0306279
         }
       },

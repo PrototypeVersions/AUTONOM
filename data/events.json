@@ -883,5 +883,28 @@
     "risk_notes": "Cash risks missing a sharp rebound; falling SMA is lagging and ETF estimates may be revised. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap; estimated 0.10% fee and 0.05% slippage (~$0.15 one way), plus exit costs. Engine alone handles prospective intake and fills. Paper only; no other portfolio activity.",
     "title": "HOLD / no trade",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "decision",
+    "at": "2026-11-29T22:31:03.887137+00:00",
+    "id": "crypto_20261129_autonom",
+    "portfolio": "crypto",
+    "action": "HOLD",
+    "symbol": "",
+    "amount_usd": 0.0,
+    "decision_at_utc": "2026-11-29T22:30:55.090000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash; reassess next completed UTC Coinbase candle, with multiweek entry horizon. Nov 28 completed BTC/USD close $59,315.85 versus SMA20 $64,377.9265 (7.86% below), down from $68,520.0345 five days earlier; five-day return -3.06279%, worse than -2.13% yesterday. The narrowing SMA gap is partly due to the falling average, not a price recovery: close fell from $59,858.49 and breached the prior $59,740.87 stabilization reference. Nov 29 Decrypt reports $389m Friday ETF outflows, eighth consecutive negative session, and about $5.5bn month-to-date; totals differ across trackers and are not causal proof. Nov 29 11:50 UTC crypto.news reports BTC near $58,500 while 2:13pm ET 24/7 Wall St reports around $60,570; separate intraday snapshots, not completed Coinbase bars. A 5–15% BTC starter could capture a rebound and reduce benchmark exposure mismatch, but worsening completed momentum and weak demand favor cash today. Reconsider $50–150 BTC if several completed closes recover above $59,740.87 with positive five-day momentum and improving demand, or regain SMA20 with improving momentum. ETH network adoption, SOL activity and LINK oracle usage are plausible distinct theses but no verified fresh token-value catalyst sufficient to prefer them after costs; ETH $1,645.85, SOL $70.48, LINK $9.037 and ADA $0.14561 all closed below their Nov 28 opens. Other eligible coins lack current collector marks. No holdings to reassess or sell. State and event ledger confirm 23 accepted HOLDs through Nov 28, no fills or pending orders; today's inbox absent. Nov 28 common mark $1,000 versus BTC $780.79, lead $219.21 from cash exposure rather than demonstrated forecasting skill. Prior month null; no review due. No strategy revision.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+      "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"
+    ],
+    "risk_notes": "Cash risks missing a sharp rebound; trend indicators lag and ETF estimates differ by tracker. HOLD costs zero; hypothetical $100 starter is above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% slippage (~$0.15 one way), plus exit costs. Engine alone handles prospective intake and fills. Paper only; no other portfolio activity.",
+    "title": "HOLD / no trade",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
