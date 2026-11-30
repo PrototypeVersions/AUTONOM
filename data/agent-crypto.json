@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T11:38:18.294342+00:00",
+  "as_of": "2026-11-30T22:29:04.130783+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -297,6 +297,29 @@
         "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"
       ],
       "risk_notes": "Cash risks missing a sharp rebound; trend indicators lag and ETF estimates differ by tracker. HOLD costs zero; hypothetical $100 starter is above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% slippage (~$0.15 one way), plus exit costs. Engine alone handles prospective intake and fills. Paper only; no other portfolio activity.",
+      "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-11-30T22:29:04.130783+00:00",
+      "id": "crypto_20261130_autonom",
+      "portfolio": "crypto",
+      "action": "HOLD",
+      "symbol": "",
+      "amount_usd": 0.0,
+      "decision_at_utc": "2026-11-30T22:28:42.513000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (2026-11-11). HOLD $1,000 cash; reassess after next completed UTC Coinbase candle, with multiweek entry horizon. Collector Nov 30 11:38 UTC: Nov 29 completed BTC/USD close $59,938.80, up 1.05% from Nov 28, versus SMA20 $63,611.9025 (5.77% below), down from $67,485.6625 five days earlier. Five-day return +0.331314%, improved from -3.06% Nov 28. One completed recovery above $59,740.87 is encouraging but not sustained; the average remains sharply declining. CoinDesk Nov 30 7:37am EST reported BTC around $59,000 after dipping toward $58,300 and November ETF net withdrawals on track to exceed $5.7bn per SoSoValue; these are intraday observations and provisional fund-flow estimates, not completed Coinbase prices or causal proof. CoinDesk also reports Strategy's scheduled MSCI index removal, which could distort its equity valuation as a capitulation proxy; equity selling is not necessarily BTC selling. A $50–150 BTC starter could capture a rebound, but one positive momentum reading and continued weak demand favor cash today. Reconsider if two further completed closes hold above $59,740.87 with positive five-day returns and improving demand, or BTC regains SMA20 with improving momentum. ETH $1,654.50, SOL $71.31, LINK $9.144 and ADA $0.14425 have completed Nov 29 marks. ETH adoption, SOL activity and LINK oracle adoption are plausible distinct theses but no verified fresh token-value catalyst justifies preferring them after costs; ADA lacks corroborated catalyst and remaining eligible coins lack current collector marks. State and event ledger confirm 24 accepted HOLDs through Nov 29, no positions, pending orders or fills; matching inbox absent. Nov 29 common mark $1,000 versus BTC $788.99 (baseline Nov 5 $75,969.06), advantage $211.01 due to cash exposure, not established signal skill. Prior month null; November inception period is still incomplete and review is due next eligible run. No strategy revision.",
+      "sources": [
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/crypto.md",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+        "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
+      ],
+      "risk_notes": "Cash risks missing a sharp recovery. No positions to reassess or sell. HOLD costs zero; future $100 starter is 10% of current equity, above $10 minimum and below 35% cap, with modeled 0.10% fee and 0.05% adverse slippage per fill (~$0.15 on $100). No current executable quote or independently verified on-chain signal used. Collector alone determines prospective intake and fills. Paper spot only; no real funds, leverage, shorts, derivatives or other portfolio changes.",
       "title": "HOLD / no trade",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
