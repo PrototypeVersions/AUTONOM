@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T19:20:29.548068+00:00",
+  "as_of": "2026-12-01T22:28:54.613646+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -297,6 +297,29 @@
         "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
       ],
       "risk_notes": "Cash risks missing a sharp recovery. No positions to reassess or sell. HOLD costs zero; future $100 starter is 10% of current equity, above $10 minimum and below 35% cap, with modeled 0.10% fee and 0.05% adverse slippage per fill (~$0.15 on $100). No current executable quote or independently verified on-chain signal used. Collector alone determines prospective intake and fills. Paper spot only; no real funds, leverage, shorts, derivatives or other portfolio changes.",
+      "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-01T22:28:54.613646+00:00",
+      "id": "crypto_20261201_autonom",
+      "portfolio": "crypto",
+      "action": "HOLD",
+      "symbol": "",
+      "amount_usd": 0.0,
+      "decision_at_utc": "2026-12-01T22:28:37.161000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (2026-11-11). HOLD $1,000 cash; review next completed UTC Coinbase candle with multiweek allocation horizon. Collector Dec 1 19:20 UTC: Nov 30 BTC close $59,539.50, 5.04% below SMA20 $62,697.7415, down from $66,500.1425 five days earlier; five-day return -1.397749%, reversing Nov 29 +0.33%. Close fell below $59,740.87 stabilization reference. Dec 1 CoinDesk 7:25am EST reported BTC near $61,100 after overnight low near $57,800; intraday only, not completed candle. CoinDesk and The Block report $423.5m Monday ETF withdrawals and roughly $6.2bn November outflows (tracker estimates, not causal proof). CoinDesk also reports weakening corporate accumulation. A $50–150 BTC starter could capture a rebound but renewed negative completed momentum and weak spot demand favor cash today. Reconsider if two completed closes above $59,740.87 sustain positive five-day momentum and demand improves, or completed price regains SMA20 with improving momentum. ETH $1,663.50, SOL $72.48, LINK $9.198, ADA $0.14714 completed Nov 30 closes rose from opens; ETH settlement adoption, SOL activity and LINK oracle adoption are plausible distinct theses but no verified new token-value catalyst sufficient to prefer them after costs; ADA likewise lacks evidence. Other eligible coins lack current collector marks. No holdings to reassess or sell. November partial inception review Nov 5–30 saved to lessons: 26 common marks, $1,000 vs $783.733536 BTC, 25 accepted HOLDs, zero fills, 100% mean cash exposure. $216.27 lead reflects exposure, not validated skill. No strategy revision warranted.",
+      "sources": [
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+        "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+      ],
+      "risk_notes": "Cash risks missing a sharp recovery. Trend lags; ETF flows are imperfect demand proxies. State confirms $1,000 available, no positions or pending orders; ledger confirms 25 HOLDs and no fills; today's inbox absent. HOLD costs zero. Hypothetical $100 starter exceeds $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% slippage (~$0.15 one way), plus exit costs. Paper spot only; collector handles prospective intake and fills.",
       "title": "HOLD / no trade",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
