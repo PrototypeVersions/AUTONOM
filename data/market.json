@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T04:33:53.816711+00:00",
+  "as_of": "2026-12-01T11:05:40.791201+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -104,19 +104,19 @@
       },
       "BTC": {
         "date": "2026-11-30",
-        "open": 59938.79,
+        "open": 59936.62,
         "close": 59539.5,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-11-30T00:00:00+00:00",
         "trend": {
-          "sma_20": 62903.984,
-          "sma_20_five_days_earlier": 66706.385,
+          "sma_20": 62697.7415,
+          "sma_20_five_days_earlier": 66500.1425,
           "return_5d": -0.01397749
         }
       },
       "ETH": {
         "date": "2026-11-30",
-        "open": 1654.54,
+        "open": 1654.08,
         "close": 1663.5,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-11-30T00:00:00+00:00"
