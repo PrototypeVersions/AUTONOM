@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T00:05:38.640946+00:00",
+  "as_of": "2026-12-01T03:21:56.711116+00:00",
   "items": {
     "stocks": [
       {
@@ -13,14 +13,14 @@
         "published": "Fri, 27 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "Job Market’s Effect on the Economy - U.S. Bank",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGNEeGZ1Y3pqbjJEdDBQYk8wZVJDb0twSUFQc055SmN3TXIxMGFSTk5hZXRKT1dZUGxGMzdPajFIcmcwc3FSZkROdEdjQ19KQl9pMjR3WHhDR3ppMHB0ZS1kMC0tUmY1ZUk5bHJ1YkRmYlc4ZFNSWkg0bG9FWGo3cTNnazJGbUtmZFZNdnpCcjY3cnB6MTdnMmVFYzhaS2NFN3R5N0F0ek5aX1hF?oc=5",
+        "published": "Tue, 10 Nov 2026 08:00:00 GMT"
+      },
+      {
         "title": "Are US Stock Market Valuations Outpacing Fundamentals? - Goldman Sachs",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVm1LUGF1eHpVcVlORmRMWHlrS0x4My1FQ2lldWdQUHlxMXFTMkRSQlJUVzA5UDROeDdfNkpIVENuUUxGeFVSdlhnMHFBOVU4T0YzUnNNeC1HQ1lWaFdGZzJsemRMREdRR1Uzc0RrUnFTbWo1SnE1RDhGdVZnX0RZdG50XzVadGhZVkhZOTBCcWtURVpmNGpWV3VrSk96NnIyYkE?oc=5",
         "published": "Fri, 10 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Q4 2026 investment outlook: Strong earnings meet higher rates, midterms and energy risk - U.S. Bank",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHd4RWhId2p6U0diY2tMUDRWV0NOOTJsTGdudzI3UU1qLS1pbWhvTGVScW85aHNQc1JrTFZxUUU0d3hSWlQ0djRJQWFpT1MxWFhFcTc3RzVoUjhpS3ZfMDZ6STdia1NFZ21WdFlOX3JWQXZCUFNHdTdPVEs5YzdwX1hyalBNY3F0VHgwcDRzNA?oc=5",
-        "published": "Thu, 01 Oct 2026 07:00:00 GMT"
       },
       {
         "title": "Can the stock market keep reaching all-time highs? - Fidelity Investments",
@@ -38,9 +38,9 @@
         "published": "Fri, 10 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "Stocks are booming despite the Iran war, inflation and the country's dour mood. Here's why. - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQWnI0bTNUbkE1dnZ4eURMSUJGTmc0ZEFqa2lzTHpaMlk3dVpubHB3aURJcFhrejN5REdvQWlyV25ab1JveXNCbExQaUtDSU5FVkRWMVRSdmRCTzlJaERfTldDQ0lfZzctNEpzcGtEWEEzNGY4WDhEcjlYMTd5dw?oc=5",
-        "published": "Thu, 28 May 2026 07:00:00 GMT"
+        "title": "The bond market is signaling trouble ahead. This is why you should pay attention - NPR",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYVU5NU1oMWNLU0YtVDgtUU41QjBOYjdISkZvSnlFU0dZVGdmZXJXT25DWXlXMHdGMVpIUldKZld0TXVzS1dyS2RibV9yTjdfWEFVZHpJaWxOdmxfOFBRS01BWVRucnBVeVEtaDBjWTN4Qm9ZR095M0t3cWdPTC1mMS00Y2FVN0VXOU9v?oc=5",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
@@ -48,6 +48,11 @@
         "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Motley Fool",
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM1Vma3MzdjR5NEI0MHJLZkE4bVhpYWNzbWx2bE5lMThEeHNza3k1OHkyY2o4MGZrRDExYkgwcENHZV82UmJ6eVREM2xQaFhtMmg2NzA4ZldkdmlVQlBrWlBzdk8weUktX0MxcE1RT01fTXRlYzR3RGl2MGlDY0NOQTlpeUhpT0hhUUNncmZaYUlJSFFZQWFla0U1V1lQZHByTlUwTFRTNTA0LVZlUC1IanZWWHkzMWpoazEtU29KVjRmcjFGa1djMEM5MEViZWxsSHRKNGFHaEFva2hTaDlDUnVEdVVIVWZ5SXF5UFZqRjRwaGxVeUFXNEVvSU1ZY2w0dFhrd3FKR19qTHBFQlU4eVRmN2VCbW52dFNYOGNUajVoZDBVMkE?oc=5",
         "published": "Mon, 30 Nov 2026 22:17:33 GMT"
+      },
+      {
+        "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1MRlJoMG0tNTFjZ0lBUkVzRzBQOU9wU1gtVHJ6ZlhyaWJjZk9ZaEdrR09VQTFOXzVzZ09yTGJ5Z1dxNHZfT0s4YUJsbTl4UVg5c2FDOUpkWlY5OGY5MmlDRVAwTE1xUVBnTlMxcUx1UXlYVExPX3U5NlR2TnBUM1JubHhlWDJSLVhsUVdibktNeHlUNzhVa0JLd2NtaUliVWNzNk5PbGlPWW8?oc=5",
+        "published": "Tue, 01 Dec 2026 01:49:37 GMT"
       },
       {
         "title": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
@@ -60,14 +65,9 @@
         "published": "Mon, 30 Nov 2026 19:07:07 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkk4aGE0a2VBOEljbzJvM0laU2I1NjZQTk0yc2NoTEF0S0FRWXBmU3lleUpOWEJiLXA4RVBGMFJSajRnZUZIbkwzLUxvRXl3Z3V1dXprSUgyM29Oa1kxQ1U1eFpNNEFEUmt3ZGJEa2p2Z1JFcEwzTkI4QUs5cWZkdUxsaDZPc2wzMVoxT3k5eW9YdG4tdGZHaVdzNGktS3dhcFFYb0ZpQVk3YWU2TWdFQWpuS0VJZmxsc1RRMjlBRzNtaEk?oc=5",
-        "published": "Mon, 30 Nov 2026 19:01:07 GMT"
-      },
-      {
         "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk",
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
-        "published": "Mon, 30 Nov 2026 20:38:01 GMT"
+        "published": "Mon, 30 Nov 2026 21:07:04 GMT"
       },
       {
         "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -75,14 +75,14 @@
         "published": "Mon, 30 Nov 2026 22:45:20 GMT"
       },
       {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP attempt to stabilize as recovery remains fragile - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQjRDY1NtQmdTNTRkdTV1djZxdUMwc0xMbXdfZThVcTVuOWc3S3AyNmZVVkFvOFA4RFNkLWtQaGhpWk8tVFo5a2QybXRpQkxzNGdpOUJodFRRTXVPdTFHUjZEZUZvZG5aNTRjbHFXQ25UaUp1UWlxQnNoQnFlZkVndHhmU0NyN0wtV1I3R3g2QjJVX2lUY1p6SXluWWtIWnBvMVotaDBvM0hRMEFTOUVBX296UEtEZ2ZUU2duWjZpZzN0VVcxUDZpUVVMUkg3OHhFVmEtbmFYRzZIemRleFo0b3U4VlVzT2hYazQ5bXVPVFhJTmRMYWJrM3UzZGlhX2lm?oc=5",
-        "published": "Mon, 30 Nov 2026 03:47:49 GMT"
-      },
-      {
         "title": "Crypto Market Today, Nov. 25: Bitcoin, Ethereum, and Solana as Short Liquidations Fuel Fragile Rebound - Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUJPRkhPQ09wcEFCcjEwTTkyV05Rcmk4aV9uZF9HcFpORjRXQzhJQm51ckk3T1NBYlNneE9xeC1aTTdiX1JwTkhSRTU3Smt2ZDhmVWRZTkxHRUxDWUwtV2dNNmxHckhqLXVVeXNwUGNhdHYxNnRKNTF2UmcxdzNqa1dJa3BoTG5rcW5XV1BrOHJ3YTBYN3c?oc=5",
         "published": "Wed, 25 Nov 2026 22:26:19 GMT"
+      },
+      {
+        "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU3pBdGY0NWJMSWFUTFRDUGx3RklNQlNENWdlQjBiNG9meUo5andqSHFER0lkNlhEaFVwOXpLYWZseVJ1YVZsU2Q4RzBWT1RoeUhTM19YaFljM2ZHcm5yMHYxTlc?oc=5",
+        "published": "Fri, 27 Nov 2026 21:05:00 GMT"
       }
     ]
   }
