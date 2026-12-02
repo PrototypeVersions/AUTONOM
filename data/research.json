@@ -1,11 +1,21 @@
 {
-  "as_of": "2026-12-02T11:27:21.022009+00:00",
+  "as_of": "2026-12-02T12:20:15.959860+00:00",
   "items": {
     "stocks": [
       {
-        "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXJSam1KZ1d3Z2dsQlhYa19WRE9PWURGWEg4TDhsUXc4dmRmYzRPUTd1ZXZ6ZFA4dWVpMWxqSnBIOGZuRjVmOGY0VVk5a0xjVkgyVkRwWUtxbkdLRWhMTksxNW40VUp5aHdmNVlDN0hUWEFrQnJrRXZNSHVLazAzQTlmT0JqTmIzTndlNXhUYXJSSzFKZHZKQUFtU1FsNDBqYWZqMzQzVHEwUTNuOWc?oc=5",
-        "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+        "title": "Has the market selloff gone too far? - Invesco",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2h6STdSdVJ6Y0ZOaENNUFdNa1p5OUdBX0FyYWdSVGVmQ3Y5MTBYMFhCNmRnQzZxX1U4YXQtM1ZyS3lIeGZYYW1FY3ZhLWpuV0pnWEI4RlgwRDYtNzA0Wi1TZDY3OXF3cjJ0RFY4MEtCLWNETDNpQ3ZmWExIUW9zVHVjNmNsMlRiUU5Hanpn?oc=5",
+        "published": "Mon, 30 Nov 2026 14:10:18 GMT"
+      },
+      {
+        "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0JxSVl5X3RVXzZGTDhJVEN0Tmh6VHF2T0NWQnlUb0EybU9WQlhfSHEyMjNNdEhGS1FrN1hLSW1NczJWZWthUFhLN3pqRTVsTjUzWXFWZVBfS0x1Rm91UUpPM2k0eXV2NDZnQzYxcjFYTVU3SE9WT1gyOUFwRFItQ1RtbHl5ZjI0WXE1VHNiU1Q?oc=5",
+        "published": "Mon, 30 Nov 2026 09:42:40 GMT"
+      },
+      {
+        "title": "Weekly market wrap - Edward Jones",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
+        "published": "Fri, 27 Nov 2026 08:00:00 GMT"
       },
       {
         "title": "Boom or Bubble? Understanding AI and the U.S. Economy - Council on Foreign Relations",
@@ -18,29 +28,19 @@
         "published": "Wed, 18 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "UBS sees S&P 500 at 8,200 by end-2027 on earnings strength, resilient economy - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0lINnoxcGVVcHJmRzZnclQtZ2VMaXE0d1ltZjVGUDRtMnhfMUNzRWdVNDNoallwTjM1Sm1qUHVCblJFV2dpQkNPRFV0QnlNYnN1S2N6ckQ0SnNxNmY1bmU2N015SWF3ekpPUkU1dmx0cGhhd1kwQ2VYTEprYUxTbkVSZFNSMnJ6bjEwTE1BZXM5TWJablh5Rk5ua3ZTdGQ1amZUV3dyRDJIOGozYVA2STcyWQ?oc=5",
-        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        "title": "What to Look Out for in Economic Data This Week (November 30-December 4) - Kiplinger",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
+        "published": "Fri, 27 Nov 2026 18:20:40 GMT"
       },
       {
-        "title": "U.S. Earnings Are Exceptional. Stocks Are Playing Catch-Up - J.P. Morgan",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhLYk9NYm10UElPSUlfcEdVMzNGNTRIMmc2ZFVnMjI2UHI0ZjJoSm5EbWZ2VERpZm9Sajh1d2JSVTBFbVRXX3YyQjRYR21uQm8ta1VsdVoxN2g1Z2JkWDNlZF9Zekt1UFdudENKNVl3ZkEyZTJFRk9vM3M0RnptVmp5dmVGOHc5d3VmcnRSdkQtaTI1c0NYRmVyWWlnZUtYcmNMMzBqejBrUVR2NnVCSVI3ZkNxUGU3TEYzRHJCMkFxRzY4elEyUGJfSUJ5N0E?oc=5",
-        "published": "Fri, 28 Aug 2026 07:00:00 GMT"
+        "title": "Why Are Stocks at Record Highs with no Iran Resolution? - J.P. Morgan",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ3o0YTF6TDN4XzFLLXRCOFFJelJRWjBiY1dRV0hiZXI3NUdnVm5zcVRibDNrODd2UjFLTDhieExrVFZaUE1rUWdYZlZjVU1wbW40ZENodDQ2cGtkNkVZZ3Y0VGptRXlJOW9zWW5RcVFfNDN1SmlpZ2hfTFVDUmh5RmJ2MUN1a2pSdHVmanZLaHVuQ3BQQzB0eVZyMkZlWEx1UE5GY3h5bkdDV2U3SzFhS1hPTEh6OVJhTXQ4TU9hbURLTHR4blJ6YXFUYi02Zw?oc=5",
+        "published": "Fri, 24 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "The AI boom’s critical next phase - Vanguard Research",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWldOczVMaE9DS2M5YnY5RExZVzA1aXliNl80dXVINWRKZTBqWFZITzZEMXhNYUJOVG5pTVJDdXlmdFo5d29UcUZwOWxER3oxVFZRWGlqR3ZPYmd2YVp3RjZSTi1FTkhQTXFFanhjeW5RTXU4WW9MQWdJVHdvZ0NKNUhxYlBkSEx5TlItR1owd0Q1WHFxMDlQYktBQ3p1ZEhDVlpqdA?oc=5",
-        "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "The equity cushion: Why US debt hasn't shaken markets - LSEG",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS2xWMG9ONXRlSmZCZHJ5MGJPUnNfQVBYYkF1YllFZ1FxSUlSNDV5MC1BaVhVQUxLenB0TXcxUUV1SW14ZHFQNG1HU3gwMWdTMzdLTGtJaFdTY3ZwVjAtaDlfUkVzcWVxcE9vcEpRdk9jUmIwcG9tM3V3Q3FwVjVCX0VxUjBXa2JBQzgzdTV1OFk3aE5OQ19UWWRlSFZ1Zw?oc=5",
-        "published": "Wed, 11 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Equity Outlook 4Q 2026: Rising Rates Shift the Balance of Risks - Neuberger Berman",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEd5YVZDUXAyeVlxdThuYXU1WjhFTVJPZVBpUEluVUsydlNHbEVWOTk1cnpsRmN4UTF6bDE0b3pPb1hBbEppOGFpNG1kaVVoclR3OVhZOVdtdUJPWk1zQlNwQTZBRGlKaVVjY1VjUEp1OU4tcjg4aWRFREZ3MjNIMXptX0lZVHhJVVp1b1h0cEJnbm9l?oc=5",
-        "published": "Tue, 13 Oct 2026 07:00:00 GMT"
+        "title": "Are US Stock Market Valuations Outpacing Fundamentals? - Goldman Sachs",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVm1LUGF1eHpVcVlORmRMWHlrS0x4My1FQ2lldWdQUHlxMXFTMkRSQlJUVzA5UDROeDdfNkpIVENuUUxGeFVSdlhnMHFBOVU4T0YzUnNNeC1HQ1lWaFdGZzJsemRMREdRR1Uzc0RrUnFTbWo1SnE1RDhGdVZnX0RZdG50XzVadGhZVkhZOTBCcWtURVpmNGpWV3VrSk96NnIyYkE?oc=5",
+        "published": "Fri, 10 Jul 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
@@ -56,8 +56,8 @@
       },
       {
         "title": "Crypto Today: Bitcoin, Ethereum, XRP sustain mild gains despite ETF outflows - www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFBpUUVxM1N3WkpHdnYwREtJcFNVVUE1TTVhSjZVdzRxZzBLY2pVWTY4LW5iYzhsUUt2eTlhU1ZJSzJTcThkQnZPdzBOMkFJaW5jajNVbzNuRjExS211djN6b0V4QkxzVlZmTjlGM3VhOFFjeW43Z3dpQzJMV2dIaHJ5ZmlOenE0bWJId3QteXlqMjJCMjc2Q3puSEJNTFhhOHRyNHRZVF9Fak4xNE14OUJqUDR6ODZkTTM4MVU2TllkNjZrWjItanZLMTlWOHBmTUQtNTZZRXlxZw?oc=5",
-        "published": "Wed, 02 Dec 2026 11:13:10 GMT"
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS3ZkWDBCc2hIbVBsTEVsNV9LbkFvMjFHWlh5R0hFQ2pIRDdSaXV3bVhjWmRjbnQ0ZmhleEhENDBTVjJaVnpkMWhpckxaTGs4NGdDWEIzYXJDOWpLVGVBR0RXa1RKVHNSMVFzSDhfOG1vSTBST1E0SmxQZTJxaElVeUVpVDBlUWxTWGV5YWh3TnoyUFRETzlnYnVwcmlUQzN4Wl9lYl9WalRIV0Z4S0puRXZuZ2ZpbnQxdEhmdm5RUmg0b3RVZXF2ZC1xakhIQjk2WDZLRTRR?oc=5",
+        "published": "Wed, 02 Dec 2026 11:29:16 GMT"
       },
       {
         "title": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev - Benzinga",
