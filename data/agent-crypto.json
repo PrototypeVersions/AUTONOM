@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:22:18.978149+00:00",
+  "as_of": "2026-12-02T22:33:03.682797+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -297,6 +297,29 @@
         "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
       ],
       "risk_notes": "Cash risks missing a sharp recovery. Trend lags; ETF flows are imperfect demand proxies. State confirms $1,000 available, no positions or pending orders; ledger confirms 25 HOLDs and no fills; today's inbox absent. HOLD costs zero. Hypothetical $100 starter exceeds $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% slippage (~$0.15 one way), plus exit costs. Paper spot only; collector handles prospective intake and fills.",
+      "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-02T22:33:03.682797+00:00",
+      "id": "crypto_20261202_autonom",
+      "portfolio": "crypto",
+      "action": "HOLD",
+      "symbol": "",
+      "amount_usd": 0.0,
+      "decision_at_utc": "2026-12-02T22:32:53.017000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash; reassess next completed UTC Coinbase candle, multiweek allocation horizon. Collector Dec 2 18:22 UTC: Dec 1 completed BTC close $59,626.54, up 0.15% from Nov 30, 3.80% below SMA20 $61,982.687, down from $65,738.369 five days earlier; five-day return -1.436518%, slightly worse than -1.397749% Nov 30. Close remains below $59,740.87 stabilization reference. Narrowing SMA gap is mostly the falling average. CoinDesk Dec 2 6:45am EST reports a failed intraday move above $60,400 and $314m Dec 1 spot ETF outflows, tenth consecutive negative session; DefiLlama Farside data corroborates $314.4m, not necessarily independent underlying observations. These are demand proxies and intraday reports, not completed Coinbase bars or causal proof. A $100 BTC starter would reduce missed-rebound risk but weak completed momentum and continuing outflows favor cash today. Reconsider a $50–150 starter on two completed closes above $59,740.87 with positive five-day momentum and easing outflows, or a completed SMA20 recovery with improving momentum. ETH $1,661.60, SOL $72.40, LINK $8.903, ADA $0.14816 have Dec 1 completed marks. SOL has a distinct network adoption thesis and $1.5m Dec 1 ETF inflow per DefiLlama, but one modest flow observation does not establish sustained usage or token value capture; ETH settlement and LINK oracle adoption likewise lack fresh corroborated value-capture evidence; ADA lacks a verified catalyst. Other eligible coins lack current collector marks. No holdings to reassess or sell. State and ledger confirm 26 accepted HOLDs through Dec 1, no fills, positions or pending orders; matching inbox absent. Dec 1 common-price valuation $1,000 versus BTC $784.88, $215.12 lead from cash exposure, not demonstrated timing skill. November review already saved through 2026-11, no duplicate review or strategy revision warranted.",
+      "sources": [
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+        "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+        "https://defillama.com/etfs"
+      ],
+      "risk_notes": "Cash risks missing a sharp rebound; trend lags and ETF estimates can be revised. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% adverse slippage (~$0.15 one way), plus exit costs. No real funds or other portfolio actions; collector alone determines prospective intake and fills.",
       "title": "HOLD / no trade",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
