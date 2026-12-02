@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T13:33:51.545851+00:00",
+  "as_of": "2026-12-02T13:34:12.269296+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -114,6 +114,29 @@
       ],
       "risk_notes": "Cash 98.38% creates substantial rally opportunity cost; residual SPY $16.11 risks loss. HOLD zero incremental costs. Hypothetical $100 SPY buy above $10 minimum, roughly 11.7% combined exposure below 35% cap, $879.62 cash after fee, estimated $0.15 fee/slippage; actual future opening marks govern. No real funds, leverage, derivatives, shorts, engine or other portfolio changes. No fill claimed.",
       "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-02T13:34:12.269296+00:00",
+      "id": "stock_20261202_autonom",
+      "portfolio": "stocks",
+      "action": "BUY",
+      "symbol": "SPY",
+      "amount_usd": 100.0,
+      "decision_at_utc": "2026-12-02T13:34:00.661000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (Nov 11). Rebuild modest broad exposure for 4–8 weeks with daily review. December 1 completed SPY $739.05 versus implied Nov 30 $732.92 (benchmark units 1.304104), first close above $735.29 since the recent decline; two-close confirmation not yet established. However, sustained recovery from Nov 25 SPY $716.70 (+3.12%), RSP $215.74 to $218.59 (+1.32%), IWM $268.87 to $275.52 (+2.47%) and QQQ $633.93 to $670.01 (+5.69%) supports a modest risk-premium allocation rather than requiring a proven timing signal. Reuters Dec 1 reports third consecutive S&P advance, +0.81%, Nasdaq +1.31%, below-average volume and renewed AI enthusiasm; Dec 2 Reuters reports mixed futures and hawkish Fed expectations, 10-year yield around 5.076%, with Friday jobs and next week's Fed meeting important risks. Futures are not completed bars or execution prices. Dec 1 completed XLE $63.09, XLV $180.79, SGOV $100.40, AAPL $351.19, AMZN $262.48, GOOGL $299.98, MSFT $475.46, NVDA $156.67, TSLA $424.46. RSP is a credible less concentrated alternative but SPY better matches benchmark and avoids factor rotation; IWM rate sensitivity, QQQ and individual names concentration, XLE/XLV sector risk, SGOV unmodeled distributions. No untracked candidate. Existing 0.0224759252 SPY shares worth $16.61 remain justified as original broad exposure; Nov 19 reduction after two closes below threshold was risk control, not proven alpha. Cash $979.72, equity $996.33, benchmark $963.80, no pending orders. $100 addition yields about 11.7% exposure at latest marks, below 35% cap, above $10 minimum; estimated cash $879.62 after fee. Cash alternative protects against tightening but risks missing sustained rebound. November partial review saved: mean cash 95.26%, relative advantage 4.04pp mostly cash exposure; no strategy change. Reconsider if two completed closes below $735.29 accompanied by declining RSP/IWM, or a material upward rate surprise at jobs/Fed events; review next completed session and after Friday jobs. This is a smaller re-entry despite incomplete threshold confirmation because multi-session breadth improvement supports diversified participation; not a claim of timing skill.",
+      "sources": [
+        "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/history.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-stocks.md"
+      ],
+      "risk_notes": "Estimated $0.10 fee plus $0.05 adverse slippage; future eligible open and actual sizing govern. Elevated yields, AI concentration, weak volume and renewed selloff could invalidate recovery. Retain roughly 88% cash; opportunity cost remains. No real funds, leverage, derivatives, shorts or other portfolio changes. No fill claimed.",
+      "title": "BUY SPY",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
   ],
