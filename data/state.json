@@ -23,7 +23,8 @@
         "stock_20261123_autonom",
         "stock_20261124_autonom",
         "stock_20261127_autonom",
-        "stock_20261202_autonom"
+        "stock_20261202_autonom",
+        "stock_20261203_autonom"
       ],
       "benchmark": {
         "symbol": "SPY",
