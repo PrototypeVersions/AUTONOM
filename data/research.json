@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T22:12:30.674545+00:00",
+  "as_of": "2026-12-03T22:27:46.124015+00:00",
   "items": {
     "stocks": [
       {
@@ -11,11 +11,6 @@
         "title": "US stock slide suggests rising investor wariness of earnings strength - Reuters",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWFKNjJjd255a0FIT09PUTdRV3pMMDMtT2lSLWprLVBYQXlfaGRXUE5WUUx5cU5renBvWHJ1Q0ZRMWpaUjRMSl9YMXRCLTNoWWI3emZ4TmlxU1kyMVYwUThQMzBkYzg2MkNpam1Nem4tcDJaTFN4ajRtdi1telpXdmo1RkswQkItdXZnLUFGT002azNEQlhaaUNpN0tNbGlFYlNabl9qRDBjbUNfUDBuaw?oc=5",
         "published": "Thu, 03 Dec 2026 10:02:53 GMT"
-      },
-      {
-        "title": "Has the market selloff gone too far? - Invesco",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2h6STdSdVJ6Y0ZOaENNUFdNa1p5OUdBX0FyYWdSVGVmQ3Y5MTBYMFhCNmRnQzZxX1U4YXQtM1ZyS3lIeGZYYW1FY3ZhLWpuV0pnWEI4RlgwRDYtNzA0Wi1TZDY3OXF3cjJ0RFY4MEtCLWNETDNpQ3ZmWExIUW9zVHVjNmNsMlRiUU5Hanpn?oc=5",
-        "published": "Mon, 30 Nov 2026 14:10:18 GMT"
       },
       {
         "title": "Workers’ income makes up smallest share of US economy since the Great Depression - The Independent",
@@ -41,6 +36,11 @@
         "title": "What to Look Out for in Economic Data This Week (November 30-December 4) - Kiplinger",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
         "published": "Fri, 27 Nov 2026 18:20:40 GMT"
+      },
+      {
+        "title": "Why Are Stocks at Record Highs with no Iran Resolution? - J.P. Morgan",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ3o0YTF6TDN4XzFLLXRCOFFJelJRWjBiY1dRV0hiZXI3NUdnVm5zcVRibDNrODd2UjFLTDhieExrVFZaUE1rUWdYZlZjVU1wbW40ZENodDQ2cGtkNkVZZ3Y0VGptRXlJOW9zWW5RcVFfNDN1SmlpZ2hfTFVDUmh5RmJ2MUN1a2pSdHVmanZLaHVuQ3BQQzB0eVZyMkZlWEx1UE5GY3h5bkdDV2U3SzFhS1hPTEh6OVJhTXQ4TU9hbURLTHR4blJ6YXFUYi02Zw?oc=5",
+        "published": "Fri, 24 Apr 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
@@ -55,14 +55,14 @@
         "published": "Thu, 03 Dec 2026 21:00:08 GMT"
       },
       {
-        "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
-        "published": "Thu, 03 Dec 2026 19:10:00 GMT"
-      },
-      {
         "title": "Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana - 24/7 Wall St.",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQnNmcVo5eTFuanZzOUsyNFROUS1wanRWZExvUnNvSlMwWExxSVZvX2s4NDQwWDRMclEzaXBNeWpxUDVOQzRvdWUwWHBxMmNIZDZMWTkwaWdxNWllQUtEV0E2NmVOZ19UdnZyUTdvZlFBRzB2LXBRZG1iNjhQeVdWYWZUT3hMamJnMTJKSW1EVUVaUG9MTGZab2szQ2hNSjFzeXNyaTQwWW9ZamxMbzFjTWEtNWMzX244dTBQU2tHU1JoSk1DZlV0WmhfTDBSUS04SjdpMVRn?oc=5",
         "published": "Thu, 03 Dec 2026 13:03:00 GMT"
+      },
+      {
+        "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
+        "published": "Thu, 03 Dec 2026 19:10:00 GMT"
       },
       {
         "title": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash - Crypto News",
