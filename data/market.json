@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-03T00:31:56.283944+00:00",
+  "as_of": "2026-12-03T13:28:02.593461+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
         "date": "2026-12-02",
-        "open": 352.00500488,
+        "open": 352.07000732,
         "close": 350.95001221,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
       },
       "AMZN": {
         "date": "2026-12-02",
-        "open": 264.83499146,
+        "open": 264.95001221,
         "close": 262.47000122,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-02",
-        "open": 298.41500854,
+        "open": 298.42001343,
         "close": 291.63000488,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
@@ -32,14 +32,14 @@
       },
       "NVDA": {
         "date": "2026-12-02",
-        "open": 153.07000732,
+        "open": 153.1000061,
         "close": 151.72000122,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
       },
       "QQQ": {
         "date": "2026-12-02",
-        "open": 665.4420166,
+        "open": 665.46002197,
         "close": 666.26000977,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
@@ -53,7 +53,7 @@
       },
       "TSLA": {
         "date": "2026-12-02",
-        "open": 419.89001465,
+        "open": 419.92999268,
         "close": 424.58999634,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
@@ -67,7 +67,7 @@
       },
       "RSP": {
         "date": "2026-12-02",
-        "open": 219.05499268,
+        "open": 219.05999756,
         "close": 219.61999512,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-02T14:30:00+00:00"
