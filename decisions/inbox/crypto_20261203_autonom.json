@@ -1,0 +1,20 @@
+{
+  "id": "crypto_20261203_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-03T22:27:34.589Z",
+  "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash, review next completed UTC Coinbase bar and daily thereafter; multiweek allocation horizon. Dec 3 22:12 UTC collector: Dec 2 completed BTC close $58,856.59, down 1.29% from Dec 1, 4.08% below SMA20 $61,357.0215 versus $64,943.5955 five days earlier; five-day return -1.673781%, deteriorating from -1.436518%. Prior stabilization threshold $59,740.87 failed. Common Dec 2 mark: $1,000 cash vs $774.74 BTC benchmark (baseline units 0.013163253566649371), $225.26 lead attributable to cash exposure, not validated timing. Reuters Dec 3 reports BTC near $56,000 and ETH $1,568 amid post-quantum security warnings; no practical Bitcoin cryptographic attack publicly demonstrated. This is intraday reporting, not completed Coinbase data. DefiLlama/Farside reports Dec 2 BTC ETF inflows $190.2m, ETH -$8.2m and SOL zero; The Block Dec 3 15:46 ET reports JPMorgan sees easing outflows and short covering as potential rebound catalysts. These are counterevidence to the bearish case, not a validated signal; fund estimates may differ by reporting cutoff. A $100 starter could capture a rebound but worsening completed momentum and fresh security-related market stress favor cash. Reconsider $50–150 BTC exposure if two completed closes above $59,740.87 sustain positive five-day momentum with improving demand, or completed SMA20 recovery with improving momentum; reassess security developments separately. ETH settlement adoption, SOL network activity and LINK oracle adoption are plausible distinct theses, but no fresh corroborated token-value catalyst outweighs costs and correlated security risk; ADA lacks a verified catalyst. Dec 2 completed ETH $1,644.88, SOL $70.47, LINK $8.84, ADA $0.14361; other eligible coins lack collector marks. No positions to reassess or sell. State confirms 27 processed prior decisions, no holdings or pending orders; November review already saved through 2026-11 and context confirms zero November fills. No strategy revision warranted.",
+  "risk_notes": "Cash risks missing a sharp rebound; trend lags and security headlines do not establish actual cryptographic compromise. ETF estimates may be revised; no independent on-chain signal verified. HOLD costs zero. Hypothetical $100 starter is 10% of equity, above $10 minimum and below $350 per-asset cap; 0.10% fee plus 0.05% adverse slippage about $0.15 one way, plus exit costs. No real funds or other portfolio changes; collector alone determines prospective intake and fills.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+    "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+    "https://defillama.com/etfs",
+    "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+  ]
+}
