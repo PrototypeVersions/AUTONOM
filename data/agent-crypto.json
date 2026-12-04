@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T21:53:23.684214+00:00",
+  "as_of": "2026-12-04T22:33:35.099832+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -297,6 +297,29 @@
         "https://defillama.com/etfs"
       ],
       "risk_notes": "Cash risks missing a sharp rebound; trend lags and security headlines do not establish actual cryptographic compromise. ETF estimates may be revised; no independent on-chain signal verified. HOLD costs zero. Hypothetical $100 starter is 10% of equity, above $10 minimum and below $350 per-asset cap; 0.10% fee plus 0.05% adverse slippage about $0.15 one way, plus exit costs. No real funds or other portfolio changes; collector alone determines prospective intake and fills.",
+      "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-04T22:33:35.099832+00:00",
+      "id": "crypto_20261204_autonom",
+      "portfolio": "crypto",
+      "action": "HOLD",
+      "symbol": "",
+      "amount_usd": 0.0,
+      "decision_at_utc": "2026-12-04T22:33:14.523000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash; review next completed UTC Coinbase candle, multiweek allocation horizon. Collector Dec 4 21:53 UTC: Dec 3 completed BTC close $52,752.73, down 10.37% from Dec 2, 13.22% below SMA20 $60,788.995 versus $64,171.684 five days earlier; five-day return -11.064699%, sharply worse than -1.67%. Dec 4 AP reports BTC $49,087 intraday amid cryptographic security concerns; this is not a completed Coinbase bar. AP notes no demonstrated attack and agencies assess no immediate widespread threat; a future protocol upgrade remains possible. The Block Dec 4 6:56am EST reports Dec 3 spot BTC ETF outflows $715.6m, ETH $155.3m, SOL zero; estimates may be revised. Capitulation and discounted prices offer a credible rebound case for a $50-150 starter, but renewed demand stress and deteriorating completed trend favor cash today. Reconsider a $50-150 BTC starter if two successive completed closes rise and five-day momentum improves materially with easing demand stress and no new credible security impairment, or completed SMA20 recovery with improving momentum; do not require the obsolete $59,740.87 threshold for a small stabilization entry. ETH settlement and potentially more adaptable upgrade governance merit independent consideration: AP cites Citi on relative upgrade challenges, and ETH fell only about 2% from its Dec 3 open to $1,611.60, versus BTC about 10%; however relative resilience is not evidence of durable token value capture, and ETH outflows and shared signature risk remain. SOL $68.65, LINK $8.578, ADA $0.14052 also fell from their opens; no verified distinct adoption/value-capture catalyst. Other eligible coins lack current collector marks. No holdings to reassess or sell. State and events confirm 28 accepted HOLDs through Dec 3, no fills, positions or pending orders; matching inbox absent. Dec 3 common mark equity $1,000 versus BTC $694.397561, $305.60 lead from cash exposure, not validated timing skill. November review already saved through 2026-11. No strategy revision warranted.",
+      "sources": [
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/history.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+        "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd"
+      ],
+      "risk_notes": "Cash risks missing a violent relief rally; capitulation does not establish a bottom. Security warnings do not prove compromise; no independent on-chain signal verified. ETF estimates are third-party demand proxies. HOLD costs zero. Hypothetical $100 starter is 10% of equity, above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% adverse slippage (~$0.15 one way), plus exit costs. No real money or other portfolio actions; collector alone determines prospective intake and fills.",
       "title": "HOLD / no trade",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
