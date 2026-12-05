@@ -1084,5 +1084,28 @@
     "risk_notes": "Cash risks missing a violent relief rally; capitulation does not establish a bottom. Security warnings do not prove compromise; no independent on-chain signal verified. ETF estimates are third-party demand proxies. HOLD costs zero. Hypothetical $100 starter is 10% of equity, above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% adverse slippage (~$0.15 one way), plus exit costs. No real money or other portfolio actions; collector alone determines prospective intake and fills.",
     "title": "HOLD / no trade",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-05T22:29:28.068999+00:00",
+    "id": "crypto_20261205_autonom",
+    "portfolio": "crypto",
+    "action": "HOLD",
+    "symbol": "",
+    "amount_usd": 0.0,
+    "decision_at_utc": "2026-12-05T22:29:18.737000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash; review next completed UTC Coinbase candle, multiweek allocation horizon. Collector Dec 5 10:43 UTC: Dec 4 completed BTC close $45,442.63, down 13.86% from Dec 3, 24.08% below SMA20 $59,855.266 versus $63,405.66 five days earlier; five-day return -24.184952%, deteriorating from -11.06%. Barron's Dec 5 reported BTC around $42,300 intraday; AP Dec 4 reported agencies see no immediate widespread cryptographic threat despite upgrade concerns. CoinDesk Dec 4 reported $715.6m Thursday ETF outflows; Friday final flows not verified. Intraday reports are not completed bars or fill prices. Deep discount and possible relief rally make a small BTC starter plausible but the continuing acceleration and unresolved security uncertainty favor cash today. Reconsider $50–150 BTC exposure if two successive completed closes rise and five-day momentum improves materially, demand stress eases and no credible new security impairment emerges, or completed SMA20 recovery with improving momentum. ETH settlement and upgrade adaptability remain a distinct thesis but Dec 4 ETH fell from $1,611.56 to $1,413.95; no verified upgrade implementation or durable token-value catalyst. SOL $57.54, LINK $7.56 and ADA $0.12158 also fell from opens; no fresh corroborated independent adoption/value-capture catalyst. Other eligible coins lack collector marks; reported quantum-resistant alternatives NEAR, ALGO and ZEC are outside strategy universe. No holdings to reassess or sell. State and ledger confirm 29 accepted HOLDs through Dec 4, no fills, positions or pending orders; matching inbox absent. Dec 4 common-price valuation $1,000 versus BTC $598.17 (baseline units 0.013163253566649371), $401.83 lead from cash exposure, not validated timing skill. November review already saved through 2026-11. No strategy revision warranted.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+      "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808"
+    ],
+    "risk_notes": "Cash risks missing a violent rebound; capitulation does not establish a bottom. Security warnings do not establish actual compromise; no independent on-chain signal verified. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% adverse slippage (~$0.15 one way), plus exit costs. Paper only; collector determines prospective intake and fills.",
+    "title": "HOLD / no trade",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
