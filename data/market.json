@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-04T22:33:35.099832+00:00",
+  "as_of": "2026-12-05T03:44:28.054899+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
         "date": "2026-12-04",
-        "open": 349.67999268,
+        "open": 349.76000977,
         "close": 345.86999512,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-04T14:30:00+00:00"
       },
       "AMZN": {
         "date": "2026-12-04",
-        "open": 255.74000549,
+        "open": 255.92999268,
         "close": 254.52000427,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-04T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-04",
-        "open": 289.54000854,
+        "open": 289.52999878,
         "close": 285.39001465,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-04T14:30:00+00:00"
@@ -39,7 +39,7 @@
       },
       "QQQ": {
         "date": "2026-12-04",
-        "open": 660.78198242,
+        "open": 660.76000977,
         "close": 654.40997314,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-04T14:30:00+00:00"
@@ -53,7 +53,7 @@
       },
       "TSLA": {
         "date": "2026-12-04",
-        "open": 420.11999512,
+        "open": 420.30999756,
         "close": 410.6499939,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-04T14:30:00+00:00"
@@ -96,44 +96,44 @@
     },
     "crypto": {
       "ADA": {
-        "date": "2026-12-03",
-        "open": 0.1437,
-        "close": 0.14052,
+        "date": "2026-12-04",
+        "open": 0.14061,
+        "close": 0.12158,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-03T00:00:00+00:00"
+        "bar_start_utc": "2026-12-04T00:00:00+00:00"
       },
       "BTC": {
-        "date": "2026-12-03",
-        "open": 58857.37,
-        "close": 52752.73,
+        "date": "2026-12-04",
+        "open": 52753.08,
+        "close": 45442.63,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-03T00:00:00+00:00",
+        "bar_start_utc": "2026-12-04T00:00:00+00:00",
         "trend": {
-          "sma_20": 60788.995,
-          "sma_20_five_days_earlier": 64171.684,
-          "return_5d": -0.11064699
+          "sma_20": 59855.266,
+          "sma_20_five_days_earlier": 63405.66,
+          "return_5d": -0.24184952
         }
       },
       "ETH": {
-        "date": "2026-12-03",
-        "open": 1645.1,
-        "close": 1611.6,
+        "date": "2026-12-04",
+        "open": 1611.56,
+        "close": 1413.95,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-03T00:00:00+00:00"
+        "bar_start_utc": "2026-12-04T00:00:00+00:00"
       },
       "LINK": {
-        "date": "2026-12-03",
-        "open": 8.842,
-        "close": 8.578,
+        "date": "2026-12-04",
+        "open": 8.583,
+        "close": 7.56,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-03T00:00:00+00:00"
+        "bar_start_utc": "2026-12-04T00:00:00+00:00"
       },
       "SOL": {
-        "date": "2026-12-03",
-        "open": 70.47,
-        "close": 68.65,
+        "date": "2026-12-04",
+        "open": 68.65,
+        "close": 57.54,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-03T00:00:00+00:00"
+        "bar_start_utc": "2026-12-04T00:00:00+00:00"
       }
     }
   }

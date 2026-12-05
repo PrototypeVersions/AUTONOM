@@ -1,31 +1,16 @@
 {
-  "as_of": "2026-12-04T22:33:35.099832+00:00",
+  "as_of": "2026-12-05T03:44:28.054899+00:00",
   "items": {
     "stocks": [
-      {
-        "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejF4el9mVDgxS1lHU1o0UFQyUm9CNDJsMlJ4RVdBSktiUlRUSVVReUhjcHA5WFZndUM2LWN4Wjd5aDhKQzlQNEFPLXF6cHYtTFhEQVRTdjhFWldOc0pvQ1QtY05JQllTRnN3QjZHRVlFUVI0VGd6MGJtdUQ0Ykx6czJ4NXpEOVE?oc=5",
-        "published": "Thu, 03 Dec 2026 02:00:00 GMT"
-      },
-      {
-        "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-        "published": "Fri, 04 Dec 2026 18:48:47 GMT"
-      },
-      {
-        "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5",
-        "published": "Fri, 04 Dec 2026 09:42:35 GMT"
-      },
       {
         "title": "Third-Quarter Earnings Defies Index Concentration Story - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHFYWjFiLXlNeFEya2l1S01NSUlHYXlRV1lsV3pCUUlObkp5TC1TcV8zeElrNkt4R1dockNfUXRfMTFCUkJjTU51T29OeUpWUW9WaHdLQWdHT3lXNzZyX1hDZVhNUG94dHJkbEhhaVlCSnFPZXZZdHd1aS1LMlhFV01JaHRuT25kVDFaaWVXN2FhM3QwTjVFYk1aclBETFNmeVZFTHNiN2lwdWs?oc=5",
         "published": "Thu, 03 Dec 2026 22:15:00 GMT"
       },
       {
-        "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? - Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTG9ucFFtRFo3QTluTG4wd2NaMWhjXzlYR1RHYlpFVFc3Q3BpbnZJVlZUVXNqM2V4TXZBRFZxc1Fad3VOU3Z0YkNzMGx0YWdEd2NGRTZ5YmRpZDJMNzdqVEpzdHQ0eW5QYUJpRmZ4Y1hTT3Z4UDlfcUo1MkNfWWhGOXg3MnJxT1hOV216dFRVRjgyMEM2Q0E?oc=5",
-        "published": "Thu, 03 Dec 2026 20:55:00 GMT"
+        "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1odS14ZnFSOGJSNEZndXU5YjVkZEpxemJ6bHYzUTdmTkxWcDVvdGZMOUtoaFVuem5FTDRyZFg5aFJINzcyQTZiWVdzLWtSX2J3Vl9lRy03OXEtYk1KUEtrNEZGYlJUMF9lSFhuaUpGWks4MUttRVR2TDBpcHF1eS1WMTc2eVMwZklwVQ?oc=5",
+        "published": "Wed, 02 Dec 2026 11:00:00 GMT"
       },
       {
         "title": "Stock Market Today, Dec. 4: Markets Await Jobs Report; OpenAI Revenue Miss Weighs on Sentiment - TipRanks",
@@ -33,21 +18,51 @@
         "published": "Fri, 04 Dec 2026 10:36:41 GMT"
       },
       {
+        "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTG9ucFFtRFo3QTluTG4wd2NaMWhjXzlYR1RHYlpFVFc3Q3BpbnZJVlZUVXNqM2V4TXZBRFZxc1Fad3VOU3Z0YkNzMGx0YWdEd2NGRTZ5YmRpZDJMNzdqVEpzdHQ0eW5QYUJpRmZ4Y1hTT3Z4UDlfcUo1MkNfWWhGOXg3MnJxT1hOV216dFRVRjgyMEM2Q0E?oc=5",
+        "published": "Thu, 03 Dec 2026 20:55:00 GMT"
+      },
+      {
+        "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmNrMUxnSnR5NDVpSVlVclFoSTRUNXdkdWViOTBmUFRrb2ZSdy0xU1BleU1sYUozRzJkdWdjYmZlOTZzN0J2c3Q3TkRSZnpua3hkaWdHTnhaV3lCQ3IybGdLQjdCNVZnZEkwTWZ5REY2MDlyZENlS3NuZEpGQlRfNXkzbUFCY3hQbXhNc3p4SXk3ZHpnZnFXcHUyMVBVTGYyNHBGRXQyUlo?oc=5",
+        "published": "Fri, 04 Dec 2026 21:34:50 GMT"
+      },
+      {
         "title": "U.S. stock slide suggests rising investor wariness of earnings strength - The Globe and Mail",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcEVydTEtb0E3dlZ2NS14bjI0Qm1KazZIeEhGVHJNeDl4TkJub3ByekpaSHJGdFR6dGdGeTJWRmZETTZjeE9nR3ZCbnlMLVN5Z1E5eWM2bS05VHpvdktPb3d2bGd5WUdkajdhbmg1U2tacUhDVGI1TjAxM0JzOVp3UldXa0lHQ3hjSFg5dzRuTkpGTHQ4cnB2NGNRbGgtTFRnUUlpdmdOQkc3MlAtOEVkaHlVRTlzZ0pwcG5icA?oc=5",
         "published": "Thu, 03 Dec 2026 10:09:15 GMT"
       },
       {
-        "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1odS14ZnFSOGJSNEZndXU5YjVkZEpxemJ6bHYzUTdmTkxWcDVvdGZMOUtoaFVuem5FTDRyZFg5aFJINzcyQTZiWVdzLWtSX2J3Vl9lRy03OXEtYk1KUEtrNEZGYlJUMF9lSFhuaUpGWks4MUttRVR2TDBpcHF1eS1WMTc2eVMwZklwVQ?oc=5",
-        "published": "Wed, 02 Dec 2026 11:00:00 GMT"
+        "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+        "published": "Thu, 03 Dec 2026 11:00:00 GMT"
+      },
+      {
+        "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXJSam1KZ1d3Z2dsQlhYa19WRE9PWURGWEg4TDhsUXc4dmRmYzRPUTd1ZXZ6ZFA4dWVpMWxqSnBIOGZuRjVmOGY0VVk5a0xjVkgyVkRwWUtxbkdLRWhMTksxNW40VUp5aHdmNVlDN0hUWEFrQnJrRXZNSHVLazAzQTlmT0JqTmIzTndlNXhUYXJSSzFKZHZKQUFtU1FsNDBqYWZqMzQzVHEwUTNuOWc?oc=5",
+        "published": "Thu, 19 Nov 2026 08:00:00 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0NHR1dfUjAwYjZpRW5lc3RVMGpjS0VFSjlJWVhqUVoyZTZrNUl3OC1jQW14ZmQ0ZDVydGlrWnZYS21jUzZ3TWhBWjAtMVJTUnBOWmpOTXVZNFVDbXdqMFVROE5pM0NXVlVJTENQczMtTjQ3VjQ5RHBnWFZlMEdwSnBYclM2NkFMX2NPTl9MX1BYWE85c2E0a1ZxUEhTSmZDbUdnSGw5bUZFU0dVOGV6V3R5T3NEQzBrZlZCNTVkTmdzcHNWQnNwX1RFTDYyNHJtM3ZZbEpuZXJPQm0weUVCTmFyelBOOTBqcnFCbVRmT1hKcXlqZ0RKX0NlT1M?oc=5",
-        "published": "Fri, 04 Dec 2026 19:39:00 GMT"
+        "title": "Can Ethereum Reach $22,000 if Bitcoin Falls Short of Tom Lee’s Forecast? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVXZVUFliRGt2U1ltMFJCRzJyYng4UzhaZ0Zsd1YwX04tUUk4cXdJUVVMN3gydHdUZzc0VTd2VnVaV3JpS3ZvTk9NUVNBWi1nN1ZEM1dYemhnbS10d0RYOEdEelNOaHd2Wk1hSUFHSG5GOElOdUVvWGZoUE1uVlYzcFdKbmllMkh5d1ZMREZiZHdGU09CeFZRb2pqUF9KallUVHQ2ZjB3b0pNTUE1ZEdubjhIUjJldWo0NzhHaTcxeGYyV2hfNEE?oc=5",
+        "published": "Fri, 04 Dec 2026 22:19:00 GMT"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUI3UEtmR045WWh0NGVKZHEtZlV1c2g1V1Jyd2R4RTRFdHY2SGtHemVSZ0lhMHF2czB0ZlR4TktlWXlHcVFZNy03MkNTS3hBeWJjRFAwaDd3RndRRWJWYWV1QzczM19VZGhjUmFsTFQ3aTNzb3Nwc1kzeXdlMl9qdTlURXJvU0FOemMtaTZqNDBEbDAtdkVnS2NaTVlxV1RVdmhBYjRaSUZMTnRJblpZX05FVXJicklhOHJ3Q0daMA?oc=5",
+        "published": "Fri, 04 Dec 2026 22:34:00 GMT"
+      },
+      {
+        "title": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+        "published": "Fri, 04 Dec 2026 19:57:33 GMT"
+      },
+      {
+        "title": "Crypto Today: Losses deepen for Bitcoin, Ethereum, XRP as quantum fears persist - www.tmgm.com",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkEwN0VvdUhtUjZNdlc2NE1vd2Z2MkN2OW1xcGtPVWNzUXBOVDFmYlp0UGZYRXpSWlltTEV4MUZaZDJPakE1dHc3ekVVTUQwUUZJZFZDLTVqdjJ0OTRUQXRBQklEcjBhbHZZb2RQUnlXa3lQR3NETVducVpOV1VpZWluMDFndE0tb3NXa2xYdzMxQzk5SXc2cU93WHNRNFpOYjRfRHVJX3pfMU5TRkp2bHVnN0dZMkpaczFucGhNZDlDY1pQYzJrN05yaXNvMXQybUZfRkRkSWVPSGIxQUE?oc=5",
+        "published": "Sat, 05 Dec 2026 00:04:46 GMT"
       },
       {
         "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Motley Fool",
@@ -55,34 +70,19 @@
         "published": "Wed, 02 Dec 2026 22:13:24 GMT"
       },
       {
-        "title": "Why Is Zcash Price Outperforming BTC, ETH, and XRP Amid Crypto Market Turmoil? - CoinGape",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMldjdWVVc3QtSXBPR1hUdFNGLUJGS3l2cnBIQktnRnh5bTdMbHA5MW9OZVFQT0l4bnRmbjlFSXZVeHBVSFN2V3FQLWFiNVN1VExrbUFSQ0JLZ0FlTHVLLUI2M1llS0hOeGxtUTNOS19WVl9LdFczZGR0eEVIV3RJT05VVzJFdTV1eXZwT045ejQzdkZOU1RpdVpyNWNoTDVmM0o3Rk5wN3c?oc=5",
-        "published": "Fri, 04 Dec 2026 11:57:22 GMT"
-      },
-      {
         "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
         "published": "Thu, 03 Dec 2026 07:36:00 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHJFNWQ5NDBsNl9qQmhDcS1vZFpjSjFaQkVyWW1CNy0zODl0Z2gzQ20zcGpZWk5OX1kxdFZ6Mmp2aEJJUTJOalcwVEtLTkhPUFFEdUF2Z25NMDQweW5rdWl0VVhDNlZYdTVnTTJRZ3JJME01eENCXzBlYVBJWnJKTGtQQjlUZ1cxWjN4anhIYkZXYVNMVEtVUDl5NXBFQTZ0UVRIWXU4VlFFSDBMZGRlRTdxM1NWcFR4eDRiSkh3?oc=5",
-        "published": "Thu, 03 Dec 2026 09:48:38 GMT"
+        "title": "Why Is Zcash Price Outperforming BTC, ETH, and XRP Amid Crypto Market Turmoil? - CoinGape",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMldjdWVVc3QtSXBPR1hUdFNGLUJGS3l2cnBIQktnRnh5bTdMbHA5MW9OZVFQT0l4bnRmbjlFSXZVeHBVSFN2V3FQLWFiNVN1VExrbUFSQ0JLZ0FlTHVLLUI2M1llS0hOeGxtUTNOS19WVl9LdFczZGR0eEVIV3RJT05VVzJFdTV1eXZwT045ejQzdkZOU1RpdVpyNWNoTDVmM0o3Rk5wN3c?oc=5",
+        "published": "Fri, 04 Dec 2026 11:57:22 GMT"
       },
       {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOOExXREwtZEpjNGZBZXFDYVNCeUxUR2s4aTNaREZVWTZxWjF2SmJDeWFRbEtEWFVzbjNaazRGS3ZmSmxXbTk3TnJpZlN6WnVETWpkTkozT2VZTl9DR3dQOEdxUDRCRHVkUWxCQjVXM2ZBZWY1bXRSNlhRQWptaW80ZzBKQkw0VERXLW9FUmVudzJPMGlLbHR3ZlJyNm5GTXYxSlFVU3RSVHB2eVpmUEZEYldLdGpIVjducnBoLXctOFMwWllaTVY5dmFUMUM2bTZfLUZBVk1wbkd0VWJsdFViS0ZhWk1SZHVEblEzMkppVlViU19WX05iTDE2cWtJZWY3bGNxSWNMNGNRbnpLdE5heXlRNDE5ZklPQThid25pVmxhMmhi?oc=5",
-        "published": "Fri, 04 Dec 2026 03:44:45 GMT"
-      },
-      {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels - www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNMjk4ajZQeUtLVmF1b0lGeTBTV3g0R1VYZzdlYUVpeHNjR3g3VF9pQUltR2FzMFpwTTk0dnJUT1d5NGI1Z0w1V2oyWGFKZEVWV3ktaXpERDh4VGlXSzJJZi1oSnByWHFPNmpiOThiRS0weTlHTUlLc05IRWdIcC0yRXdLTS1LYWx3cXZzd1JXa0ZYNFpHZEdxeDNORXNURHZCaklKWnVNWFRXMXVBQ3daY09ESVFfdURMUW4wSVF1Nm9zOVEtRmlCUUJMQU5vcXFHaG16SWRSQlZBNUNpUVIxajExRW85V080QV84bmlfU3NBamJQTzVqZE56WGN0ZEZJSnJ6MDZDSUtJS0U2R29pYnZMQmJlVEpiSEFWRE9xYTczOFpjNFFFb1dVWnNiTWFW?oc=5",
-        "published": "Fri, 04 Dec 2026 05:13:01 GMT"
-      },
-      {
-        "title": "BlackRock Sends $518M in BTC & ETH to Coinbase: More Selling Ahead? - Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hHRktyYWVyenoySzRuRVdxUzRnaTNVWENIWVhhZ1gwVVpUTm04MDNpVTVCMURXM3pEQ2t6MVFkZjd3dGc3SjdTbGJIcTFORjBvbV96ZXFEZWtIeEdjRm43aVEyMzZ4WHhEVW5adlcxWTBjdmVqeUJjaVBOMjlCdkVLVXJYMUQ5OXBRazFsejZMZFhCSUQxb2Ztcjc?oc=5",
-        "published": "Fri, 04 Dec 2026 16:25:19 GMT"
+        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
+        "published": "Fri, 04 Dec 2026 23:52:40 GMT"
       }
     ]
   }
