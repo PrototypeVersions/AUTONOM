@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T10:25:07.023254+00:00",
+  "as_of": "2026-12-06T22:30:31.628330+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -297,6 +297,29 @@
         "https://www.barrons.com/articles/bitcoin-price-ai-quantum-3c945808"
       ],
       "risk_notes": "Cash risks missing a violent rebound; capitulation does not establish a bottom. Security warnings do not establish actual compromise; no independent on-chain signal verified. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap, estimated 0.10% fee plus 0.05% adverse slippage (~$0.15 one way), plus exit costs. Paper only; collector determines prospective intake and fills.",
+      "title": "HOLD / no trade",
+      "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-06T22:30:31.628330+00:00",
+      "id": "crypto_20261206_autonom",
+      "portfolio": "crypto",
+      "action": "HOLD",
+      "symbol": "",
+      "amount_usd": 0.0,
+      "decision_at_utc": "2026-12-06T22:30:20.797000+00:00",
+      "model": "OpenAI GPT-6.2 (ChatGPT)",
+      "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash, multiweek allocation horizon; review next completed UTC Coinbase candle. Collector Dec 6 10:25 UTC: Dec 5 BTC close $43,023.47 versus Dec 4 $45,442.63 (-5.32% close-to-close), 26.76% below SMA20 $58,740.672, down from $62,697.7415 five days earlier; five-day return -27.739618%, worse than prior -24.18%. Barron's Dec 6 reports BTC rising from $44,978 at 7am ET to $46,613 at 2pm ET after joint OpenAI/Anthropic cryptography statement and short covering; this is intraday evidence, not a completed bar. The reassurance reduces immediate security fears but does not establish durable demand or a bottom. A $100 starter could capture a relief rally; continued completed-price deterioration favors cash today. Reconsider $50–150 BTC exposure after two successive rising completed closes with materially improving five-day momentum and easing demand stress, absent credible new security impairment, or a completed SMA20 recovery with improving momentum. SOL's reported quantum-security upgrade preparations (CoinGape Dec 6) are a distinct potential catalyst but implementation and token-value capture are not verified; Dec 5 SOL closed $56.57. ETH settlement and upgrade adaptability, LINK oracle adoption, ADA network adoption remain possible independent theses but no fresh corroborated value-capture evidence; completed closes $1,328.01, $7.271 and $0.1221 respectively. Other eligible coins lack collector marks. No holdings to reassess or sell. State and event ledger confirm 30 accepted HOLDs through Dec 5, no fills, positions or pending orders; matching inbox absent. Dec 5 common mark $1,000 versus BTC $566.33, $433.67 lead due to cash exposure, not demonstrated timing skill. November review already saved through 2026-11; no strategy revision warranted.",
+      "sources": [
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+        "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+        "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082"
+      ],
+      "risk_notes": "Cash risks missing a sharp recovery already visible intraday. Security reporting is not proof of compromise or safety; Friday ETF flows and independent on-chain signals not verified. HOLD costs zero. Hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap; estimated 0.10% fee plus 0.05% slippage (~$0.15 one way), plus exit costs. Paper only; collector determines intake and fills.",
       "title": "HOLD / no trade",
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
