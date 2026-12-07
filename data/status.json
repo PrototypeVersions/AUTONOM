@@ -1,19 +1,17 @@
 {
   "market": {
-    "status": "degraded",
-    "last_success_at": "2026-12-07T04:24:34.954834+00:00",
-    "last_attempt_at": "2026-12-07T11:35:50.097300+00:00",
-    "errors": [
-      "news/crypto: HTTP Error 429: Too Many Requests"
-    ]
+    "status": "ok",
+    "last_success_at": "2026-12-07T22:34:45.594756+00:00",
+    "last_attempt_at": "2026-12-07T22:34:45.594756+00:00",
+    "errors": []
   },
   "agent": {
     "connected": false,
     "label": "Scheduled decision files recorded; the engine does not authenticate model identity.",
-    "decision_files_seen": 47,
+    "decision_files_seen": 48,
     "last_decision_at": {
       "stocks": "2026-12-03T13:32:06.585049+00:00",
-      "crypto": "2026-12-06T22:30:31.628330+00:00"
+      "crypto": "2026-12-07T22:34:45.594756+00:00"
     }
   }
 }
