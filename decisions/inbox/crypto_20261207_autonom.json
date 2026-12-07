@@ -1,0 +1,20 @@
+{
+  "id": "crypto_20261207_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-07T22:34:35.000Z",
+  "thesis": "Strategy v1 (2026-11-11). Maintain $1,000 cash; review next completed UTC candle, multiweek allocation horizon. Dec 6 completed Coinbase BTC close $46,390.51, +7.83% versus Dec 5 $43,023.47; SMA20 $57,819.358 versus $61,982.687 five days earlier; price 19.77% below average; five-day return -22.198219%, improved from -27.739618%. First rising completed close since selloff, genuine counterevidence to cash. Reuters Dec 7 reports BTC near $47,600 and easing immediate cryptographic fears but persistent uncertainty; CoinDesk 6:41am EST reports $48,166 snapshot and $535.7m Friday ETF withdrawals, $1.8bn weekly; The Block corroborates weekly outflows and reports ETH ETF withdrawals $364.6m. Intraday quotes are not completed bars. A $50–150 starter is plausible on relief and reduced benchmark mismatch, but one completed rebound, steeply falling average and continued demand stress favor waiting one more bar. Reconsider starter if second consecutive completed higher close with materially improving five-day momentum and evidence of easing demand stress, absent credible new security impairment; alternatively SMA20 recovery with improving momentum. ETH settlement/upgrade adaptability, SOL network adoption and security upgrade, LINK oracle value capture and ADA adoption are distinct possible theses, but no fresh corroborated implementation or token demand evidence sufficient to prefer over BTC/cash; Dec 6 closes ETH $1430.81 SOL $61.15 LINK $7.547 ADA $0.12893; other eligible coins lack collector marks. No holdings or pending orders; 31 processed decisions through Dec 6, matching inbox absent. Dec 6 common mark cash $1000 versus BTC $610.65 using ledger benchmark units; $389.35 lead reflects cash exposure not validated signal. November review already saved through 2026-11; no strategy revision.",
+  "risk_notes": "Cash risks missing rapid rebound; ETF estimates may be revised, Monday final flows and independent on-chain security evidence not verified. HOLD costs zero; hypothetical $100 starter is 10% equity, above $10 minimum and below $350 cap, estimated $0.15 one-way fee/slippage plus exit costs. No real money or other portfolio activity; engine alone handles intake and fills.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+    "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+    "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+  ]
+}
