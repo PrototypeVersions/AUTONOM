@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T00:35:21.856229+00:00",
+  "as_of": "2026-12-09T06:58:27.951036+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -11,28 +11,28 @@
       },
       "AMZN": {
         "date": "2026-12-08",
-        "open": 256.78500366,
+        "open": 256.8500061,
         "close": 259.42999268,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-08T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-08",
-        "open": 289.63000488,
+        "open": 289.61999512,
         "close": 284.54998779,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-08T14:30:00+00:00"
       },
       "MSFT": {
         "date": "2026-12-08",
-        "open": 462.17999268,
+        "open": 461.89001465,
         "close": 476.88000488,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-08T14:30:00+00:00"
       },
       "NVDA": {
         "date": "2026-12-08",
-        "open": 130.69000244,
+        "open": 130.77000427,
         "close": 129.86000061,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-08T14:30:00+00:00"
@@ -53,7 +53,7 @@
       },
       "TSLA": {
         "date": "2026-12-08",
-        "open": 359.54501343,
+        "open": 360.02999878,
         "close": 364.70001221,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-08T14:30:00+00:00"
@@ -97,14 +97,14 @@
     "crypto": {
       "ADA": {
         "date": "2026-12-08",
-        "open": 0.12911,
+        "open": 0.12909,
         "close": 0.12757,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-12-08T00:00:00+00:00"
       },
       "BTC": {
         "date": "2026-12-08",
-        "open": 47396.53,
+        "open": 47400.01,
         "close": 47283.62,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-12-08T00:00:00+00:00",
@@ -116,15 +116,15 @@
       },
       "ETH": {
         "date": "2026-12-08",
-        "open": 1441.72,
+        "open": 1441.73,
         "close": 1428.19,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-12-08T00:00:00+00:00"
       },
       "LINK": {
         "date": "2026-12-08",
-        "open": 7.411,
-        "close": 7.268,
+        "open": 7.406,
+        "close": 7.265,
         "source": "Coinbase Exchange daily candle",
         "bar_start_utc": "2026-12-08T00:00:00+00:00"
       },
