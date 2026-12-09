@@ -1,16 +1,11 @@
 {
-  "as_of": "2026-12-09T14:54:38.119762+00:00",
+  "as_of": "2026-12-09T22:31:18.973191+00:00",
   "items": {
     "stocks": [
       {
         "title": "Weekly market commentary - BlackRock",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
         "published": "Mon, 07 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
-        "published": "Tue, 08 Dec 2026 14:40:59 GMT"
       },
       {
         "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
@@ -38,6 +33,11 @@
         "published": "Mon, 23 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "UBS sees S&P 500 at 8,200 by end-2027 on earnings strength, resilient economy - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0lINnoxcGVVcHJmRzZnclQtZ2VMaXE0d1ltZjVGUDRtMnhfMUNzRWdVNDNoallwTjM1Sm1qUHVCblJFV2dpQkNPRFV0QnlNYnN1S2N6ckQ0SnNxNmY1bmU2N015SWF3ekpPUkU1dmx0cGhhd1kwQ2VYTEprYUxTbkVSZFNSMnJ6bjEwTE1BZXM5TWJablh5Rk5ua3ZTdGQ1amZUV3dyRDJIOGozYVA2STcyWQ?oc=5",
+        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+      },
+      {
         "title": "Wall Street fears a market crash reminiscent of 2018, but institutions argue that the underlying economic fundamentals are significantly different this time. - 富途牛牛",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSU1GODhiakF0Ri1xdGFxaXhYMjk0bmtlY0dqeXA2ZDhyeHhFUWRyeDJ6QUZZaGZXSjJMd0p6dy1BLWl5Zy11MFQ1UTZDX1lFWjRKWF9BSThQVWpnako3bGZOb1lZVm1IVjZfM09IdTR5dXJWZllJamV2TzVkLW45UDZVb0wzT0RtUThqM3V1Sm93Yk5Bc1RLVmpuUkQ2VmFn?oc=5",
         "published": "Tue, 08 Dec 2026 20:22:54 GMT"
@@ -45,14 +45,29 @@
     ],
     "crypto": [
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will N - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbE82UEFuVy1WZG1EdHlpRlNxRnlFMzB4anZoTlBTVVJabFg2T09WWGJEVzRKZjlQZG5qemNONVBjc3pqaklYMU53VFRQMTJ6cmlsSEVNRnd0M216M2RGOERTZUhtSUw1MVVLN3hJd3kxbEZnRlI3YUIwUGhPX3RMUTltRC11Mkx4dWNYOXZoSTE0WnA1emNnbGNNbEF4NkRJZ2k1dUVjMEZveGtuZHQyelpheGk?oc=5",
-        "published": "Wed, 09 Dec 2026 03:16:13 GMT"
+        "title": "Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFFBRjZTczk1WWVxWWdqZ0pqdUo0TEY3X1gtU2xNbUN6N3AyVGdXLU15WGRTZTZyTTVxLWZ3dUlTRmhzS0NQUUk5TFJZMFBMSFpjSEQ1dHpsQnJkS21KMU00VFlQbjJ5eG95UWxvaXBKd25MVXBqTlZiaU9CQjJBQ083aWp3Qjc3NllQNWViUmlHZlU?oc=5",
+        "published": "Wed, 09 Dec 2026 17:00:56 GMT"
       },
       {
-        "title": "Will crypto market rise or fall ahead of Fed rate decision? - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM21tb29zbTlkWnhQc05XMERzaGFLQXdGWW96d29iVG9mUkZGSG0ydlpOYl9UV0ZfUGg3ZTlTZVpRSTM4ZVVuSTZYQ2RHa0tFT1hxSTFzRkRhZTYzOEk5M1dIOWZlOTJoM3RPaTNtTkVlUGQzVENPVWNkdDJQZXdCNUNmQ0tWSGhPRTM4SDlpX2RSdkF5SlV5N3hKM1NTNlNwWXhaTktrNjZDeVJRVXQ3Mlk4d1FJeWZsamF3d25JcV9telR1ckJGZEVQUQ?oc=5",
-        "published": "Wed, 09 Dec 2026 10:28:39 GMT"
+        "title": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! - Coinpedia",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTZjbUctTTF5b3VFdWlPWW5VUjVfbzhrZXd4VkxIMUpwbjlFQXdLbkJ1cTJwM1oxMmJfN1M2MXN0TU1XNnF0VktzZEpmanVMbk5HbUdUcExhbm5EalR5T1RSSTV5TnJWT2tpRWFlQ2U2UGd6S1VyQ2NmR251cGZwcE92T0g3ZW5oX2JRdmVXX3A1YmhVV2o3SllrZlJUNGxJNHZyaGJtcmNDelFKdjVYX2pfLURSTEpzRGxQS0FjcEFsWGZ5QXRwdF9CQTEzUncwdnfSAaYDQVVfeXFMTmpEd25FcktpQzlNazVsXzJOS0xHcm5zZjFQVm9TZXQxbUphQldvWm5LZ2tRZWN6SUNLLXgyakMtanpaS0ZYSXpkMDViN05uZ25JX3JKQ1pUZ2ZDazE3b2hWOFN1bWZ4RGpnOC1YMURYd3gyZUJXSzFtdzF5VGtmQWJtNFpDY09mUnpUdkpLaFR4RFAzQzc0V0hTSUJpSVY0My1JN2dOVGNhdnNzV1RaZnZ3a2NHREtMSnowakNaZm1ZQ1ROSzFKQTFXX05qLVZxcFROVmlZU1JkSFhkWVlXdUIwSE5IWERxUWYyUUVWM2RjcXlSaEhYdndlTWNfT0RRT3FPSUtWdTdOVFhFcnlrYmpmOHN6amNBN3l3cDA3c2s2YWhoOW50eWNiNkF3WnJpc3R2YWt2Y0JEVldIMzJZTHRJeFNMWkpON01sQWFweF9TTnVScmtaZDRpc3FEUDF0ZlB6V25DSFR1Y0lMWDNLQTRGcHE5NHRfQUNDX3h4Q3d0TS0wUGRuSDZxUkZwWkc5VTNaOGxFbXZMR05vUk1ZaGZfbFhvN2c?oc=5",
+        "published": "Wed, 09 Dec 2026 18:13:35 GMT"
+      },
+      {
+        "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5",
+        "published": "Wed, 09 Dec 2026 20:23:00 GMT"
+      },
+      {
+        "title": "MARA Holdings Stock Jumps as Bitcoin, Ethereum Rally - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFBRLXc1dm4yQjVMTXY1dkl1RndkWHE0UmhiMFh2NWI0YzU4Z1A1RUkzRlZEV3QxNUF6UFRKZ2t0SFpDQ3RjT0hpbi1jTXhtQjdHbzZJOXEzQ21JMTF3OE1aUS0tU041QTRYZEJScWUyT2VCakFzU2thNEt0OFNOSTk0ZEtlUDQzUFZJMGx6U3RLVnB4UHRmb0hUVG85Nm9zYzZYcFloUzAyanZIc05NbmJ3?oc=5",
+        "published": "Wed, 09 Dec 2026 16:53:38 GMT"
+      },
+      {
+        "title": "Ethereum or Solana: Which Network’s Growth Creates More Demand for Its Token? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEJQU284ZnZ5MHB2SE5RRGZpSXNEQVlSREcweTVjUk9jaVA2SUxkaS1GTzU3a0xDOE9ZNFhYMjMyRXprR2RSaHk5OFB4elJJRXBHd1dFRHctMEZOTUNxb1BRU21Bb24wYlpuYjJJcGt5TF9EcFd1em16VjgwZ1h5SV8xdGM3VzBQeUQ1RXFpemU4VlNNTFFGQWpwZWVsekExNU9sc2ZPdlE4dUtjQlRJaHpkNE5SUEp0RkhKNjRNeVVnVUhFd2JQd1JpVDhnZw?oc=5",
+        "published": "Wed, 09 Dec 2026 21:37:00 GMT"
       },
       {
         "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook - CoinDesk",
@@ -60,29 +75,14 @@
         "published": "Wed, 09 Dec 2026 11:54:09 GMT"
       },
       {
-        "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTHZNUXZobGRWWWgzeldnZVM1a3ZsTXB3bGhMS1F5Z1VjczlaMnF1eDVPLXNmbWhsNHNxOTNmbDRCMEJKSlNIb3NhWU9ZcVNNU1F1Q1dRd2ZMWThUYnFMa3ZySzkwNkZ3MFJRbnpzZmd0R2RPSHZabF9ZU1c0NEJfcnRFbXpqdmh0ZllfWUZNZFlmakxadWl4d1dxMi1tQ0J1Yl9LQVRNQmlDSlVvZTVidEh5Tl8xYkswUjFaSWtzeFlKSjRsUUp3VXM4NkpwdUE0T2tLYzJLTEtrV0ZFdmlBYktwTlhONDA?oc=5",
-        "published": "Tue, 08 Dec 2026 22:58:49 GMT"
-      },
-      {
-        "title": "Will Ethereum Ever Recover? Here's What Ethereum Did After Every 65% Drop From Its All-Time High - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVGIyMFBFTFBUZVVyeGlmT1dFVDZJcmM4Vjd6eTlRejZaVHdnTk1FOVJrX2lBU2lXdl83R2IxVGZranp1a1FzMjQyc2JoS2hkeHgyUGtodW1IMUczWDJvMEFSTUV2MHNxamxFYnpNbkZ4WjJJMkUyTHpScXU2VEYzU2pKMkZUY1hUVWFVM3NSdWNzNEZyc0hncFk0WVR5WEt0WW12cERWVy13ZVFwaHFMSTdPS2dKMmEzbHBlSGJaNFJoMjFhWkFFcTFEU051S2FTeU55dHE5eUlCOWU3RlJEVTZrMGwySGc?oc=5",
-        "published": "Tue, 08 Dec 2026 21:49:00 GMT"
-      },
-      {
         "title": "Crypto Today: Bitcoin, Ethereum, XRP remain higher as Fed rate decision approaches - www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSFNzSnhYYnJMcE1YSThJUlZncEZ2Z0dibC1pcEtFcGRTYnhXaC1BeWlwRHFWTTd0YnM2SFRWT0tleHM1alcwMkNNWGd6d1RjUjZwcG9ZcVRfZjVQS3Bfa1UzUW8zWjRwRjBWd3V6RlZUZTZaZGFQQTJmVWwtcG8wdHJxbHVTY1R5NFBSelFnNHpZcG92RHZpdzkyWGhYYXpIdG92N280X0c3LUZMZ0t0cmY3SmNiTWNCVmhlWjJuSllselRhVTk0bXlxdHpQYnA0UFZTRA?oc=5",
-        "published": "Wed, 09 Dec 2026 10:41:40 GMT"
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSndGczdyX2ZjR2VFN01UZWE5WGxWaTRHQkQ5YWJ6QW1zeTRBUUZUa2pwQTRrSGRZOVRZUU8tRjVkYWFJdlJyYzlsbWFFaVFxVGM4eTJYeHFDTFFXbU1laXA1UFdMbi1fVnZIcDdLelZRaXlldWx4MHhFYlM5cTh1c3F1TS1Zc3FjNDNnRWplQUx4ckZLQVlDX3V6UmhYNW4teF9pU1JHOHI4cUpYOHVFZTFSOVFrU3QwYmhTanhlUXl6b0d1Q0xLNHlmMUFadTcxdWpkRTRTVQ?oc=5",
+        "published": "Wed, 09 Dec 2026 10:33:31 GMT"
       },
       {
-        "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVNXcnd6cFJWQWpKbG9FTzhZWFE3WXR3NElmMGRTR1oxeFpvWXJYUy1NVFVDN2tjeDVhblZ1MTBBWmxlZGk1QklqOW84MDdRLWZvNHJ4RzY3OFlzLXdZRkNzZllwUmZIaGp3NTI1UU5sMzZOTFFRaElIWXJtc1F3RHFXZ0ZuRVNnVkhnZnQxb044LVpw?oc=5",
-        "published": "Sun, 06 Dec 2026 22:57:45 GMT"
-      },
-      {
-        "title": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn’t Over Yet. - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
-        "published": "Mon, 07 Dec 2026 22:23:00 GMT"
+        "title": "Large cryptocurrencies climb on Bitcoin, Ethereum increases - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0podGo5QndFTTV6RFQ4dHNUS3ZEbS1PSGp4Njc3UDQ4VkJRbnZvMHo5SUYxRm5vMHpqU2p5MGpCNWJuSVhBRmtqVHlCdlh5RGtFVmVuMEc0VDVYMy1DRmpEWUVsTjFiazBIcTcybW1NaWZPMG9FRV9PQ2NJUVh4YlNyck5tanBNdmxTdkgzVHBMczEtVk0xbnRNdDBIRnZYOUVzaTctWG1VQnozZzJEUDR0LWI1VnBjN3c?oc=5",
+        "published": "Wed, 09 Dec 2026 15:00:00 GMT"
       }
     ]
   }
