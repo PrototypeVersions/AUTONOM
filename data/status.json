@@ -1,16 +1,16 @@
 {
   "market": {
     "status": "ok",
-    "last_success_at": "2026-12-10T11:24:36.620526+00:00",
-    "last_attempt_at": "2026-12-10T11:24:36.620526+00:00",
+    "last_success_at": "2026-12-10T13:32:55.400550+00:00",
+    "last_attempt_at": "2026-12-10T13:32:55.400550+00:00",
     "errors": []
   },
   "agent": {
     "connected": false,
     "label": "Scheduled decision files recorded; the engine does not authenticate model identity.",
-    "decision_files_seen": 49,
+    "decision_files_seen": 50,
     "last_decision_at": {
-      "stocks": "2026-12-03T13:32:06.585049+00:00",
+      "stocks": "2026-12-10T13:32:55.400550+00:00",
       "crypto": "2026-12-09T22:31:18.973191+00:00"
     }
   }
