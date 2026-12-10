@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T01:31:13.203941+00:00",
+  "as_of": "2026-12-10T03:49:49.886026+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -11,14 +11,14 @@
       },
       "AMZN": {
         "date": "2026-12-09",
-        "open": 259.88000488,
+        "open": 259.67001343,
         "close": 257.54998779,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-09",
-        "open": 284.39001465,
+        "open": 284.42999268,
         "close": 282.54000854,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
@@ -32,14 +32,14 @@
       },
       "NVDA": {
         "date": "2026-12-09",
-        "open": 129.97000122,
+        "open": 129.96000671,
         "close": 132.82000732,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
       },
       "QQQ": {
         "date": "2026-12-09",
-        "open": 646.60998535,
+        "open": 646.67999268,
         "close": 653.69000244,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
@@ -53,7 +53,7 @@
       },
       "TSLA": {
         "date": "2026-12-09",
-        "open": 359.57501221,
+        "open": 359.57998657,
         "close": 349.01998901,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
@@ -67,14 +67,14 @@
       },
       "RSP": {
         "date": "2026-12-09",
-        "open": 217.61500549,
+        "open": 217.61999512,
         "close": 218.25999451,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
       },
       "SGOV": {
         "date": "2026-12-09",
-        "open": 100.49839783,
+        "open": 100.4980011,
         "close": 100.48999786,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-09T14:30:00+00:00"
