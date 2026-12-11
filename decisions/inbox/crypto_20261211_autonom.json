@@ -1,0 +1,20 @@
+{
+  "id": "crypto_20261211_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-11T22:33:29Z",
+  "thesis": "Strategy v1 (2026-11-11). Retain existing BTC starter and cash; no new purchase or sale. Review next completed UTC candle, multiweek thesis. Collector Dec 11 18:13 UTC: Dec 10 Coinbase BTC close $46,884.03, 14.74% below SMA20 $54,990.4875, down from $58,740.672 five days earlier. Five-day return +8.973149%, improved from -10.367444% at entry decision, but partly reflects depressed comparison base; Dec 10 open $50,437.22 to close fell 7.04%. Farside-derived tracker fetched Dec 11 4:32am EST reports Dec 10 net ETF outflow $40.8m after three inflow days totaling $809.3m; TFTC checked 5am ET corroborates approximately $41m outflow. One negative session is not sustained withdrawals; demand remains fragile. Original filled decision crypto_20261209_autonom: close remains above $43,023.47 exit reference, five-day momentum improved, no verified new security impairment found (not proof of safety). Existing 4.66% exposure allows participation while limiting risk; selling now would incur about $0.07 modeled costs and abandon stabilization thesis before its conditions fail. Adding is unattractive given sharp daily reversal and declining average; cash remains preferable for incremental allocation. Reconsider sale on close below $43,023.47, sustained ETF withdrawals with deteriorating momentum, or credible security impairment; reconsider adding only with sustained higher closes and renewed demand or SMA recovery. ETH settlement and upgrade adaptability, SOL network usage, LINK oracle adoption and ADA adoption are distinct potential theses but no fresh corroborated token-value catalyst established; completed closes $1448.06, $57.94, $7.171 and $0.12426 respectively; other eligible assets lack collector marks. State and ledger confirm Dec 9 BUY filled Dec 10 bar, 0.000990836 BTC at $50,462.43861, $0.05 fee, no pending orders. Dec 10 common mark $996.404384 versus BTC benchmark $617.146375; cash $949.95, BTC mark $46.45. Benchmark lead $379.26 largely cash exposure, not validated forecasting skill. Today's ID absent from state, events and inbox. November review already saved; no strategy revision.",
+  "risk_notes": "HOLD zero incremental cost; existing BTC down about $3.60 including modeled entry costs. Cash risks missing recovery; BTC risks renewed decline. Hypothetical $50 addition exceeds $10 minimum and would remain below 35% cap with sufficient cash, but not warranted. ETF estimates may revise; Dec 11 final flows and independent security verification unavailable. No current quote substituted for completed bars. Paper only.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/history.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+    "https://bitcoinalmanack.com/etfs/bitcoin-etf-flow-tracker/",
+    "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+  ]
+}
