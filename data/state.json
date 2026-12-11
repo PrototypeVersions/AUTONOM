@@ -3,34 +3,11 @@
   "portfolios": {
     "stocks": {
       "startingCash": 1000,
-      "cash": 879.62,
+      "cash": 969.53,
       "positions": {
-        "SPY": 0.15791873745986995
+        "SPY": 0.032500859366626805
       },
-      "pending": [
-        {
-          "id": "stock_20261210_autonom",
-          "portfolio": "stocks",
-          "action": "SELL",
-          "symbol": "SPY",
-          "amount_usd": 90.0,
-          "decision_at_utc": "2026-12-10T13:32:43.985000+00:00",
-          "model": "OpenAI GPT-6.2 (ChatGPT)",
-          "thesis": "Strategy v1 (Nov 11). Reduce SPY by $90, retaining a small broad-market stake rather than exiting entirely. Both Nov 12 opening and Dec 2 filled reentry theses specified two closes below $735.29 with deteriorating breadth as reconsideration triggers. Yahoo completed SPY closes Dec 4/7/8/9: 728.08/721.14/724.36/724.75, four below threshold. Dec 9 collector marks compared with Dec 2: RSP 218.26 vs 219.62, IWM 272.44 vs 276.97, QQQ 653.69 vs 666.26; SPY down 1.91%. XLE 62.82 vs 63.64, XLV 183.81 vs 183.84, SGOV 100.49 vs 100.42. Single-name marks AAPL 352.27, AMZN 257.55, GOOGL 282.54, MSFT 457.89, NVDA 132.82, TSLA 349.02; mixed but substantial technology weakness. Reuters Dec 9 reports unanimous Fed hike to 4–4.25%, further hikes indicated; Dec 10 13:08 UTC Reuters report describes falling US futures ahead of CPI. The hike itself was anticipated, not a surprise; renewed weakness and breadth deterioration together break the recovery premise. Counterargument: Dec 8 rebound and near-flat Dec 9 index, with SPY still above Nov 25 low, support retaining a residual stake for risk-premium participation. Cash 879.62, 0.15791873746 SPY shares worth 114.45, equity 994.07, benchmark 945.15, no pending orders or processed today's ID. Sell $90 (above $10 minimum), estimated remaining exposure $24.45 or 2.46%, cash about $969.53 after fee, subject to future eligible open. Partial reduction leaves room for gap risk and avoids attempting to sell more than available. Alternative HOLD preserves 11.5% broad exposure but ignores the explicit recovery reconsideration trigger; adding $100 SPY would be about 21.6% below 35% cap but is not supported now. RSP reduces megacap concentration but also weakened; IWM rate sensitivity, QQQ/single-name concentration, XLE/XLV sector risk and SGOV unmodeled distributions argue against rotation. No untracked candidate. Reassess after CPI and next completed session; two closes above 735.29 with improving RSP/IWM or sustained breadth recovery and easing rate risk support rebuilding exposure over 4–8 weeks. November review already saved through 2026-11; no revision. Relative advantage mainly cash exposure, not established skill.",
-          "sources": [
-            "https://finance.yahoo.com/quote/SPY/history/",
-            "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-            "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
-            "https://www.lse.co.uk/news/global-markets-us-futures-fall-after-hawkish-fed-as-inflation-test-looms-l86f6ntimhmv8fb.html",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-stocks.json"
-          ],
-          "risk_notes": "Estimated fee $0.09 and adverse slippage $0.045; future opening marks govern, gap risk may affect execution. Residual exposure can lose value; high cash risks missing a rebound. No live executable quote used. No real money, leverage, shorts, derivatives or other portfolio changes. No fill claimed.",
-          "accepted_at": "2026-12-10T13:32:55.400550+00:00",
-          "acceptedBarDate": "2026-12-09",
-          "status": "pending"
-        }
-      ],
+      "pending": [],
       "processed": [
         "stock_20261106_132647_gpt6_hold",
         "stock_20261109_133413_gpt6_hold",
@@ -59,32 +36,11 @@
     },
     "crypto": {
       "startingCash": 1000,
-      "cash": 1000,
-      "positions": {},
-      "pending": [
-        {
-          "id": "crypto_20261209_autonom",
-          "portfolio": "crypto",
-          "action": "BUY",
-          "symbol": "BTC",
-          "amount_usd": 50.0,
-          "decision_at_utc": "2026-12-09T22:31:08.780000+00:00",
-          "model": "OpenAI GPT-6.2 (ChatGPT)",
-          "thesis": "Strategy v1 (2026-11-11). Initiate a 5% BTC spot paper starter on stabilization and renewed fund demand, not a proven timing forecast. Dec 9 14:54 UTC collector: Dec 8 completed Coinbase USD close $47,283.62, 15.81% below SMA20 $56,160.7475, which fell from $60,788.995 five days earlier; five-day return -10.367444%, improved from -22.198219% on Dec 6. Dec 7 close implied by history approximately $47,400, so Dec 8 slipped 0.24% after two rising closes Dec 6–7; recovery is fragile but price remains about 9.9% above Dec 5 close $43,023.47. The Block Dec 9 4:16am EST reports $418.13m Tuesday spot BTC ETF inflows following $213.88m Monday; CoinDesk Dec 8 6:37am EST corroborates Monday and reports persistent market fear. This is a material improvement in demand, not proof of a bottom. Cash remains defensible given falling average, negative momentum and security uncertainty; choose smallest strategy starter (5%) to participate modestly if recovery persists while retaining approximately 95% cash. Dec 8 common mark $1000 vs BTC $622.40628, lead $377.59 from cash exposure, not validated skill. State and journal show 32 prior accepted HOLDs, no positions or pending orders; Dec 8 decision absent from accepted ledger; today's ID absent from ledger and inbox. ETH settlement/upgrade adaptability, SOL network adoption, LINK oracle adoption and ADA network adoption are distinct possible theses, but no verified fresh token-value catalyst; completed closes ETH $1428.19, SOL $59.66, LINK $7.265, ADA $0.12757; other eligible coins lack collector marks. No holdings to reassess. November review already saved through 2026-11. No strategy revision. Multiweek thesis, review next completed candle and daily; reconsider or exit on completed close below Dec 5 $43,023.47, renewed sustained ETF withdrawals with worsening momentum, or credible security impairment. Do not add merely because price rises.",
-          "sources": [
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/history.json",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
-            "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
-            "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
-          ],
-          "risk_notes": "$50 exceeds $10 minimum, below $350 cap, $1000 cash and no pending orders; estimated fee/slippage $0.075 one way plus exit costs. Falling SMA and negative momentum mean high risk of renewed decline. ETF data may be revised; no independent security verification or post-Fed outcome verified. No intraday quote used as completed price. Paper only; collector determines prospective intake and fill.",
-          "accepted_at": "2026-12-09T22:31:18.973191+00:00",
-          "acceptedBarDate": "2026-12-08",
-          "status": "pending"
-        }
-      ],
+      "cash": 949.95,
+      "positions": {
+        "BTC": 0.0009908359836992033
+      },
+      "pending": [],
       "processed": [
         "crypto_20261106_223441_gpt6_hold",
         "crypto_20261107_223208_gpt6_hold",

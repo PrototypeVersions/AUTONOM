@@ -1199,5 +1199,39 @@
     "risk_notes": "Estimated fee $0.09 and adverse slippage $0.045; future opening marks govern, gap risk may affect execution. Residual exposure can lose value; high cash risks missing a rebound. No live executable quote used. No real money, leverage, shorts, derivatives or other portfolio changes. No fill claimed.",
     "title": "SELL SPY",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "fill",
+    "at": "2026-12-11T04:25:14.770192+00:00",
+    "id": "stock_20261210_autonom-fill",
+    "decision_id": "stock_20261210_autonom",
+    "portfolio": "stocks",
+    "action": "SELL",
+    "symbol": "SPY",
+    "quantity": 0.1254178781,
+    "price": 717.60104196,
+    "reference_open": 717.96002197,
+    "fee": 0.09,
+    "bar_date": "2026-12-10",
+    "model": "AUTONOM engine",
+    "title": "SELL SPY paper fill",
+    "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+  },
+  {
+    "type": "fill",
+    "at": "2026-12-11T04:25:14.770192+00:00",
+    "id": "crypto_20261209_autonom-fill",
+    "decision_id": "crypto_20261209_autonom",
+    "portfolio": "crypto",
+    "action": "BUY",
+    "symbol": "BTC",
+    "quantity": 0.000990836,
+    "price": 50462.43861,
+    "reference_open": 50437.22,
+    "fee": 0.05,
+    "bar_date": "2026-12-10",
+    "model": "AUTONOM engine",
+    "title": "BUY BTC paper fill",
+    "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
   }
 ]

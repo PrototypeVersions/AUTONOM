@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T16:53:38.226651+00:00",
+  "as_of": "2026-12-11T04:25:14.770192+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -278,7 +278,34 @@
       "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
     }
   ],
-  "positions": {},
+  "positions": {
+    "BTC": {
+      "opening_buy": {
+        "type": "decision",
+        "at": "2026-12-09T22:31:18.973191+00:00",
+        "id": "crypto_20261209_autonom",
+        "portfolio": "crypto",
+        "action": "BUY",
+        "symbol": "BTC",
+        "amount_usd": 50.0,
+        "decision_at_utc": "2026-12-09T22:31:08.780000+00:00",
+        "model": "OpenAI GPT-6.2 (ChatGPT)",
+        "thesis": "Strategy v1 (2026-11-11). Initiate a 5% BTC spot paper starter on stabilization and renewed fund demand, not a proven timing forecast. Dec 9 14:54 UTC collector: Dec 8 completed Coinbase USD close $47,283.62, 15.81% below SMA20 $56,160.7475, which fell from $60,788.995 five days earlier; five-day return -10.367444%, improved from -22.198219% on Dec 6. Dec 7 close implied by history approximately $47,400, so Dec 8 slipped 0.24% after two rising closes Dec 6–7; recovery is fragile but price remains about 9.9% above Dec 5 close $43,023.47. The Block Dec 9 4:16am EST reports $418.13m Tuesday spot BTC ETF inflows following $213.88m Monday; CoinDesk Dec 8 6:37am EST corroborates Monday and reports persistent market fear. This is a material improvement in demand, not proof of a bottom. Cash remains defensible given falling average, negative momentum and security uncertainty; choose smallest strategy starter (5%) to participate modestly if recovery persists while retaining approximately 95% cash. Dec 8 common mark $1000 vs BTC $622.40628, lead $377.59 from cash exposure, not validated skill. State and journal show 32 prior accepted HOLDs, no positions or pending orders; Dec 8 decision absent from accepted ledger; today's ID absent from ledger and inbox. ETH settlement/upgrade adaptability, SOL network adoption, LINK oracle adoption and ADA network adoption are distinct possible theses, but no verified fresh token-value catalyst; completed closes ETH $1428.19, SOL $59.66, LINK $7.265, ADA $0.12757; other eligible coins lack collector marks. No holdings to reassess. November review already saved through 2026-11. No strategy revision. Multiweek thesis, review next completed candle and daily; reconsider or exit on completed close below Dec 5 $43,023.47, renewed sustained ETF withdrawals with worsening momentum, or credible security impairment. Do not add merely because price rises.",
+        "sources": [
+          "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+          "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/history.json",
+          "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+          "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+          "https://github.com/PrototypeVersions/AUTONOM/blob/main/strategy/lessons-crypto.md",
+          "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+        ],
+        "risk_notes": "$50 exceeds $10 minimum, below $350 cap, $1000 cash and no pending orders; estimated fee/slippage $0.075 one way plus exit costs. Falling SMA and negative momentum mean high risk of renewed decline. ETF data may be revised; no independent security verification or post-Fed outcome verified. No intraday quote used as completed price. Paper only; collector determines prospective intake and fill.",
+        "title": "BUY BTC",
+        "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+      },
+      "latest_filled_buy": null
+    }
+  },
   "prior_month": {
     "month": "2026-11",
     "decision_ids": [
