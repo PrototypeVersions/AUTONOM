@@ -1,12 +1,7 @@
 {
-  "as_of": "2026-12-12T04:12:45.465515+00:00",
+  "as_of": "2026-12-12T06:15:29.533158+00:00",
   "items": {
     "stocks": [
-      {
-        "title": "Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmY2cTlyTDYtbjdaLURTSjZBODZCLUpodUU0cnkwQWRPaGJoemd4Z09iYnpvc0trUHVGS09GYVRkbk96MHUwUmx5akNJUHF3WGI3b0Nhc2pya3dSckRCdUVDa2x0XzAwSmZHZC1KM2liWVF0TW56SzluUTl3WlJsTXhXUmrSAYoBQVVfeXFMT0EtWWFLY1E0NmRuSVh6WmZ2NnRHNW93VmxlcTRNYzRId200czNNd3FmckZVMzZ3QzdaUlpsdWpRSXNmT2Vqb1Btb0Y1NFhMR2cyWUJwZWZyd0VUdWpGMExkNFhMT1BiUW5nelVoeWo3QmdTYm1vY25uc0pmVTJOcGV1TDhBZkhuRnZB?oc=5",
-        "published": "Fri, 11 Dec 2026 16:38:56 GMT"
-      },
       {
         "title": "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSjdMU3lValA0VC1mNkttTW1TcDZlSUhMLW5GUDFDTXo5UFJ4NkNhVXFBc2wtMnRhTTM5NGZqSzJrMGtlc0U1eUp1aml1OVpVZzVvMnEzRTVHUjZHU3NNRVJiRGsyRkFrMUd2X01XaFZoeTR5OXc?oc=5",
@@ -38,6 +33,11 @@
         "published": "Thu, 10 Dec 2026 21:12:28 GMT"
       },
       {
+        "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaC16a244ZEw1NG5lLXJxMXR5MmlZakdJU3B6YXF0d3R1bEdoTGJpakUwS2k4Rlh2bUhvTlBLMHI0cjI2N2swSHRTVURWODhpVTM2T2tnOVBlaUxyRzlWaWpGZ2VLLWlVWVFqOURFRlNLSHZNS3NoWUFOS29jSzcyd05Qb0ZwbnhERGJfbDdJWTgwbG13bEptVzkzclhJUE1FUEhLYzBmb21NS2szTkd5X21meWxhZXhXNHNQLUpB?oc=5",
+        "published": "Wed, 09 Dec 2026 22:44:22 GMT"
+      },
+      {
         "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
         "published": "Tue, 08 Dec 2026 14:40:59 GMT"
@@ -45,9 +45,9 @@
     ],
     "crypto": [
       {
-        "title": "What Coinbase’s Quantum Upgrade Means for Bitcoin, Ethereum and XRP Holders - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd3dDVW9hb3dCSXItUURNZzdmMW92MjdOMEU5Q240c3BpdWVtT0dBUEZxOWhjVlN3a095VXlvYVhvSU9US0hsM3BTOHRac3NOQjU1bWJHdGotS1dYbGNXRjV6RlRSbEgyNDlDNWYzRjlZTWVrR19IMER3eUNKaUNhM29pVVg0VkhmdEItRGdjeHROWDZxelE1YXhBd0ltUEs3SzlGd1Q2RzhLaWZtTGx0LXAxWnAwU3dpX0NJaTliX0ZDMXJLdXZPclR0Q2g?oc=5",
-        "published": "Fri, 11 Dec 2026 16:06:00 GMT"
+        "title": "ChatGPT Predicts Ethereum and Solana Prices if Crypto Enters a Bull Market in 2027 - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMktFeVdGb3dPd012YlNzV1V6TjRhMDRjV29vU0hrd0R1dl95ZU56ZGVFdDd4SWVoTE9vZFRrWVplY2Q4R3RaeWxlX1Jvc25ybTN6b2tQVUxobERnZ1ljS1VjY1A2aldPNk5ROWh3RkJ1R05UWHNNdDktNXZ2NG1CRVpyQVU3R0dkSTZWZDNTcVRaLXYtS0owY3Z0TFYzLUJ6eXRMaGtXOGZCYV9pTS1ITkkzd2Rfd1JRVEQtdUZvc2hOT0lyVV9yZmRTQ3RyYnJOWGx2YjBrbGU?oc=5",
+        "published": "Fri, 11 Dec 2026 18:07:00 GMT"
       },
       {
         "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance",
@@ -55,14 +55,14 @@
         "published": "Fri, 11 Dec 2026 20:52:00 GMT"
       },
       {
-        "title": "What Coinbase’s Quantum Upgrade Means for Bitcoin, Ethereum and XRP Holders - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOThYTEZRai02Mk05RkIzcURWQ29feWozVnVpLWVMT1FKdkhKdjRHci11cU1wSmFNNEJIbmpQU3F3NVBFdW1YMWlnU3lEUHF3aUhRUUp5bVVHN1FQdzlmRHY2MFBDRExWUkZPNmg4MWdKRHBTRmFGcnM2OHZSeUVFQUFnTHloT1B5T2tzMVhtckJtODVhdW56OGp1dkgyNk4xd2tvZFJVQnAwQTExb3JPOGw3eGE4TTEwVHNhb2dnaFZpYXhLdWJYenFaQlQ5WFBncm03SHFfY05yWXJ0OFV4Sm1IYXdXRTVyeXlZYW1mVQ?oc=5",
-        "published": "Fri, 11 Dec 2026 16:23:18 GMT"
-      },
-      {
         "title": "Bitcoin, Ethereum and XRP Price Prediction Ahead - Coinpedia",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDBQNnJvRHRCdXFNMi0tendBcVFUMUUwS1pyVkFuQ0hEY1pvdk4zd3Vabk5EN1NiVkRjTWpyRDJWOGIzX2JOVjhVLS1RWjNxa1lrX2xKOUw2S1gyM2N1TlEtRi1LUUhuazNDREQwdjNtX1NnTndsTUd2S1N5UGxKc1pPcm1xODJzdUZablVxdzXSAZYBQVVfeXFMUDhnN08zQnhQSWIzYy1QcUJjR08tZ001OU5PcVo3d2ptM0J4d2ZwbjBxQ1J2VWpIc0NaOXFfX3pSRk9nX1dqZXkyY1BWNE53SjRHUmU3Uktrb0UtMjltajZ5MXRON19ub3pDZE1uTlJkaVliWmNVOElmYnVhNmVsX2lfWGFFb3BUczJ2amtjT25XaVRNT2lB?oc=5",
         "published": "Thu, 10 Dec 2026 08:03:03 GMT"
+      },
+      {
+        "title": "What Coinbase’s Quantum Upgrade Means for Bitcoin, Ethereum and XRP Holders - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOThYTEZRai02Mk05RkIzcURWQ29feWozVnVpLWVMT1FKdkhKdjRHci11cU1wSmFNNEJIbmpQU3F3NVBFdW1YMWlnU3lEUHF3aUhRUUp5bVVHN1FQdzlmRHY2MFBDRExWUkZPNmg4MWdKRHBTRmFGcnM2OHZSeUVFQUFnTHloT1B5T2tzMVhtckJtODVhdW56OGp1dkgyNk4xd2tvZFJVQnAwQTExb3JPOGw3eGE4TTEwVHNhb2dnaFZpYXhLdWJYenFaQlQ5WFBncm03SHFfY05yWXJ0OFV4Sm1IYXdXRTVyeXlZYW1mVQ?oc=5",
+        "published": "Fri, 11 Dec 2026 16:23:18 GMT"
       },
       {
         "title": "Analyst reveals worst-case price targets for Bitcoin, Ethereum, XRP - Crypto News",
@@ -70,14 +70,14 @@
         "published": "Thu, 10 Dec 2026 10:16:52 GMT"
       },
       {
+        "title": "Crypto Market Update: Bitcoin Price Drops to US$40,000 Level - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEU0X0dPMmFwazc0Z0haYmd4YkY2Sy1FVnMxV2VhTkhwMWllbHBjZlRxMDA0N2xPaVFEYzA1QTlhQ2ZWbEtocUl6Mmw4Mk1ad0NQdVFIc1UtQVdDMmtZR3owWXMxZ2l2Qms4emZBR1VkNy1PSW5lZ2stNUNDZmZfVUQtcjdrSVoxTTd4dVhpRXY?oc=5",
+        "published": "Mon, 07 Dec 2026 20:05:00 GMT"
+      },
+      {
         "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Benzinga",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZqZjlva0ZMTHA5TmhwV2t2YS02RE9kQ29JY2I4UGM0T3lHUWNsSDd2Qkstcm1ZYThGRjAwejFLaEFUN2ZGOGlsN2Ywdk1UT1FPX1BHUDVqTEVwcGE3VjdudVVKcjNFTzVxQ3ZXNnplMEI0TExSamNISmRiTGpzTUNmT1VKRmlpN0xncjd3YzZmVUJ3dEQ5U3REQ0gydklzb2hRQ1dzR3d1VmlyUGNOUHVtTQ?oc=5",
         "published": "Fri, 11 Dec 2026 02:03:31 GMT"
-      },
-      {
-        "title": "Crypto Market Update: SEC Proposes Crypto Custody Path for Broker-Dealers - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGo5dnlpTzFxVnc3bkwzeXlaUkpQSmZMRTBxZm11Q1dpQ1czNmJjNUkzTHQtckhDM2lWem5BTUo4WnI1MURlWWI5MEN0aThKdDhCenBBa253SFZ3Tkh4enRUR0NjTEc3c3ZSaFgzRlBmT3FQMzBDYTRWN3kxXzJuUXpGdGVuWGlubFlQYVRldDhRYlVjMGxkVlFZTUc2bVZnTnc?oc=5",
-        "published": "Mon, 07 Dec 2026 20:05:00 GMT"
       },
       {
         "title": "Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database",
