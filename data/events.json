@@ -1256,5 +1256,28 @@
     "risk_notes": "HOLD zero incremental cost; existing BTC down about $3.60 including modeled entry costs. Cash risks missing recovery; BTC risks renewed decline. Hypothetical $50 addition exceeds $10 minimum and would remain below 35% cap with sufficient cash, but not warranted. ETF estimates may revise; Dec 11 final flows and independent security verification unavailable. No current quote substituted for completed bars. Paper only.",
     "title": "HOLD / no trade",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-13T22:34:47.924914+00:00",
+    "id": "crypto_20261213_autonom",
+    "portfolio": "crypto",
+    "action": "HOLD",
+    "symbol": "",
+    "amount_usd": 0.0,
+    "decision_at_utc": "2026-12-13T22:34:37.530000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (2026-11-11). Retain BTC starter and cash; review next completed UTC candle and next ETF session. Dec 13 16:00 UTC collector: Dec 12 completed Coinbase BTC close $47,606.49, +1.43% from open, 11.27% below SMA20 $53,654.3115, down from $56,944.876 five days earlier; five-day return +0.437604%, down from +8.973149% Dec 10. Original filled BUY crypto_20261209_autonom: price remains above $43,023.47 exit reference, but demand and momentum warning now materially closer to triggering exit. The Block Dec 12 2:01pm EST reports $570.9m weekly ETF inflows ending six-week outflow streak; TFTC checked Dec 13 5am ET reports month-to-date -$804.5m; finalized Dec 10 and 11 withdrawals total about $238m. Two negative sessions and slowing momentum warrant explicit reconsideration, but positive weekly demand, latest rising candle and still-positive five-day return support retaining small exposure rather than treating two sessions as a durable reversal. No verified new security impairment, not proof of safety. Exit reconsideration on close below $43,023.47 or further sustained withdrawals with weakening momentum (especially negative five-day return), or credible security impairment. No addition while SMA falling and demand mixed. ETH settlement thesis faces 11 consecutive negative ETF weeks per The Block; SOL network usage, LINK oracle adoption and ADA adoption lack verified fresh token-value catalyst; Dec 12 closes ETH $1457.75, SOL $57.09, LINK $7.124, ADA $0.12341. Other eligible coins lack current collector marks. State and event ledger confirm 0.0009908359836992033 BTC, $949.95 cash, no pending orders, original $50 fill at $50,462.43861 with $0.05 fee. Common Dec 12 computed equity $997.12 versus BTC benchmark $626.66, lead $370.46 primarily cash exposure, not validated timing skill. Today's ID absent from processed ledger and inbox. November review already saved; no strategy revision.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+      "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    ],
+    "risk_notes": "HOLD zero incremental costs; BTC mark $47.17 (4.73% equity), estimated sale costs $0.07; existing position down $2.88 including entry costs. Hypothetical $50 addition exceeds $10 minimum and remains below 35% cap with sufficient cash, but not warranted. Cash risks missed upside, BTC risks renewed decline. ETF estimates may revise and are not causal proof; independent security verification unavailable. No intraday quote substituted for completed prices. Paper only.",
+    "title": "HOLD / no trade",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
