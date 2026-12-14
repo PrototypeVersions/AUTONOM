@@ -1,11 +1,16 @@
 {
-  "as_of": "2026-12-13T22:34:47.924914+00:00",
+  "as_of": "2026-12-14T10:54:50.543121+00:00",
   "items": {
     "stocks": [
       {
-        "title": "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSjdMU3lValA0VC1mNkttTW1TcDZlSUhMLW5GUDFDTXo5UFJ4NkNhVXFBc2wtMnRhTTM5NGZqSzJrMGtlc0U1eUp1aml1OVpVZzVvMnEzRTVHUjZHU3NNRVJiRGsyRkFrMUd2X01XaFZoeTR5OXc?oc=5",
-        "published": "Fri, 11 Dec 2026 10:15:00 GMT"
+        "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmlaLS01YThYTTNTWEhPWTEwcDJVRlp4YzE2VmdiaktfOHgtQ1dEY1RVTTUtNE5mVjFvUXlKanREbzNSZUZEMGtxOTVCVVlBOHdJOWZxZUdKUERHcHZQUkVDdWtjOFNSYWFweFZSWjJLTXhPa2JNTERER3RGaWY3Wk5xMlNWcFkwOTExNC1EeVdxbE1CN0Z2UTJYSUlsT2Fu?oc=5",
+        "published": "Mon, 14 Dec 2026 01:13:00 GMT"
+      },
+      {
+        "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93UGprMWUyX1VQdjNLazNGTTJkMlk2VllTOWZfMDA5RkVvVThhZ0ZuSUNZZDFoQlhCTjF3U05laTZVb1UyQUlEZFVid2N5cnR1TWNoazJ6dWZIcTVFa2ZwazFrSzJRZURndlZrWUVQUFd0SDB5c3R0Ym5B?oc=5",
+        "published": "Sun, 13 Dec 2026 23:05:00 GMT"
       },
       {
         "title": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
@@ -13,41 +18,46 @@
         "published": "Fri, 11 Dec 2026 10:10:00 GMT"
       },
       {
+        "title": "Futures Rise: Two AI Giants Loom - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+        "published": "Mon, 14 Dec 2026 04:05:00 GMT"
+      },
+      {
         "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says This Happens Next in 2027 - The Motley Fool",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0tyZXduOVBwUzVYdmZRSWtTNVlSWmdiUk93Mk80LUVsUU9CcGpkN1NKOHl1YmtnMWJ3am9JSmlpZTZGUE9jcXVhcWgzZmRUNUNPN0lYQjVnLXhxY2tuNk5hWDkxRTdmRll5aVRLbl81a1hteXdEbDNLUURKeUNDUm9YQVZsN25RNkUyWVVLUHpleDZTZXNN?oc=5",
         "published": "Sun, 13 Dec 2026 09:48:02 GMT"
       },
       {
-        "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead - Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
-        "published": "Sun, 13 Dec 2026 20:45:00 GMT"
+        "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set for gains after tech selloff; Oracle results on tap: live updates - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjQwbW5PZFFlZkFXRUU0NzVWTDUxZDlyNURfVHRrV2I5emdLLTJrbF9kRXBKVTFySm1qbDIzSXM3NjQybGV0dVZpdk9fNmFmX2lQS2dOVzZVZVZtY3NfWGlZNXZJZUdjZHFDR3pSdTNsa253NTd1YXRoV2kxX3VJMFpUbUhDZmhXdGNMcndkaWl1WnI3YzBrVnVDUklLOTEzekNWZm5veFRsWU9TaHhQWVoxY2pFSDFaQmF0Rk1RQS0?oc=5",
+        "published": "Mon, 14 Dec 2026 09:42:00 GMT"
       },
       {
-        "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
-        "published": "Thu, 10 Dec 2026 18:55:00 GMT"
+        "title": "Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs (NVDA) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZERFbDBubkw4ZlFfeWR0dlI1N2NjZ1dOZFlGVFhOa0tETVpBcEVtUGtXSU9STjFOWlczN3JPbWlNWTlvYnl4TUprcDBoOFpXdVh0aXlPRzFnRFo3WUVhWUozOWVydHhNLWVqZzZOOExlNTljSnhjZndKZHNHTjR5ekZXaE9TZW9TN2VyeHJEczlHTU14R25XUnpLQWNtZ2pSbUg3bC05QWNObjRmbkpOQTgtOWtnek5R?oc=5",
+        "published": "Sun, 13 Dec 2026 16:33:10 GMT"
       },
       {
         "title": "Investors seek balm in tech earnings after bruising week By Reuters - Investing.com",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnNqRGRZYUpQYzgtZ1FzNENUYU1NeDluUWwta25SVmlSRWtZRTdLemlwSXhXeGh6cUtBM0VkZExjQXhyY0s4UXBCbjhPaVlSS2ZnTk11WVFVZGxfYzBXUTI4bjBJM3Z0aDZva0N4YWFoczFwZUFMRWJYM0tZWlFGTy01UXVvWXdZei05NWlIZEdOUGVCMVFnUElhbnR6VVNDVE1sOFJjOURnRm1G?oc=5",
         "published": "Sun, 13 Dec 2026 14:06:05 GMT"
-      },
-      {
-        "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU203X3YwekpYdWpnWExaaGVHdzd1aEQxTUdObzkyRnAxUlhxVTUyLVA0Uk1Tbm5DcXFoZGRNUUlIRzJDWTZTam8wUmZ4b3Q5d1RtaHl3ZGNIN3AzdFJxQ1UyZXI3SDhmNzk4Z1ZFaTRGT3hiaFRDMUVvVHpXdF9INFBtVmFIQkZMV3NFSElrZnNLeWF4b3lF?oc=5",
-        "published": "Sun, 13 Dec 2026 17:20:49 GMT"
-      },
-      {
-        "title": "Stock Futures Poised to Trade Ahead of Oracle, Micron Earnings - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93UGprMWUyX1VQdjNLazNGTTJkMlk2VllTOWZfMDA5RkVvVThhZ0ZuSUNZZDFoQlhCTjF3U05laTZVb1UyQUlEZFVid2N5cnR1TWNoazJ6dWZIcTVFa2ZwazFrSzJRZURndlZrWUVQUFd0SDB5c3R0Ym5B?oc=5",
-        "published": "Sun, 13 Dec 2026 20:37:00 GMT"
       }
     ],
     "crypto": [
       {
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sa - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmsyaFBHZ3NPWm1KYndfS0prMnpDYXczU0xkeHpkN2p4R1JFZ0h2Q1BjbmdTenZwN1FIQ0NVTllQV1ZVNkNBOG1BSDE5V0YzazlsYVd5YWxSOEVHZGxSRGxNR3hNNEJDd0d1RURySU1fZzJkWW5CMmtHUUZESWVhYlpEU0JlRlAwMXlsRXBuaTVvMi0zMmpYNlplZkpaOGoyc3NzclpPa3pKRVNISnBoQVdSbw?oc=5",
+        "published": "Mon, 14 Dec 2026 02:04:37 GMT"
+      },
+      {
         "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5",
         "published": "Sun, 13 Dec 2026 22:21:00 GMT"
+      },
+      {
+        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZFZ0TFFYZGx5TFJ2NDlYMV95MkFnaTFGNjNtUlVqbVZZUFZfajluUGlHd2NJNkY5dVRKeXFQTEVXMzNiQjIyRkJlTWdGUFhVWXdUSFBfZktrejVJV1p1RGQ4aThIeks5eHpIT0s4TkFxSWVqcFR4a3RGS0xiTG5BTXA2NlowTm15dnZNanAwVks0YkRRMERaMFlyUXQ0R0RuMmllczBjZWhLakJxOUw5VHhSaWVhMHZHOVNQaWlFX2dhUk1sMmRmYk1ycXlRVjJyeEctTmdrM3lZbUNVam9oczhEbWE1RGtVWlp6OWVjTlp4a28?oc=5",
+        "published": "Mon, 14 Dec 2026 03:49:49 GMT"
       },
       {
         "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley Fool",
@@ -60,29 +70,19 @@
         "published": "Sat, 12 Dec 2026 11:18:00 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZqZjlva0ZMTHA5TmhwV2t2YS02RE9kQ29JY2I4UGM0T3lHUWNsSDd2Qkstcm1ZYThGRjAwejFLaEFUN2ZGOGlsN2Ywdk1UT1FPX1BHUDVqTEVwcGE3VjdudVVKcjNFTzVxQ3ZXNnplMEI0TExSamNISmRiTGpzTUNmT1VKRmlpN0xncjd3YzZmVUJ3dEQ5U3REQ0gydklzb2hRQ1dzR3d1VmlyUGNOUHVtTQ?oc=5",
-        "published": "Fri, 11 Dec 2026 02:03:31 GMT"
+        "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmEzLUFOSTBkbHJHaTg0SXhyOUxvdzJ4UUgzLXRFT21BOTMySV9VcVExTEdSRkVPdUxnRklHM0J3U3hULTd0ZUl4S3ZxSWpXbl9CYjREdTZtci1MQzdZeEdzTFM1M3JjRUFtZmk4SG9hS25uYkxHaW5rcXZwcmhrdVZBYmxwQUlDYWRtb2lrT3BZNjg?oc=5",
+        "published": "Mon, 14 Dec 2026 10:51:41 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum and XRP Price Prediction Ahead - Coinpedia",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDBQNnJvRHRCdXFNMi0tendBcVFUMUUwS1pyVkFuQ0hEY1pvdk4zd3Vabk5EN1NiVkRjTWpyRDJWOGIzX2JOVjhVLS1RWjNxa1lrX2xKOUw2S1gyM2N1TlEtRi1LUUhuazNDREQwdjNtX1NnTndsTUd2S1N5UGxKc1pPcm1xODJzdUZablVxdzXSAZYBQVVfeXFMUDhnN08zQnhQSWIzYy1QcUJjR08tZ001OU5PcVo3d2ptM0J4d2ZwbjBxQ1J2VWpIc0NaOXFfX3pSRk9nX1dqZXkyY1BWNE53SjRHUmU3Uktrb0UtMjltajZ5MXRON19ub3pDZE1uTlJkaVliWmNVOElmYnVhNmVsX2lfWGFFb3BUczJ2amtjT25XaVRNT2lB?oc=5",
-        "published": "Thu, 10 Dec 2026 08:03:03 GMT"
+        "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbnpDNFV6TnV2cGNvQ2tvbTZQWDd6YjNmS0ZLakxTa3VwWElfSXR1MEYyX3FzTEE1WVY3NmRhUDB4TzAyaHlDNjZYVm1Zd2NSX2hCaVZhTGZTaXNZX2luTWIxNjNwZ1RWWDVmeWFHU2pvREY1R1FSZ2NiQzg1Mk5xaWNKaXFxQVJSWDFZOExJaHF3bWU0RW1FU2dLY1dPSV9XVjVOdUdfLUFGcGREMWMxUnlIVmU2c0pIWWtfQ0pra0lnaXd6ZEV0endTcHNwX2NoNlJSSGhwZTBQcG9oY0FLdjRjdXE0T1B6ZDdyUQ?oc=5",
+        "published": "Sun, 13 Dec 2026 22:33:26 GMT"
       },
       {
-        "title": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTG5yMEM0cDZDVmo0TVZ5WVpXWDhiaG80YXBjaGgyR2hCQmZaUjNWVkhVTXd6c2FpTjZBQkJRZjJ5NE1ZbmpGSUtiY0w2R2xFNEYxOWZZMGtCWUFlQmUydzhQbnhMcFBkczRVTnFZVXEwcXdiX3hyOHZTS3VnQU53WldaZ2FrdmdMWGt2YkFRVElSa2ZhRllScnQwUnNwemQzLUdyTTJ5NDBkSnpiVzBXdFRCSUJPV2g2S3JBZDJucXl3elhyd0Z1N3RpZ09faUJEUnBMaWhsUVA1TURFUmlGTjRnZ0RlZ01QY3BmN3VTS2Jrd0xfWFJXYllIWUR0OTQ?oc=5",
-        "published": "Sun, 13 Dec 2026 10:31:30 GMT"
-      },
-      {
-        "title": "Can Ethereum price rally to $1,800? Analysts weigh in on ETH outlook - Crypto News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGlVQThZOEswdDQzNDVLMFNJalRQeWhvZllaZGJIWGxkTTVMSmlGZWVfRTNnOUZMd0UzaEVEY1pzOHl2NGJMRGhfX05EczAtcTluM0ZMb2lyUlNVbWdrREo2OXk3c00xS2tSS1hHQmp3X19VblRJS0JZUTRabW5ON251ZXpsbnRoMEFUcEtLTQ?oc=5",
-        "published": "Sun, 13 Dec 2026 14:07:41 GMT"
-      },
-      {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcDBmVElzWVNwYV9pYU43NG04X2NtVGMyeFJnd0ItU3FMY3dFbDk0YXRudTh4bTJLZmw4Qm1SZUE3Q0RmRWI2b1R2ZUt5QnlhbXZ0U0xoZ0R2MlRuT2xkRWcxVEtoUDZSanJWNS1yRHNnNVlNWHBfTF9jU2tsU2dmSlJCWmNXaGlIVlAwVUFYWEJpQnhUNnNKOUVodXVzNURQTExDTE42LTBnc2JmUEx6YVBJckxLU1k5NzAySlE4emlkbVVkR2JUbGlocXJOWHg4bzVGWm5hcC1PMXVtMEcyQWJobC1qSkZwbHZWYVJyU2dDRmExZDZmMzNvenZWelBudjJpNkxaaw?oc=5",
-        "published": "Fri, 11 Dec 2026 04:11:15 GMT"
+        "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
+        "published": "Mon, 14 Dec 2026 09:49:36 GMT"
       }
     ]
   }
