@@ -1,38 +1,38 @@
 {
-  "as_of": "2026-12-14T22:32:57.864013+00:00",
+  "as_of": "2026-12-15T08:40:29.203886+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
         "date": "2026-12-14",
-        "open": 339.7250061,
+        "open": 339.73001099,
         "close": 332.67001343,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
       },
       "AMZN": {
         "date": "2026-12-14",
-        "open": 253.03999329,
+        "open": 253.02000427,
         "close": 253.27999878,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-14",
-        "open": 269.8500061,
+        "open": 270.0,
         "close": 266.58999634,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
       },
       "MSFT": {
         "date": "2026-12-14",
-        "open": 440.17999268,
+        "open": 441.0,
         "close": 428.19000244,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
       },
       "NVDA": {
         "date": "2026-12-14",
-        "open": 127.24500275,
+        "open": 127.30999756,
         "close": 123.62000275,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
@@ -53,7 +53,7 @@
       },
       "TSLA": {
         "date": "2026-12-14",
-        "open": 357.20999146,
+        "open": 357.1000061,
         "close": 362.57000732,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
@@ -81,14 +81,14 @@
       },
       "XLE": {
         "date": "2026-12-14",
-        "open": 59.04499817,
+        "open": 59.04999924,
         "close": 58.27999878,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
       },
       "XLV": {
         "date": "2026-12-14",
-        "open": 179.42500305,
+        "open": 179.42999268,
         "close": 178.3999939,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-14T14:30:00+00:00"
@@ -96,44 +96,44 @@
     },
     "crypto": {
       "ADA": {
-        "date": "2026-12-13",
-        "open": 0.12345,
-        "close": 0.12364,
+        "date": "2026-12-14",
+        "open": 0.12365,
+        "close": 0.11767,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-13T00:00:00+00:00"
+        "bar_start_utc": "2026-12-14T00:00:00+00:00"
       },
       "BTC": {
-        "date": "2026-12-13",
-        "open": 47606.49,
-        "close": 47568.4,
+        "date": "2026-12-14",
+        "open": 47568.4,
+        "close": 45702.56,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-13T00:00:00+00:00",
+        "bar_start_utc": "2026-12-14T00:00:00+00:00",
         "trend": {
-          "sma_20": 52973.233,
-          "sma_20_five_days_earlier": 56159.9715,
-          "return_5d": 0.0060228
+          "sma_20": 52271.3175,
+          "sma_20_five_days_earlier": 55586.2595,
+          "return_5d": -0.09390414
         }
       },
       "ETH": {
-        "date": "2026-12-13",
-        "open": 1457.77,
-        "close": 1469.06,
+        "date": "2026-12-14",
+        "open": 1468.95,
+        "close": 1383.44,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-13T00:00:00+00:00"
+        "bar_start_utc": "2026-12-14T00:00:00+00:00"
       },
       "LINK": {
-        "date": "2026-12-13",
-        "open": 7.125,
-        "close": 7.207,
+        "date": "2026-12-14",
+        "open": 7.206,
+        "close": 6.886,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-13T00:00:00+00:00"
+        "bar_start_utc": "2026-12-14T00:00:00+00:00"
       },
       "SOL": {
-        "date": "2026-12-13",
-        "open": 57.08,
-        "close": 57.43,
+        "date": "2026-12-14",
+        "open": 57.42,
+        "close": 55.83,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-13T00:00:00+00:00"
+        "bar_start_utc": "2026-12-14T00:00:00+00:00"
       }
     }
   }
