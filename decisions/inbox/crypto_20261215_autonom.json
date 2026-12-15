@@ -1,0 +1,22 @@
+{
+  "id": "crypto_20261215_autonom",
+  "portfolio": "crypto",
+  "action": "SELL",
+  "symbol": "BTC",
+  "amount_usd": 45,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-15T22:30:55.846Z",
+  "thesis": "Strategy v1 (2026-11-11). Reduce BTC exposure by submitting a $45 sale against the $45.28 marked position; reassess residual after actual fill. Original filled BUY crypto_20261209_autonom explicitly calls for reconsideration on sustained ETF withdrawals with worsening momentum, now met: Dec 14 completed Coinbase close $45,702.56 versus open $47,568.40 (-3.92%), 12.57% below SMA20 $52,271.3175, down from $55,586.2595 five days earlier; five-day return -9.390414% versus +0.60228% Dec 13. WSJ Dec 15 reports $289m Monday ETF outflows; Decrypt daily rows show Dec 10 -$40.8m, Dec 11 -$197.2m, Dec 14 -$289m, total -$527m. Weekly prior inflows and price still above $43,023.47 are counterevidence, but the combined demand/momentum exit condition is met independently of the price floor. Reuters Dec 14 technical downside warning and CoinDesk Dec 14 analyst view that forced selling ended illustrate uncertainty. WSJ Dec 15 intraday $45,280 after $43,654 low, not completed data. Holding small exposure could capture rebound and avoid costs, but original stabilization thesis has weakened materially; cash preferred. Reconsider entry on sustained higher completed closes, improving five-day momentum and renewed ETF demand or SMA recovery; review next completed UTC bar and actual fill. ETH settlement, SOL network adoption, LINK oracle usage, ADA adoption lack verified fresh independent token-value catalysts; Dec 14 marks $1383.44, $55.83, $6.886, $0.11767; other eligible coins lack collector marks. State and event ledger confirm $949.95 cash, 0.0009908359836992033 BTC, no pending orders, original $50 fill with $0.05 fee; today's ID absent from ledger and inbox. Common Dec 14 equity $995.23 vs BTC benchmark $601.59 and cash $1000; advantage primarily cash exposure, not validated timing. November review already saved; no strategy revision.",
+  "risk_notes": "$45 sale exceeds $10 minimum; marked BTC exposure 4.55%, estimated sale costs $0.0675, subject to future open and engine sizing. USD amount may leave residual or be constrained by available units; no fill claimed. $949.95 cash and no pending orders; no buy, 35% cap not implicated. Sale risks missing rebound; ETF estimates may revise, no independent security verification or Tuesday final flows. Paper only.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/decisions/inbox/crypto_20261209_autonom.json",
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/bitcoin-under-pressure-again-sP6xMJVuYDgRCeDWpQ2f",
+    "https://decrypt.co/?617b332e_page=67&74e29fd5_page=3",
+    "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/",
+    "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+    "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818"
+  ]
+}
