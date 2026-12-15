@@ -1302,5 +1302,28 @@
     "risk_notes": "HOLD zero incremental cost; BTC mark $47.13, approximately 4.73% equity, estimated exit costs $0.071. Hypothetical $50 addition exceeds $10 minimum, fits available cash and 35% cap but not warranted. Existing position down $2.92 including entry costs. Cash risks missed rebound; BTC risks renewed decline. ETF estimates may revise and are not causal proof; Monday final flows and independent security verification unavailable. No current quote substituted for completed bars. Paper only.",
     "title": "HOLD / no trade",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-15T13:31:04.473491+00:00",
+    "id": "stock_20261215_autonom",
+    "portfolio": "stocks",
+    "action": "HOLD",
+    "symbol": "",
+    "amount_usd": 0.0,
+    "decision_at_utc": "2026-12-15T13:30:51.031000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (Nov 11). Retain $969.53 cash and 0.03250085937 SPY shares ($22.67, 2.28% of $992.20 equity; passive benchmark $909.52). Dec 10 $90 sale confirmed filled at $717.60104196, 0.1254178781 shares, fee $0.09. No pending orders or duplicate date in state/events; inbox path returned 404. Dec 14 completed Yahoo bars, collector refreshed Dec 15 11:15 UTC: SPY 697.43 vs Dec 9 724.75 (-3.77%), RSP 210.23 vs 218.26 (-3.68%), IWM 260.92 vs 272.44 (-4.23%), QQQ 631.80 vs 653.69 (-3.35%), XLE 58.28 vs 62.82, XLV 178.40 vs 183.81, SGOV 100.56 vs 100.49. AAPL 332.67, AMZN 253.28, GOOGL 266.59, MSFT 428.19, NVDA 123.62, TSLA 362.57; only TSLA higher versus Dec 9 among these single names. Original Nov 12 and Dec 2 broad exposure recovery theses were reduced after threshold 735.29 broke with breadth deterioration; subsequent declines reinforce caution. Reuters Dec 14 reports S&P down 1.15%, AI financing and bank weakness; Dec 15 reports futures attempting rebound ahead of PPI, with higher yields and flattening curve. PPI actual not verified; no live executable quotes used. Retain residual stake as diversified participation, not because original recovery thesis remains intact: a further 10% SPY decline costs only about $2.27, and another sale incurs friction and gap risk. A $100 SPY addition would restore roughly 12.4% exposure and is affordable but breadth does not support it today. RSP reduces concentration but also declined; IWM rate sensitivity, QQQ and single names concentration, XLE and XLV sector risk; SGOV distribution accounting absent. No untracked candidate selected. Reassess next completed session after PPI; two closes above 735.29 with improving RSP/IWM, or sustained multi-session breadth recovery and easing rate risk, would support a modest 4–8 week broad allocation. Further deterioration could justify residual reduction. November reviewed through 2026-11; no strategy change. Relative advantage mainly cash exposure, not validated timing skill.",
+    "sources": [
+      "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+      "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+      "https://www.bls.gov/ppi/",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-stocks.json"
+    ],
+    "risk_notes": "HOLD zero incremental cost. Hypothetical $100 buy exceeds $10 minimum, combined exposure below 35% cap, estimated $0.15 friction and $869.43 remaining cash after fee; future open governs. Cash risks missing rebound; residual risks further loss. Paper only; no other portfolio changes.",
+    "title": "HOLD / no trade",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
