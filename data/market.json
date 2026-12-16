@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T22:06:44.926590+00:00",
+  "as_of": "2026-12-16T22:34:19.255916+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -18,21 +18,21 @@
       },
       "GOOGL": {
         "date": "2026-12-16",
-        "open": 263.29000854,
+        "open": 263.20001221,
         "close": 266.0,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-16T14:30:00+00:00"
       },
       "MSFT": {
         "date": "2026-12-16",
-        "open": 423.39498901,
+        "open": 422.91598511,
         "close": 422.29000854,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-16T14:30:00+00:00"
       },
       "NVDA": {
         "date": "2026-12-16",
-        "open": 121.56999969,
+        "open": 121.52999878,
         "close": 123.27999878,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-16T14:30:00+00:00"

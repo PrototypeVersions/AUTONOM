@@ -1,21 +1,16 @@
 {
-  "as_of": "2026-12-16T22:06:44.926590+00:00",
+  "as_of": "2026-12-16T22:34:19.255916+00:00",
   "items": {
     "stocks": [
+      {
+        "title": "Wall Street is sending mixed messages of alarming doom and massive gains - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclRiTWJzVWZSUWs4a0xJOTNsS0xZQXItNm9jcWpMdzAweHZHeHBMa1BhS2czd3NKZlJhY2Q0c1Vsd1NiN0M5WjJlWHl2MDFYR0JhNTRiazRtWTRTRWZFbm9PRnN2QVVMRGcxVFBiMWdUbVVVaGhlVXB5bGxPNElJTW8xUEhRMDZWNnZwbnhjcDlKRFBHU2tBVkF4dE9UbkFRMERuLUNJR0YzM0RvcGtTcTN0RmRaTjkxcW41Y0dXNVlmS0paZ1JsMw?oc=5",
+        "published": "Wed, 16 Dec 2026 11:00:00 GMT"
+      },
       {
         "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally - WSJ",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5wMzRkZVZob2hja1VKNkFpby1QRE9FcVZUam9lR0pNTC1YSEdILWwwV0w0ak5GaGhhd2pXTUxkVDhiMTEzeEJ4bWE2b0hnMlBDOUtYc2tLZ0phZERKaVdvR09uZFA3LW5PWDNlRkdQQVI1cllvUlY4TFV0Ml92S2R3SE5KQk0?oc=5",
         "published": "Wed, 16 Dec 2026 01:05:00 GMT"
-      },
-      {
-        "title": "The stock market is pricing in an earnings collapse that may never come - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnhsMndERlRRN293SmhLSzVsQnRCOUFqSDdJWGhwT1pOOUphbVotU195a25mb1kySVB3VWg2b0xuX2ZPRldkODBhNU1Ydlc0dERKLWtvT2YtbzlTdWlVS3l5NEhhOWFQcFhRLXpkVmh6RXFycmFRMW9wdEtXdlJBbVJsM3d3Ymw1emNzZUpxQVNDMlRDcFNZa2Fmb3dseTlrNm1walZTWVhhZU0xS0N4TW92cldlVjNkZ0VaeXFzNmFsY0JGa0s4?oc=5",
-        "published": "Tue, 15 Dec 2026 09:42:43 GMT"
-      },
-      {
-        "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
-        "published": "Tue, 15 Dec 2026 21:32:27 GMT"
       },
       {
         "title": "Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings - MarketWatch",
@@ -23,19 +18,24 @@
         "published": "Tue, 15 Dec 2026 22:53:00 GMT"
       },
       {
+        "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
+        "published": "Tue, 15 Dec 2026 21:32:27 GMT"
+      },
+      {
         "title": "The economy isn't doing Main Street many favors - CNBC",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTJFanA3VWFoY204cUxvUjZEUmhNM2t2TE9IbTJrR2VyZ051a2R4U2lRRm9SbHduQ202Y3lQSjd3aE9NcVVoQzZiVVpsak5FZlNpc3FkcGItLVNmSW82bHdReEVGMTFCWml2cUhMbnhFZ0NFTTFMa2pzalVJeExXblZn0gGHAUFVX3lxTE5tMmRJN1ppRnpEU0l5cXRFWE1MMUJvYXhNbzFmdG9JSXlfclRVSk14TlFLeURkdVdwS3pSUEJHTXpYU2pTSWxMMWpWYmoxdDg4ZXBpYXNMMG1jUGVady01d29iME1mX05QVVZpWDhtZmZsTU9ESWtYYW9CNTlmRDhaSjdLNmVuRQ?oc=5",
         "published": "Tue, 15 Dec 2026 14:09:41 GMT"
       },
       {
-        "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWRUTXUwTGRLRVBoODI4bzg0YXBqQXJqVFlsVjVhSXZpYzlLdk9CekR4TWpiclNxM3FXZEs3bmpsWVdwd1Y3aGllODdKNmMtclB5aGR3djJCMkVEQ1FtdGFNNnpsUzdjbHdObEt1WElKQ21KX19xOHFTNDVtTlZHNkpzQjM5TXM2TmxsOUcxV2hONUlPNTNxQWstbUZUWmY4YTZCRzZoVWFTNzEwdDdITWxWQUFkTEQ3MEl5TmV0TmIxQUd0UDUxMjNTWW50M2NBR2FQWVRHM21vMTFSaExjOXRDaTFfdnhvQWc?oc=5",
-        "published": "Tue, 15 Dec 2026 16:58:17 GMT"
-      },
-      {
         "title": "The U.S. Stock Market Is A Bet On Eternally Extreme Deficits - Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcTVDcXcydl9pbkRXaklfZDRDOVFJUkVHa1gxZ1h5Q2N2cG9IZzNQRDNTZGdoZ1MwTHZSa1lMaTNiRFJOdUpYSWJzamwwbEQ0aTNYUTRzVHlfSTZxQW9RSklJYTk0b213UDYwVnBzOVJueEVCQXNpYVV3VXhwSHNuUVVadUFLLVJEQm96bHRHTnE?oc=5",
         "published": "Wed, 16 Dec 2026 18:09:00 GMT"
+      },
+      {
+        "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWRUTXUwTGRLRVBoODI4bzg0YXBqQXJqVFlsVjVhSXZpYzlLdk9CekR4TWpiclNxM3FXZEs3bmpsWVdwd1Y3aGllODdKNmMtclB5aGR3djJCMkVEQ1FtdGFNNnpsUzdjbHdObEt1WElKQ21KX19xOHFTNDVtTlZHNkpzQjM5TXM2TmxsOUcxV2hONUlPNTNxQWstbUZUWmY4YTZCRzZoVWFTNzEwdDdITWxWQUFkTEQ3MEl5TmV0TmIxQUd0UDUxMjNTWW50M2NBR2FQWVRHM21vMTFSaExjOXRDaTFfdnhvQWc?oc=5",
+        "published": "Tue, 15 Dec 2026 16:58:17 GMT"
       },
       {
         "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks - Barron's",
@@ -70,19 +70,19 @@
         "published": "Wed, 16 Dec 2026 01:11:00 GMT"
       },
       {
+        "title": "Why are Bitcoin, Ethereum and Altcoins crashing today? BTC USD nears $42,000 and ETH USD falls to $1,300 a - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZEdxNGVZMVg2UlAtS1ZVdlhUbTE5X2lzN3d1eHctb0ZTNk1xdkE1dlE2bkZvSHJFYW9OSUltLXowTFViVGc3d3Y1U0N3TTNuRFpqSm1iZGE2TzFUWmlRUmNtVXdySm9fcm9hNTNEbExUMTlaYzlYMnEzOW83M3RzZThIZnJPOGQ1ZkN6TkJveHplZUd4ZmNuaS1CTmc2b2NFcGJiTTVNTy1oTUlfeHBoc0JKRWd2M3EtRi1VRDF6X3FKZXZyRnBfZ0lpMjVYQ0RkSEdMUC1nZ1FjUmhrZ0FESjF2NFM0ZGVENDBnYUR4enRxS0cxMXN2Qmx0Um9pZDYwZk0zZ1VuZFh1ZHp2WDZQc0llRE1CNFBycHdxOS1yNlVBREVSUDBNSy1hTnJCMDNvZ0ppdURqbWczNjVrY0haV3YtUzFQZTZtZUlpUmtLejUtb3BUdHJub19OONIB4AJBVV95cUxPYWNOOVF5YWs3NVFrVWRtZWg3NEIweTJBbVVZcFpwaV9Yem9pZEZEY1lRby1LazN1V2pfb2JmdFRuSjNra2szNHNBZXRMZzhfTGloZkZWcUNRX1dwNUdmZDhLUlBtLTRjNVQwdE02MUdFRnk0NlZvRi1Lc3BoMV9KUVRPLTUxbGt2M19CX1N3YkNFb2ZvNzFGaTFVdnZiTHEwMjFqLUw4bVdxZ3dMeG5mUmZlSUZ4d1FqRTcyWWp0R2xNQy1EV2tuLTh3Mmhta3RWVFc0Z0FqVFRoN0E1WW5Qbjh3SWUtUXhLU0d4RVVOY0xwVHZYTW5nU0YtT0dYai1ZMjFjdWgyejdocGVvclA5UW5qN3B0M25vVnBNQlR2bG5nS2JQWkFSR0VpRTRCa0VQNXZtcGlRUURFWnlCWTNlc2syNjZhWDU0REZSNmVvanFjRTBuaXpOclM4MS1DRVpt?oc=5",
+        "published": "Wed, 16 Dec 2026 16:55:10 GMT"
+      },
+      {
         "title": "Tether overtakes Ethereum even as USDT shrinks - CryptoSlate",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0drQVZlQkdJUThUSzRmQ0VValhWcEVGRXVFbmdhd0VVeU1jNldtaDhOc2xFLXgzRVdSZlBuV0pzSmdkVlBfeDRjQS1XQ3AxX29FZVk4V084R1cwNVp2dzZwei00azJpLV8tQ2RrUzItM2tmT1V2ODA3Y1h0d3U3aHFwSmV5ZURPbjNJcU5oQkEwM2xfWUN6MHlpVzVwM1dGRWJ4Mg?oc=5",
         "published": "Wed, 16 Dec 2026 16:30:47 GMT"
       },
       {
-        "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
-        "published": "Tue, 15 Dec 2026 22:02:00 GMT"
-      },
-      {
-        "title": "If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2JiN1hNZFhxMzJFVi1UOFI3Z0FzLWlQcjlQbUJkZGJpc0FEbW5YQUljbjN0M0pQQ0p0Z3l5R2pQblNhcjAwSUx3YmM2UGdicVRBUDNZV0hCWDRpWmItTTFieERKOWl1czYwYklWYXdiYlFMVFRjc0x4WEN2ODVIZmxadmNOWmFBTXc4aC1HaC1oZTJxczBISGhZeFB5ZmlTeXh6a0tfOEZnVVJZNFJLM1hIdi1NUmMtZFpHUDg0c01GZElQWUtJbGthOGx5d1IxSXFOUUFMMzhCWVhPbE45VlhpY0J4N2ZFbGtj?oc=5",
-        "published": "Wed, 16 Dec 2026 11:28:24 GMT"
+        "title": "Current price of Ethereum for December 14, 2026 - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSbUhmdG1LVk84eEJMZ182dHd5VER6Tkkwa2w2YkotMHUwOUJzQnRad2x0d1pkZEE0RXZpRkVtOEJ2VVI4WDhRb3AzZkdGMkxzalRsd3dBd1lOaVVYTks4Z1RYLTZ0YkN2?oc=5",
+        "published": "Mon, 14 Dec 2026 12:00:00 GMT"
       }
     ]
   }
