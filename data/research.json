@@ -1,11 +1,16 @@
 {
-  "as_of": "2026-12-16T09:55:59.867335+00:00",
+  "as_of": "2026-12-16T10:14:49.351985+00:00",
   "items": {
     "stocks": [
       {
-        "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5wMzRkZVZob2hja1VKNkFpby1QRE9FcVZUam9lR0pNTC1YSEdILWwwV0w0ak5GaGhhd2pXTUxkVDhiMTEzeEJ4bWE2b0hnMlBDOUtYc2tLZ0phZERKaVdvR09uZFA3LW5PWDNlRkdQQVI1cllvUlY4TFV0Ml92S2R3SE5KQk0?oc=5",
-        "published": "Wed, 16 Dec 2026 01:05:00 GMT"
+        "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+        "published": "Wed, 16 Dec 2026 09:39:45 GMT"
+      },
+      {
+        "title": "Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUZHdkpvbnpxM3Y2ZXRhZHFUcXpaV2ZQSUt1Zk0tLTc2ZlNBZS1vcGtVeEcxaFV2b1QyM0syQ0V4Q3hQU2tMRnlCM2R6eGN6ZjFkekNJcVBMMmpUM1FsNEF1ZE01aEhhZGdCTTh6ajloQ2JocGpEUENtZDNST19xeklZaXkxTzhSQlRmUmtzUmRkMVZSbzFNa2k5TDdLTnpWOFp5X2s2UnJfZw?oc=5",
+        "published": "Tue, 15 Dec 2026 22:53:00 GMT"
       },
       {
         "title": "The stock market is pricing in an earnings collapse that may never come - Yahoo Finance",
@@ -13,14 +18,9 @@
         "published": "Tue, 15 Dec 2026 09:42:43 GMT"
       },
       {
-        "title": "The economy isn't doing Main Street many favors - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTJFanA3VWFoY204cUxvUjZEUmhNM2t2TE9IbTJrR2VyZ051a2R4U2lRRm9SbHduQ202Y3lQSjd3aE9NcVVoQzZiVVpsak5FZlNpc3FkcGItLVNmSW82bHdReEVGMTFCWml2cUhMbnhFZ0NFTTFMa2pzalVJeExXblZn0gGHAUFVX3lxTE5tMmRJN1ppRnpEU0l5cXRFWE1MMUJvYXhNbzFmdG9JSXlfclRVSk14TlFLeURkdVdwS3pSUEJHTXpYU2pTSWxMMWpWYmoxdDg4ZXBpYXNMMG1jUGVady01d29iME1mX05QVVZpWDhtZmZsTU9ESWtYYW9CNTlmRDhaSjdLNmVuRQ?oc=5",
-        "published": "Tue, 15 Dec 2026 14:09:41 GMT"
-      },
-      {
-        "title": "Stock Market News, Dec. 15, 2026: Dow and Nasdaq wipe out 2026 gains, S&P 500 ends sharply lower after early gains fade; bank stocks under pressure; Oracle jumps after earnings - MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUZHdkpvbnpxM3Y2ZXRhZHFUcXpaV2ZQSUt1Zk0tLTc2ZlNBZS1vcGtVeEcxaFV2b1QyM0syQ0V4Q3hQU2tMRnlCM2R6eGN6ZjFkekNJcVBMMmpUM1FsNEF1ZE01aEhhZGdCTTh6ajloQ2JocGpEUENtZDNST19xeklZaXkxTzhSQlRmUmtzUmRkMVZSbzFNa2k5TDdLTnpWOFp5X2s2UnJfZw?oc=5",
-        "published": "Tue, 15 Dec 2026 22:53:00 GMT"
+        "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5wMzRkZVZob2hja1VKNkFpby1QRE9FcVZUam9lR0pNTC1YSEdILWwwV0w0ak5GaGhhd2pXTUxkVDhiMTEzeEJ4bWE2b0hnMlBDOUtYc2tLZ0phZERKaVdvR09uZFA3LW5PWDNlRkdQQVI1cllvUlY4TFV0Ml92S2R3SE5KQk0?oc=5",
+        "published": "Wed, 16 Dec 2026 01:05:00 GMT"
       },
       {
         "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism - Bloomberg.com",
@@ -33,26 +33,26 @@
         "published": "Wed, 16 Dec 2026 00:55:21 GMT"
       },
       {
+        "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1lYVEQ0S2k5anVQTXpvMG54RGpRNmVQOW9WOVI0b3pBZ1ZjZjI2X0NIUm9XeDFhTnUwRWdRWWFMTkhnTW0zOEtHWFBkQzY3QjZYeEVDSDloZHZaQ2R0a21PQXFHLXVyYlV5VWsxb0J3XzF3U1Y3dERXdUVXakNHZUtjenctTmkwcFlyc0lZTDhZWXJ0dzMyTlFuMHd0cnpZZnFUMFliU0tsN3d5YS1Tc2QtbngySnlYV3YyN0xFcU1VTzV2Y1BCLQ?oc=5",
+        "published": "Tue, 15 Dec 2026 21:31:00 GMT"
+      },
+      {
         "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - The Motley Fool",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWRUTXUwTGRLRVBoODI4bzg0YXBqQXJqVFlsVjVhSXZpYzlLdk9CekR4TWpiclNxM3FXZEs3bmpsWVdwd1Y3aGllODdKNmMtclB5aGR3djJCMkVEQ1FtdGFNNnpsUzdjbHdObEt1WElKQ21KX19xOHFTNDVtTlZHNkpzQjM5TXM2TmxsOUcxV2hONUlPNTNxQWstbUZUWmY4YTZCRzZoVWFTNzEwdDdITWxWQUFkTEQ3MEl5TmV0TmIxQUd0UDUxMjNTWW50M2NBR2FQWVRHM21vMTFSaExjOXRDaTFfdnhvQWc?oc=5",
         "published": "Tue, 15 Dec 2026 16:58:17 GMT"
-      },
-      {
-        "title": "Markets News, Dec. 15, 2026: Dow Plunges 800 Points, Wipes Out 2026 Gains; S&P 500, Nasdaq Also Slide Amid Widespread Selling - Investopedia",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1BKYXRaS0hIcklVZHZ2RVFWa0s0OUhxZDdaSmYzQk1FblFrOC1JMHdyRTVNRUNKc2ZfU0NTZnBTVFVnOHRCdkhpNU9qZlFSQ0gwcjRBaFd4N3pPeDNhMlZxUnVfNTBWRFk4cWZhTVVEQW5DNzE5VWFUaUFpX2JOc1d3Tk1EMHNfSDZJV0VETXVxekZXcFpTMDBR?oc=5",
-        "published": "Tue, 15 Dec 2026 22:06:47 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
-        "published": "Wed, 16 Dec 2026 02:08:47 GMT"
-      },
-      {
         "title": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today - 24/7 Wall St.",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5",
         "published": "Wed, 16 Dec 2026 01:11:00 GMT"
+      },
+      {
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
+        "published": "Wed, 16 Dec 2026 02:08:47 GMT"
       },
       {
         "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
@@ -70,6 +70,11 @@
         "published": "Tue, 15 Dec 2026 21:42:35 GMT"
       },
       {
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be Nearing Its End' - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZlFDQkRtXzV5V1pwbXMtTWNSOVdtek5pT2MwcENvUXVxeUVrbzI4d1V0ZkZWZWZxNVFqeUQ5cEZ1RmkzODJsb0xHb0lCdVA4bWk1RE85Wm9wQllSd0NSV21WZGNpc1B6cjNzYkRPbVFaaUJib0hZdjBOYmlPSm5zU19naXY5ZUt1X0duU3JfSnhDOUFDMlFaUzJiWXcwblZxX3oxZ2wwNFY0V3JYVnF2dVdNazdjclp1NGcxVG9XR3l5RnZPTWxCeTEtclJ1Z3V1QTNjaUwtcGJ1YUpyLXNnX3Q2RlA2Qll6dFZJbXg2U2dHdnBkVlgtZjlrUGxTRTBWaVprUG94SjRwdw?oc=5",
+        "published": "Wed, 16 Dec 2026 02:08:00 GMT"
+      },
+      {
         "title": "Current price of Ethereum for December 14, 2026 - Fortune",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSbUhmdG1LVk84eEJMZ182dHd5VER6Tkkwa2w2YkotMHUwOUJzQnRad2x0d1pkZEE0RXZpRkVtOEJ2VVI4WDhRb3AzZkdGMkxzalRsd3dBd1lOaVVYTks4Z1RYLTZ0YkN2?oc=5",
         "published": "Mon, 14 Dec 2026 12:00:00 GMT"
@@ -78,11 +83,6 @@
         "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs - Crypto News",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5",
         "published": "Wed, 16 Dec 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be Nearing Its End' - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZlFDQkRtXzV5V1pwbXMtTWNSOVdtek5pT2MwcENvUXVxeUVrbzI4d1V0ZkZWZWZxNVFqeUQ5cEZ1RmkzODJsb0xHb0lCdVA4bWk1RE85Wm9wQllSd0NSV21WZGNpc1B6cjNzYkRPbVFaaUJib0hZdjBOYmlPSm5zU19naXY5ZUt1X0duU3JfSnhDOUFDMlFaUzJiWXcwblZxX3oxZ2wwNFY0V3JYVnF2dVdNazdjclp1NGcxVG9XR3l5RnZPTWxCeTEtclJ1Z3V1QTNjaUwtcGJ1YUpyLXNnX3Q2RlA2Qll6dFZJbXg2U2dHdnBkVlgtZjlrUGxTRTBWaVprUG94SjRwdw?oc=5",
-        "published": "Wed, 16 Dec 2026 02:08:00 GMT"
       }
     ]
   }
