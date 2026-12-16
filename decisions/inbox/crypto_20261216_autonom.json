@@ -1,0 +1,19 @@
+{
+  "id": "crypto_20261216_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-16T22:33:40Z",
+  "thesis": "Strategy v1 (2026-11-11). No additional order while the accepted $45 BTC SELL crypto_20261215_autonom remains pending. State and events confirm cash $949.95, BTC 0.0009908359836992033, no sale fill yet; today's ID absent from ledger and inbox. Dec 15 completed Coinbase close $44,237.80 vs open $45,702.55, SMA20 $51,464.032 vs $54,989.7115 five days earlier; five-day return -5.644203% improved from -9.39% but remains negative and absolute price fell. Original filled BUY crypto_20261209_autonom demand/momentum exit remains supported: The Block Dec 16 10:15 EST reports $250.8m Tuesday ETF outflows and about $778m across four sessions, nearly reversing $809.3m prior inflows; intraday BTC around $43,500 is not a completed bar. Price remains above original $43,023.47 completed-close floor; no independently verified protocol compromise. Potential bottom and rebound are counterevidence, but cash preferred; avoid duplicate sale and reassess any residual after actual fill, next completed UTC bar. Reconsider new exposure on sustained higher completed closes with improving five-day momentum and renewed demand or SMA20 recovery. ETH has a distinct settlement adoption thesis: The Block Dec 16 8am EST reports Coinbase tokenized iShares products on Base; incremental ETH value capture not established, so no purchase. SOL network adoption, LINK oracle demand and ADA adoption lack verified fresh token-value evidence; other eligible coins lack collector marks. November review already saved, no strategy revision. Common Dec 15 marks imply equity about $993.78 versus BTC benchmark $582.32; advantage largely cash exposure, not validated timing.",
+  "risk_notes": "HOLD zero incremental cost; pending sale estimated $0.0675 costs, may leave residual or be constrained by units. Current BTC mark about $43.83, below submitted $45; no duplicate order. $10 minimum and 35% buy cap not implicated; cash sufficient for hypothetical $50 starter but not justified. Risk of missed rebound; ETF estimates revisable and independent security verification unavailable. Paper only.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+    "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+  ]
+}
