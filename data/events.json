@@ -1394,5 +1394,14 @@
     "risk_notes": "HOLD zero incremental cost; pending sale estimated $0.0675 costs, may leave residual or be constrained by units. Current BTC mark about $43.83, below submitted $45; no duplicate order. $10 minimum and 35% buy cap not implicated; cash sufficient for hypothetical $50 starter but not justified. Risk of missed rebound; ETF estimates revisable and independent security verification unavailable. Paper only.",
     "title": "HOLD / no trade",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "rejection",
+    "at": "2026-12-17T02:40:36.671211+00:00",
+    "id": "crypto_20261215_autonom-rejected",
+    "portfolio": "crypto",
+    "title": "SELL BTC rejected",
+    "reason": "Insufficient units to sell at the later eligible open reference price.",
+    "model": "AUTONOM engine"
   }
 ]
