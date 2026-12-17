@@ -1403,5 +1403,28 @@
     "title": "SELL BTC rejected",
     "reason": "Insufficient units to sell at the later eligible open reference price.",
     "model": "AUTONOM engine"
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-17T22:27:36.833344+00:00",
+    "id": "crypto_20261217_autonom",
+    "portfolio": "crypto",
+    "action": "SELL",
+    "symbol": "BTC",
+    "amount_usd": 40.0,
+    "decision_at_utc": "2026-12-17T22:27:24.829000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (2026-11-11). Resubmit a smaller $40 BTC paper sale after ledger rejection of crypto_20261215_autonom at 2026-12-17 02:40 UTC for insufficient units at eligible open. No pending orders; original filled BUY crypto_20261209_autonom remains intact, 0.0009908359836992033 BTC, cash $949.95. Dec 16 completed Coinbase close $43,982.33 vs open $44,237.80 (-0.58%), 13.14% below SMA20 $50,638.37 versus $54,332.1375 five days earlier; five-day return -6.290019%, worse than -5.644203% yesterday. Original $43,023.47 completed-close floor not breached, but combined demand/momentum exit condition remains met: f1ow Dec 17 12:31 UTC reports Dec 16 BTC ETF outflows $281.6m, five sessions totaling $1.06bn; Crypto Times Dec 17 corroborates $281.63m. Barron's Dec 17 reports intraday rebound to about $45,300, counterevidence favoring holding small exposure, but not a completed candle. No independently verified security compromise. Prefer cash to continuing failed stabilization thesis, even allowing for exit costs and rebound risk. $40 sale leaves approximately $3.58 residual at latest mark; review actual execution and residual next completed UTC candle, do not add merely to clear dust. Reconsider BTC starter on sustained higher completed closes with improving five-day momentum and easing ETF withdrawals or completed SMA20 recovery with improving momentum. LINK distinct oracle adoption thesis strengthened by The Block Dec 15 8:31am EST reporting NYSE real-time data via DataLink across 70+ chains; incremental LINK token demand and fee capture not established. ETH settlement/tokenization thesis also plausible but Dec 16 ETF outflow $12m and token capture uncertain; SOL and ADA adoption lack corroborated new value capture. Completed marks LINK $6.954, ETH $1358.70, SOL $54.15, ADA $0.12048; other eligible coins lack collector marks. Common Dec 16 computed equity $993.53 vs BTC benchmark $578.95 and cash $1000; relative advantage mainly cash exposure, not validated timing skill. November review already saved; no strategy revision. Latest state and events show today's ID absent, matching inbox 404.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+      "https://www.f1ow.com/etf-flows",
+      "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/"
+    ],
+    "risk_notes": "$40 exceeds $10 minimum; current BTC mark $43.58 (4.39% equity); estimated one-way costs $0.06. Smaller amount provides ~8% price cushion but can still reject if eligible open falls below roughly $40,400; residual may be below minimum. No buy, 35% cap not implicated; sufficient cash for hypothetical $50 starter but not justified. ETF estimates revisable, current day flows pending, security verification incomplete. No fill claimed. Paper only.",
+    "title": "SELL BTC",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
