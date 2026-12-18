@@ -1426,5 +1426,28 @@
     "risk_notes": "$40 exceeds $10 minimum; current BTC mark $43.58 (4.39% equity); estimated one-way costs $0.06. Smaller amount provides ~8% price cushion but can still reject if eligible open falls below roughly $40,400; residual may be below minimum. No buy, 35% cap not implicated; sufficient cash for hypothetical $50 starter but not justified. ETF estimates revisable, current day flows pending, security verification incomplete. No fill claimed. Paper only.",
     "title": "SELL BTC",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-18T13:30:55.094149+00:00",
+    "id": "stock_20261218_autonom",
+    "portfolio": "stocks",
+    "action": "BUY",
+    "symbol": "SPY",
+    "amount_usd": 75.0,
+    "decision_at_utc": "2026-12-18T13:30:37.639000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (Nov 11). Rebuild a smaller broad-market allocation over 4–8 weeks with daily review. Dec 17 completed Yahoo bars (collector Dec 18 08:18 UTC): SPY 719.14, up 3.30% from Dec 16 696.15 and 4.44% from Dec 15 688.57; RSP 212.57 and IWM 264.92 vs Dec 15 207.44 and 256.57 (+2.47%, +3.25%). QQQ 667.39 vs 626.53 (+6.52%); XLE 58.69 vs 56.96, XLV 177.80 vs 175.89, SGOV 100.58 vs 100.57. All tracked equities rose from Dec 17 open to close: AAPL 328.73 (+0.82%), AMZN 259.43 (+1.82%), GOOGL 279.92 (+3.26%), MSFT 439.20 (+1.83%), NVDA 137.77 (+5.64%), TSLA 376.03 (+0.80%); these percentages are intraday completed-bar returns, not close-to-close. Reuters Dec 17 reports S&P +3.19%, Nasdaq +4.14%, Dow +2.21%; breadth improving but tech leads. Reuters Dec 17 Treasury report: 10-year yield 4.979%, up 8.42bp, import prices unexpectedly higher and jobless claims low. Dec 18 Reuters 05:53 ET reports futures soft and Micron down 5.3% premarket on demand headwinds; BOJ hike and expiration volatility add risk. Not live executable prices. Original Nov 12 and Dec 2 BUY theses were broken by breadth deterioration below 735.29 and reduced Dec 10; residual now has a renewed participation rationale. Old threshold remains unrecovered and rates have not eased, so this is a new, smaller discretionary risk-premium allocation, not confirmation of old signal. Cash alternative avoids renewed selloff but misses recovery; two completed broad gains support modest participation despite rate risk. RSP is plausible but lagged SPY and changes factor exposure; IWM rate sensitivity, QQQ and single-name concentration, XLE/XLV sector tilts lack stronger case; SGOV distributions unmodeled. No untracked candidate. Cash 969.53, 0.03250085937 SPY shares worth 23.37, equity 992.90, benchmark 937.83, no pending orders. $75 addition gives about 9.91% exposure, cash 894.455 after fee. Reconsider if SPY closes below Dec 15 low closing reference 688.57, or two completed declining sessions in SPY/RSP/IWM with renewed yield pressure; review next completed session and next inflation release. November reviewed through 2026-11; no strategy revision. Relative advantage largely cash exposure, not validated skill.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-stocks.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "https://www.livemint.com/market/us-yields-rise-as-risk-appetite-returns-11797537408014.html"
+    ],
+    "risk_notes": "$75 exceeds $10 minimum; combined exposure ~9.91% below 35% cap, one position, ample cash; estimated fee $0.075 and slippage $0.0375. Future eligible open governs; gap, rate, AI concentration and holiday liquidity risks. A 10% decline on roughly $98 exposure costs about $9.8. State and events checked, matching inbox 404. Paper only, no fill claimed.",
+    "title": "BUY SPY",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
