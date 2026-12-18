@@ -1,9 +1,12 @@
 {
   "market": {
-    "status": "ok",
+    "status": "degraded",
     "last_success_at": "2026-12-18T17:56:02.002918+00:00",
-    "last_attempt_at": "2026-12-18T17:56:02.002918+00:00",
-    "errors": []
+    "last_attempt_at": "2026-12-18T18:42:28.066838+00:00",
+    "errors": [
+      "news/stocks: HTTP Error 503: Service Unavailable",
+      "news/crypto: HTTP Error 503: Service Unavailable"
+    ]
   },
   "agent": {
     "connected": false,
