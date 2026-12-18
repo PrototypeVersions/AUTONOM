@@ -1,9 +1,18 @@
 {
   "market": {
-    "status": "ok",
+    "status": "degraded",
     "last_success_at": "2026-12-18T01:38:51.571447+00:00",
-    "last_attempt_at": "2026-12-18T01:38:51.571447+00:00",
-    "errors": []
+    "last_attempt_at": "2026-12-18T02:34:15.333055+00:00",
+    "errors": [
+      "stocks/AAPL: HTTP Error 429: Too Many Requests",
+      "stocks/AMZN: HTTP Error 429: Too Many Requests",
+      "stocks/GOOGL: HTTP Error 429: Too Many Requests",
+      "stocks/IWM: HTTP Error 429: Too Many Requests",
+      "stocks/MSFT: HTTP Error 429: Too Many Requests",
+      "stocks/NVDA: HTTP Error 429: Too Many Requests",
+      "stocks/QQQ: HTTP Error 429: Too Many Requests",
+      "stocks/RSP: HTTP Error 429: Too Many Requests"
+    ]
   },
   "agent": {
     "connected": false,
