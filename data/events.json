@@ -1466,5 +1466,22 @@
     "model": "AUTONOM engine",
     "title": "SELL BTC paper fill",
     "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+  },
+  {
+    "type": "fill",
+    "at": "2026-12-19T07:56:34.732475+00:00",
+    "id": "stock_20261218_autonom-fill",
+    "decision_id": "stock_20261218_autonom",
+    "portfolio": "stocks",
+    "action": "BUY",
+    "symbol": "SPY",
+    "quantity": 0.1045546143,
+    "price": 717.32845569,
+    "reference_open": 716.9699707,
+    "fee": 0.075,
+    "bar_date": "2026-12-18",
+    "model": "AUTONOM engine",
+    "title": "BUY SPY paper fill",
+    "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
   }
 ]
