@@ -1449,5 +1449,22 @@
     "risk_notes": "$75 exceeds $10 minimum; combined exposure ~9.91% below 35% cap, one position, ample cash; estimated fee $0.075 and slippage $0.0375. Future eligible open governs; gap, rate, AI concentration and holiday liquidity risks. A 10% decline on roughly $98 exposure costs about $9.8. State and events checked, matching inbox 404. Paper only, no fill claimed.",
     "title": "BUY SPY",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "fill",
+    "at": "2026-12-19T01:30:36.369581+00:00",
+    "id": "crypto_20261217_autonom-fill",
+    "decision_id": "crypto_20261217_autonom",
+    "portfolio": "crypto",
+    "action": "SELL",
+    "symbol": "BTC",
+    "quantity": 0.0008938854,
+    "price": 44748.464575,
+    "reference_open": 44770.85,
+    "fee": 0.04,
+    "bar_date": "2026-12-18",
+    "model": "AUTONOM engine",
+    "title": "SELL BTC paper fill",
+    "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
   }
 ]
