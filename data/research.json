@@ -1,11 +1,16 @@
 {
-  "as_of": "2026-12-20T08:13:08.707568+00:00",
+  "as_of": "2026-12-20T22:26:19.063007+00:00",
   "items": {
     "stocks": [
       {
-        "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+        "title": "7 lessons from an interesting 2026 🗓️ - TKer by Sam Ro",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0LTJrdXhsNDJ1ZWlnaHZ5eFJaY0xZSWI5Yk04UWNKWkRlT0U5QUNjdVJUOU5tZTl3d18wTjE4Q1Y4YmJOaEl2VTFSMDl1Vllya3Vr?oc=5",
+        "published": "Sun, 20 Dec 2026 14:25:48 GMT"
+      },
+      {
+        "title": "What’s Happening in the Markets This Week - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XRDdWVGxpWXNtdWNTOWI0Vk5ERGpSeWtsQlVZRVB1MDNfM0NyTU1LZmtwUWNNcGg0S1N4R0FBdjM1eUtYWnZwRGZWMnoweDNmazNJN1BzQWRsaHVlLVFCN1RNR3RZVkJINXowd0ZweFRVWEc0LWxWRw?oc=5",
+        "published": "Fri, 18 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
@@ -36,23 +41,23 @@
         "title": "The AI boom’s critical next phase - Vanguard Research",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWldOczVMaE9DS2M5YnY5RExZVzA1aXliNl80dXVINWRKZTBqWFZITzZEMXhNYUJOVG5pTVJDdXlmdFo5d29UcUZwOWxER3oxVFZRWGlqR3ZPYmd2YVp3RjZSTi1FTkhQTXFFanhjeW5RTXU4WW9MQWdJVHdvZ0NKNUhxYlBkSEx5TlItR1owd0Q1WHFxMDlQYktBQ3p1ZEhDVlpqdA?oc=5",
         "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "UBS sees S&P 500 at 8,200 by end-2027 on earnings strength, resilient economy - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0lINnoxcGVVcHJmRzZnclQtZ2VMaXE0d1ltZjVGUDRtMnhfMUNzRWdVNDNoallwTjM1Sm1qUHVCblJFV2dpQkNPRFV0QnlNYnN1S2N6ckQ0SnNxNmY1bmU2N015SWF3ekpPUkU1dmx0cGhhd1kwQ2VYTEprYUxTbkVSZFNSMnJ6bjEwTE1BZXM5TWJablh5Rk5ua3ZTdGQ1amZUV3dyRDJIOGozYVA2STcyWQ?oc=5",
-        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
       }
     ],
     "crypto": [
+      {
+        "title": "What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDhxWnFMT0FOaklnWjlMOV9TWFBhbUc3aEMxVEtKZG9sVTRDdXRQTmhyYnpZanRUU3N6bjd3TW03WHlIWkJEX0k2V3FZSkpKZEh5TzJSRk9sMjVFTmg2cnlCRWVfVWQtcEhFUFpfZFpCS1VVd0k2Z0FXd0M5SEpmYUhHS0plSWZ5YXZLV1FoNkVtSVVkU19NZnVxTS12aldod2p4czBBaVVOMFN2TW8yenJDQ0JkSGhnMGZKTjZSMjUtR0dNWjU0TA?oc=5",
+        "published": "Sun, 20 Dec 2026 21:59:00 GMT"
+      },
       {
         "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
         "published": "Sat, 19 Dec 2026 17:08:11 GMT"
       },
       {
-        "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
-        "published": "Sat, 19 Dec 2026 23:19:00 GMT"
+        "title": "Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1FnVnJlaWFhbTNHY3o2TUpmVGh6TE5VZk5MSU9RdFRMaXJ5ZHBQeWtVcFNmX0VWTFdoOF9UTHloOHRhd3pBclYtNkFXcmdJOUNiMmJIc1YtMlhvdGo4bk9Dcm5NYi1qbmx2TF90aVhPLU1UNjY4WVE2M1NtcUFUYW9yYUFTeThtelZTU2M2ZVk5RWhjMkJiY3NB?oc=5",
+        "published": "Sun, 20 Dec 2026 13:39:32 GMT"
       },
       {
         "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
@@ -65,9 +70,9 @@
         "published": "Wed, 16 Dec 2026 20:05:00 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5",
-        "published": "Fri, 18 Dec 2026 02:09:54 GMT"
+        "title": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5",
+        "published": "Sun, 20 Dec 2026 11:03:42 GMT"
       },
       {
         "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP pause after mild rebound as risks persist - FXStreet",
@@ -75,14 +80,9 @@
         "published": "Fri, 18 Dec 2026 04:08:18 GMT"
       },
       {
-        "title": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears - Bloomberg",
+        "title": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears - Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
         "published": "Thu, 17 Dec 2026 19:06:31 GMT"
-      },
-      {
-        "title": "How Low Can Bitcoin, Ethereum and XRP Fall? 4 Price Levels to Watch - BeInCrypto",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQjI5VGhxZXdfMHc5YTF6NlE3YVA3YVY4Vy1vVTlhci1ud1hzUE8yNG0tcDc0RlJVdWhmTVVfenVQOUYtWTN4M2JrSnBpOG8tbWU0S0t1ekF3bHl6Ni1hS2c0dUpUcHV1RFkzVVl6bkx2X2I0VzZXMGF3?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT"
       }
     ]
   }

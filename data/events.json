@@ -1483,5 +1483,28 @@
     "model": "AUTONOM engine",
     "title": "BUY SPY paper fill",
     "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-20T22:26:19.063007+00:00",
+    "id": "crypto_20261220_autonom",
+    "portfolio": "crypto",
+    "action": "HOLD",
+    "symbol": "",
+    "amount_usd": 0.0,
+    "decision_at_utc": "2026-12-20T22:26:03.349000+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1 (2026-11-11). Retain cash and residual BTC; review next completed UTC candle and Dec 21 ETF session. State and event ledger confirm Dec 17 $40 SELL filled on Dec 18 bar at $44,748.464575, quantity 0.0008938854, fee $0.04; Dec 15 sale rejected. Cash $989.91, BTC 0.0000969505648384378, no pending orders. Dec 19 completed Coinbase close $47,045.29, +2.95% from open, 3.12% below SMA20 $48,558.3525, down 7.10% from $52,271.3175 five days earlier; five-day return +2.937975%. Genuine recovery and improving momentum counter prior bearish thesis, but average still falling. Original filled BUY crypto_20261209_autonom exit on sustained withdrawals and deteriorating momentum was triggered earlier; current close above $43,023.47 floor and momentum now positive, no verified security impairment. CryptoSlate Dec 20 reports Friday ETF inflow $12.6m approximately offsetting only 1.4% of preceding four sessions' $915m withdrawals; weekly net about -$902m. CoinDesk Dec 19 reports rebound partly driven by short covering and ETH ETF inflows $43m Friday after $49.2m Thursday, ending 11-week negative streak. Reuters Dec 18 reports rate and future quantum security concerns, not actual compromise. Sunday reported quote around $46,600 is not completed Coinbase data. Cash preferred to renewed BTC starter until completed SMA20 recovery with positive momentum or sustained higher closes plus renewed ETF demand. Residual $4.56 below $10 minimum; retain rather than add to clear dust. ETH independent settlement/tokenization thesis and renewed direct fund demand warrant monitoring, but two inflow days after prolonged withdrawals and uncertain token value capture do not yet justify entry over cash/BTC; LINK oracle adoption similarly lacks demonstrated incremental token demand; SOL and ADA no verified fresh independent catalyst. Dec 19 marks ETH $1563.08 LINK $7.901 SOL $60.26 ADA $0.13352; other eligible coins lack collector marks. Common Dec 19 computed equity $994.47 vs BTC benchmark $619.27 and cash $1000; lead $375.20 mainly cash exposure, not validated timing. November review already saved; no strategy revision. Today's ID absent from state/events and inbox returned 404.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+      "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+      "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    ],
+    "risk_notes": "HOLD zero incremental costs. Residual BTC about 0.46% equity, cash 99.54%; hypothetical $50 starter exceeds $10 minimum and fits cash and 35% cap (about $348), estimated one-way fee/slippage $0.075, but not warranted. Cash risks missing rapid rebound; residual risks further loss. ETF estimates revisable, independent security verification unavailable. No real money; no fill claimed for today's decision.",
+    "title": "HOLD / no trade",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
