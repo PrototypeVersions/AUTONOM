@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-21T21:22:29.726202+00:00",
+  "as_of": "2026-12-21T21:58:23.155488+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
         "date": "2026-12-21",
-        "open": 336.19500732,
+        "open": 336.20999146,
         "close": 342.01000977,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
       },
       "AMZN": {
         "date": "2026-12-21",
-        "open": 267.85998535,
+        "open": 268.05999756,
         "close": 269.61999512,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
       },
       "GOOGL": {
         "date": "2026-12-21",
-        "open": 294.5249939,
+        "open": 294.45748901,
         "close": 290.16000366,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
@@ -61,7 +61,7 @@
       "IWM": {
         "date": "2026-12-21",
         "open": 267.46499634,
-        "close": 267.6000061,
+        "close": 267.58999634,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
       },
@@ -82,14 +82,14 @@
       "XLE": {
         "date": "2026-12-21",
         "open": 59.93999863,
-        "close": 60.54000092,
+        "close": 60.54999924,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
       },
       "XLV": {
         "date": "2026-12-21",
         "open": 177.05999756,
-        "close": 178.08000183,
+        "close": 178.05999756,
         "source": "Yahoo daily chart",
         "bar_start_utc": "2026-12-21T14:30:00+00:00"
       }
