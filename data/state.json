@@ -29,7 +29,8 @@
         "stock_20261215_autonom",
         "stock_20261216_autonom",
         "stock_20261218_autonom",
-        "stock_20261221_autonom"
+        "stock_20261221_autonom",
+        "stock_20261222_autonom"
       ],
       "benchmark": {
         "symbol": "SPY",
