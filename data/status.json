@@ -1,9 +1,11 @@
 {
   "market": {
-    "status": "ok",
+    "status": "degraded",
     "last_success_at": "2026-12-22T03:26:54.655100+00:00",
-    "last_attempt_at": "2026-12-22T03:26:54.655100+00:00",
-    "errors": []
+    "last_attempt_at": "2026-12-22T04:01:31.520490+00:00",
+    "errors": [
+      "news/stocks: HTTP Error 429: Too Many Requests"
+    ]
   },
   "agent": {
     "connected": false,
