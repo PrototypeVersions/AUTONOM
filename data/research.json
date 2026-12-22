@@ -1,7 +1,12 @@
 {
-  "as_of": "2026-12-21T21:58:23.155488+00:00",
+  "as_of": "2026-12-22T03:26:54.655100+00:00",
   "items": {
     "stocks": [
+      {
+        "title": "2027 Equities Outlook - Lord, Abbett & Co LLC",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NKNDRERTNIaGlQWm9GYnRWRzh0S05Id2RtdVFJSXFXaTkya0JrY1NRX3l3amxDSXVDOHBqczVqYi0xNFNMRXJsRTgxR0JRZjBpZXpMRlpnUE1ONVYzNm5tMTUzSnlyaGNCeFR3Sm1UTngyN2s0bmNNNDNTaE9WZXJwWG1kN0s4OTRrVnhQUFJuX0MwUGt5dUtZdw?oc=5",
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      },
       {
         "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
@@ -36,11 +41,6 @@
         "title": "The AI boom’s critical next phase - Vanguard Research",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWldOczVMaE9DS2M5YnY5RExZVzA1aXliNl80dXVINWRKZTBqWFZITzZEMXhNYUJOVG5pTVJDdXlmdFo5d29UcUZwOWxER3oxVFZRWGlqR3ZPYmd2YVp3RjZSTi1FTkhQTXFFanhjeW5RTXU4WW9MQWdJVHdvZ0NKNUhxYlBkSEx5TlItR1owd0Q1WHFxMDlQYktBQ3p1ZEhDVlpqdA?oc=5",
         "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Why Are Stocks at Record Highs with no Iran Resolution? - J.P. Morgan",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ3o0YTF6TDN4XzFLLXRCOFFJelJRWjBiY1dRV0hiZXI3NUdnVm5zcVRibDNrODd2UjFLTDhieExrVFZaUE1rUWdYZlZjVU1wbW40ZENodDQ2cGtkNkVZZ3Y0VGptRXlJOW9zWW5RcVFfNDN1SmlpZ2hfTFVDUmh5RmJ2MUN1a2pSdHVmanZLaHVuQ3BQQzB0eVZyMkZlWEx1UE5GY3h5bkdDV2U3SzFhS1hPTEh6OVJhTXQ4TU9hbURLTHR4blJ6YXFUYi02Zw?oc=5",
-        "published": "Fri, 24 Apr 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
@@ -50,19 +50,19 @@
         "published": "Mon, 21 Dec 2026 19:46:00 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally — But There's a Catch - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXVHWmd0NURFSnM3RXNDMEZVYjJkdG5QWG9PcGFCeGt2SDdoT19QTXNCdWE2VTUzRE5YamJ5ZzF5MlhKNUlmVF9RTy1ZWXR0RjVNelVsOERHeG9kbFBEUzhielF6WkNrNjRrM05EN0N0bFpYQ0VtYXlLcVhNRWVkZFEzRGpTRTlfMVFFYlpnYUpoMkQ0cUgxenFLcW5wVUo0dnVfbFJ5aHhkN1ktN0JrZGRpbUVuWlJOZ1Mxdlc0MFB5VkhOSDdRWmZB?oc=5",
-        "published": "Mon, 21 Dec 2026 21:00:07 GMT"
-      },
-      {
-        "title": "$1,000 Invested in Bitcoin, XRP, and Ethereum at the Beginning of 2026 is Now Worth? - Coinpedia",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDNuOXlZbVMwSGwwVmdLaWFETnluaGtMTWpKMG5UaVIwYWNGVkhza3doV0pQZm1IMnFBbDgyb3dnbVJWUGZ4em9YRk5TX3o2eXV4MDZXb3RLWWFLXzRIcExfVF94VElMOEJ0NzdzU3lJQmN5T25mM1ZxLUpxZ0xOWm5keVNVU3FNSmMydmU2bmNHWTdrYThPMjhFb1huU19RNVdhSm5ENld5VmvSAbABQVVfeXFMTUtEc2FXT09hTTV4Yk1KamZaV2pGQ25tQW1tVEVaMTh6aE9Cd3NFUWhwU2RsMHBLUzl5OU5MMkJFUXNYZE0xdTFhZTBHSC1DeXg1MTFjd0llT09fVTRlMHcyclM5bmgwZkNZQWNIcTlpeDFKTzlsUHMwQkVjN1BIYzVITFJVVFBDeDBkUjlreC1BN0dCVk04a3FpeWxYQ2JwN2plNkFZYWU3a2tCamhHMzg?oc=5",
-        "published": "Mon, 21 Dec 2026 19:30:23 GMT"
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Slide Amid 'Extreme Fear' Sentiment, but Top Analyst Believes the 'Worst - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2UtMmFaRGl5M3pXazJOZk1JbzFIR3VUcjVBLU1DdDZqRjF0UkRmNkg4TVp6X1ZGenh2SGc2cXFVUUR1NktJcE1IMWxLMmZPVlItTmVVdDJ3Y0M2bWZLZGRHVVJfbzRKZ0xNYlQ2XzhzY000QWRZaTE0SHZaWmotaktYNUJHaVdRMU93VkpUOWgxZ2lnNXdaUDRmQ2h0M2k2LUxCS0o2a2hiLVhQ?oc=5",
+        "published": "Tue, 22 Dec 2026 01:53:45 GMT"
       },
       {
         "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
         "published": "Sat, 19 Dec 2026 17:08:11 GMT"
+      },
+      {
+        "title": "$1,000 Invested in Bitcoin, XRP, and Ethereum at the Beginning of 2026 is Now Worth? - Coinpedia",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDNuOXlZbVMwSGwwVmdLaWFETnluaGtMTWpKMG5UaVIwYWNGVkhza3doV0pQZm1IMnFBbDgyb3dnbVJWUGZ4em9YRk5TX3o2eXV4MDZXb3RLWWFLXzRIcExfVF94VElMOEJ0NzdzU3lJQmN5T25mM1ZxLUpxZ0xOWm5keVNVU3FNSmMydmU2bmNHWTdrYThPMjhFb1huU19RNVdhSm5ENld5VmvSAbABQVVfeXFMTUtEc2FXT09hTTV4Yk1KamZaV2pGQ25tQW1tVEVaMTh6aE9Cd3NFUWhwU2RsMHBLUzl5OU5MMkJFUXNYZE0xdTFhZTBHSC1DeXg1MTFjd0llT09fVTRlMHcyclM5bmgwZkNZQWNIcTlpeDFKTzlsUHMwQkVjN1BIYzVITFJVVFBDeDBkUjlreC1BN0dCVk04a3FpeWxYQ2JwN2plNkFZYWU3a2tCamhHMzg?oc=5",
+        "published": "Mon, 21 Dec 2026 19:30:23 GMT"
       },
       {
         "title": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos - Crypto News",
@@ -80,9 +80,9 @@
         "published": "Wed, 16 Dec 2026 20:05:00 GMT"
       },
       {
-        "title": "Crypto Today: Bitcoin, Ethereum, XRP trade under pressure amid mixed ETF inflows - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQelhNTW0xLXdzcHBaakI4dDNXbVZONUxEYmNkZEp1R0U0d2hpZDBZaDAzWGpkdk5aQjdXbnBRX3ZMSWNJandDTWdhSmhYTS1SSnB2VlhFU0lFelBva2U2X0hYWmRWYkRQMU5IZF94UUZzNzVLWXRfemluWkwxWnU0U3dPVlBpdXJPbkxiT2IyQ2NZdXk4OVJoWGh6S0pGU1N4QTI0WUZyNEtCZnI2U29XNTQ1OWl1VEVEWFhwODh2RkxGM1JGbVVBeXFkTk9mVHdGa29V?oc=5",
-        "published": "Mon, 21 Dec 2026 10:48:32 GMT"
+        "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
+        "published": "Thu, 17 Dec 2026 22:44:06 GMT"
       }
     ]
   }
