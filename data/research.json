@@ -1,21 +1,26 @@
 {
-  "as_of": "2026-12-22T17:58:21.375608+00:00",
+  "as_of": "2026-12-22T19:45:00.205871+00:00",
   "items": {
     "stocks": [
+      {
+        "title": "Has the market selloff gone too far? - Invesco",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2h6STdSdVJ6Y0ZOaENNUFdNa1p5OUdBX0FyYWdSVGVmQ3Y5MTBYMFhCNmRnQzZxX1U4YXQtM1ZyS3lIeGZYYW1FY3ZhLWpuV0pnWEI4RlgwRDYtNzA0Wi1TZDY3OXF3cjJ0RFY4MEtCLWNETDNpQ3ZmWExIUW9zVHVjNmNsMlRiUU5Hanpn?oc=5",
+        "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+      },
       {
         "title": "2027 Equities Outlook - Lord, Abbett & Co LLC",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NKNDRERTNIaGlQWm9GYnRWRzh0S05Id2RtdVFJSXFXaTkya0JrY1NRX3l3amxDSXVDOHBqczVqYi0xNFNMRXJsRTgxR0JRZjBpZXpMRlpnUE1ONVYzNm5tMTUzSnlyaGNCeFR3Sm1UTngyN2s0bmNNNDNTaE9WZXJwWG1kN0s4OTRrVnhQUFJuX0MwUGt5dUtZdw?oc=5",
         "published": "Tue, 08 Dec 2026 08:00:00 GMT"
       },
       {
+        "title": "U.S. Earnings Are Exceptional. Stocks Are Playing Catch-Up - J.P. Morgan",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhLYk9NYm10UElPSUlfcEdVMzNGNTRIMmc2ZFVnMjI2UHI0ZjJoSm5EbWZ2VERpZm9Sajh1d2JSVTBFbVRXX3YyQjRYR21uQm8ta1VsdVoxN2g1Z2JkWDNlZF9Zekt1UFdudENKNVl3ZkEyZTJFRk9vM3M0RnptVmp5dmVGOHc5d3VmcnRSdkQtaTI1c0NYRmVyWWlnZUtYcmNMMzBqejBrUVR2NnVCSVI3ZkNxUGU3TEYzRHJCMkFxRzY4elEyUGJfSUJ5N0E?oc=5",
+        "published": "Fri, 28 Aug 2026 07:00:00 GMT"
+      },
+      {
         "title": "Daily: Market outlook remains constructive despite Fed, AI jitters - UBS",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVdUbmxnZ1hhQTVoeHRiaUFSWXBlRVcwMXZGZkpPc1pmWW9zbUtsUks0VHloazQ3SmkxVUJQNm9nb0oxSXFUZGhuVk9UTVJRSTZUU2NOOFdNbXlxT1NCV3VManp5emgyN2lGZVNXeWR4bkVRN3Z1dXpSTzQ2YjBjemZMVUlTVmE4TkltMnc5bUZiT2hsODhpNThtR0V2bEt1ZG5DbklicGVvOWNLMDctSFdaQUJrNnF4Ni1vX21vSQ?oc=5",
         "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
@@ -36,11 +41,6 @@
         "title": "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
         "published": "Wed, 18 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Equity Outlook 4Q 2026: Rising Rates Shift the Balance of Risks - Neuberger Berman",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEd5YVZDUXAyeVlxdThuYXU1WjhFTVJPZVBpUEluVUsydlNHbEVWOTk1cnpsRmN4UTF6bDE0b3pPb1hBbEppOGFpNG1kaVVoclR3OVhZOVdtdUJPWk1zQlNwQTZBRGlKaVVjY1VjUEp1OU4tcjg4aWRFREZ3MjNIMXptX0lZVHhJVVp1b1h0cEJnbm9l?oc=5",
-        "published": "Tue, 13 Oct 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
