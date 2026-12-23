@@ -86,7 +86,8 @@
         "crypto_20261215_autonom",
         "crypto_20261216_autonom",
         "crypto_20261217_autonom",
-        "crypto_20261220_autonom"
+        "crypto_20261220_autonom",
+        "crypto_20261223_autonom"
       ],
       "benchmark": {
         "symbol": "BTC",

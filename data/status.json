@@ -1,19 +1,17 @@
 {
   "market": {
-    "status": "degraded",
-    "last_success_at": "2026-12-22T20:17:16.048554+00:00",
-    "last_attempt_at": "2026-12-23T19:50:59.952210+00:00",
-    "errors": [
-      "Stock reference quote delayed: SPY 2026-12-21, expected session 2026-12-22; possible exchange holiday/provider lag."
-    ]
+    "status": "ok",
+    "last_success_at": "2026-12-23T22:26:32.846580+00:00",
+    "last_attempt_at": "2026-12-23T22:26:32.846580+00:00",
+    "errors": []
   },
   "agent": {
     "connected": false,
     "label": "Scheduled decision files recorded; the engine does not authenticate model identity.",
-    "decision_files_seen": 62,
+    "decision_files_seen": 63,
     "last_decision_at": {
       "stocks": "2026-12-22T13:32:17.614058+00:00",
-      "crypto": "2026-12-20T22:26:19.063007+00:00"
+      "crypto": "2026-12-23T22:26:32.846580+00:00"
     }
   }
 }
