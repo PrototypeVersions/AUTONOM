@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T08:49:08.201625+00:00",
+  "as_of": "2026-12-23T17:54:21.992631+00:00",
   "items": {
     "stocks": [
       {
@@ -23,9 +23,14 @@
         "published": "Thu, 10 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+        "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "U.S. Earnings Are Exceptional. Stocks Are Playing Catch-Up - J.P. Morgan",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhLYk9NYm10UElPSUlfcEdVMzNGNTRIMmc2ZFVnMjI2UHI0ZjJoSm5EbWZ2VERpZm9Sajh1d2JSVTBFbVRXX3YyQjRYR21uQm8ta1VsdVoxN2g1Z2JkWDNlZF9Zekt1UFdudENKNVl3ZkEyZTJFRk9vM3M0RnptVmp5dmVGOHc5d3VmcnRSdkQtaTI1c0NYRmVyWWlnZUtYcmNMMzBqejBrUVR2NnVCSVI3ZkNxUGU3TEYzRHJCMkFxRzY4elEyUGJfSUJ5N0E?oc=5",
+        "published": "Fri, 28 Aug 2026 07:00:00 GMT"
       },
       {
         "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
@@ -33,26 +38,21 @@
         "published": "Thu, 19 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
-        "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
-        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        "title": "2027 economic and market outlook - Fidelity Investments",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+        "published": "Wed, 25 Nov 2026 15:35:19 GMT"
       }
     ],
     "crypto": [
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
-        "published": "Wed, 23 Dec 2026 02:03:39 GMT"
-      },
-      {
         "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC cools after 6% bounce while ETH, XRP consolidate - FXStreet",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
         "published": "Wed, 23 Dec 2026 03:23:49 GMT"
+      },
+      {
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
+        "published": "Wed, 23 Dec 2026 02:03:39 GMT"
       },
       {
         "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Yahoo Finance",
@@ -60,29 +60,29 @@
         "published": "Tue, 22 Dec 2026 23:09:29 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
-        "published": "Wed, 23 Dec 2026 02:03:00 GMT"
-      },
-      {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - Cryptonews.net",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9palloRlBuYTQ0dTFjaWJDVndTaWlZOURHbkpTczQ2eFZFUF9rQzlyaldhWTljb1FhYldBUjZqSWlwcWRxTUt4amNUcm80cThHd1JTdFRMLTg1VDQ?oc=5",
-        "published": "Wed, 23 Dec 2026 06:23:45 GMT"
-      },
-      {
         "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2gzOU1WZGNKRUtIWDlGd1ZqczNUdUM4dWVfMkg3NjFjVkFZMGtqQ21JZ3FIczRKdjdCY29qNW9HX0oyTm9yR0FROWF5enBsaGlBMVdCOV91UV9QUmROeGRFdmtTVnI4SVREa090aHVjU0hSRjhjaTZCUVU4Z2VPcWNObkFGR2txb2FvUW5EaFQ3VE1paTVmRjVpajg5VjYzZjBGaHNySy11a1BPUDJV?oc=5",
         "published": "Tue, 22 Dec 2026 11:26:00 GMT"
       },
       {
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
+        "published": "Wed, 23 Dec 2026 02:03:00 GMT"
+      },
+      {
         "title": "Bitcoin surpasses $47K as battered crypto market finds footing - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0lrOGNTcHlnQzJEV0FMSFJRMDZzX3FoUnFUM2tvMGxmYkVJZ3dSSHZsei1MSGxwRnlXS05JYld1VlBHNC10MnlTQ3Jmak9oN0Q1X045UjB1N05YNnZTUGdCODJBektwV2NXTUR3NDdmc25OZVFVVWVUYkJhQTYyVUZQSEQ0anNrZF80T3VzZ0I1OV84bVotejFGeDByMTA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRTRSdmJzNTNuWGZ3OVFaSXBBUlFwa2x1Wktob0FEYno2c2pXY1hNc0I1OE9Va0VydUt5Z3Vfa3VuRkpDbzZqbjRjeXcteDJBeTUwLXUyam51YlZIZ3pBdXd5dGNWQjV2SGlfTm84MVlRbmNNaUpBTWdiVHlXRk1HajZrT3ZXdGRFSmFPc1Z1YmtMUkY0VlBFU0tqWnNueDBEUXdpVw?oc=5",
         "published": "Wed, 23 Dec 2026 07:58:42 GMT"
       },
       {
-        "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdFVKbUI0VkgxVk9CX3IzYUh6UFpaMDBZVjIwZlR1M2FCZThadmpaUjk0TTIxQWFuSWhOb3pMem5vS0UzV0FUSWR1WWdJekNTMmFzQUZRaEJPbjlSQXZUZTM5YzJNOExqWTZ2WDdyNnY0QUNGc1JqOGNFa3NpVDMyZUViaWdja2VzdjQwVHhyT0xRY180VGVfZ0xfTzBTUm5kYzNOdkg1Y1BZS0hhdVdSMm5tSENVNF9rQzZSeDFKNmRRXzFsQ1VOaHl0ZkpwejZudDlmTE9VS0pia1pSWHZhZlBtclRrZzZKTHRQQk9NTXNrYy1kN3Q2aElwWXVvR1UzYWxrWTBSN05EWU0?oc=5",
-        "published": "Tue, 22 Dec 2026 22:49:29 GMT"
+        "title": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027 - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3RsZVNOVjRuci1yRTBuWEc5YnhiZkluRkNudmlUSDVoajlGZkhLdUpqTUY0WXJXN01WTFFUaHFQNEg1YXpzb3dBOW9JNC01bHNXUjIzQThCQnk3WUVZb194SXBZYUE0YlRmZEJCWXQ3XzAwY1FQRy1vODNWRWxia0lRTmlyUE5EeDd6VHd6eE1tbkc1YV81RkFDN0JHcGxXX3hPLUtqa3ZwS2RtNHdwc2xWUEpqaWFrZ3J1N1FpZ3JrNERObmNMUzV2aFJYdw?oc=5",
+        "published": "Wed, 23 Dec 2026 14:48:45 GMT"
+      },
+      {
+        "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin - BeInCrypto",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQXdDRHoxY09CV1FCMm4weGd5OHFZelM2UHUwcDVSY0JoaDF3YWxjUW4wQTZBTW1ZNWlTdlJPeGJOeTNyNEgxeFBzdFp0STFrZDhoajc0TFVRdHJMZEhPX1NSbU5kWTE0QWZ6YlU5VTg2bUJWbkFFZHVpLVhLVzd3TnJR?oc=5",
+        "published": "Wed, 23 Dec 2026 09:00:00 GMT"
       }
     ]
   }
