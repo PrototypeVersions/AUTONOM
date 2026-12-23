@@ -1,0 +1,22 @@
+{
+  "id": "crypto_20261223_autonom",
+  "portfolio": "crypto",
+  "action": "HOLD",
+  "symbol": "",
+  "amount_usd": 0,
+  "model": "OpenAI GPT-6.2 (ChatGPT)",
+  "decision_at_utc": "2026-12-23T22:26:17.353Z",
+  "thesis": "Strategy v1 (2026-11-11). Hold cash and residual BTC; review next completed UTC candle and next reported ETF session. Collector Dec 23 19:50 UTC: Dec 22 completed Coinbase USD BTC close $47,976.41 vs open $44,995.98 (+6.62%), 2.90% above SMA20 $46,625.9835, down 6.53% from $49,883.988 five days earlier; five-day return +7.159927%. This is a meaningful crossover and momentum improvement meeting the previous reconsideration criterion, not an automatic entry rule. Cash remains preferable today because the average is still falling steeply, the crossover is only one completed bar, and demand remains negative: Dec 22 BTC ETF outflows about $77.3–77.4m following $216.6m Monday; ETH outflows $32.5m ended three positive sessions (Farside-derived report checked Dec 23 07:15 UTC). Reuters Dec 23 reports PCE inflation 3.8% year over year, GDP 4.3% annualized and stronger dollar/rate-hike expectations, BTC down 2.04%; WSJ reports partial reversal of rally linked to post-quantum research, not proof of security. MarketWatch reports BTC below $47,000 today, intraday only. Original filled BUY crypto_20261209_autonom had demand/momentum exit triggered, Dec 17 sale filled, residual 0.0000969505648384378 BTC worth $4.65 below $10 minimum; retain rather than add merely to clear dust. Original $43,023.47 floor remains intact, momentum recovered but fund demand not restored. Reconsider $50 starter if another completed close holds above SMA20 with positive five-day return and ETF withdrawals ease further or turn positive; reassess daily, multiweek thesis. ETH distinct settlement and direct fund demand thesis has some support from $118.8m three-session inflows but latest reversal and uncertain token value capture favor waiting; SOL adoption thesis lacks fresh corroboration and fund flows flat Tuesday, LINK oracle and ADA adoption lack new verified token demand. Dec 22 marks ETH $1544.87 SOL $60.33 LINK $7.871 ADA $0.13025; other eligible coins lack current collector marks. Cash $989.91, no pending orders, common Dec 22 equity $994.56 vs BTC benchmark $631.53 and cash $1000; lead $363.04 mainly cash exposure, not validated timing. November review already saved. No strategy revision. Today's ID absent from state/events and inbox returned 404.",
+  "risk_notes": "Zero incremental cost. Residual BTC 0.47% equity; hypothetical $50 starter exceeds $10 minimum, fits cash and 35% cap (~$348), estimated one-way fee/slippage $0.075. Waiting after crossover risks missing sustained rebound; one-day confirmation is discretionary, not validated. ETF estimates may revise; no independent security verification or Dec 23 final flows. Paper only.",
+  "sources": [
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+    "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-crypto.json",
+    "https://satoshinakamoto.tv/article/bitcoin-etfs-see-77-million-outflow-as-ether-funds-turn-negative-23dec",
+    "https://maza.trade/data/etf/",
+    "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/bitcoin-steadies-after-anthropic-sparks-brief-rally-auv8K4O86O6PqZvPyEWK",
+    "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/bitcoin-down-60-from-its-record-high-faces-a-historic-back-to-back-annual-loss-EG3uus0avJ6dAeKHiKA2"
+  ]
+}
