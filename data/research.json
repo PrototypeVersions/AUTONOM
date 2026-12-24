@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-23T22:26:32.846580+00:00",
+  "as_of": "2026-12-24T02:52:26.597640+00:00",
   "items": {
     "stocks": [
-      {
-        "title": "Labor’s Falling Share of Income Is Increasing the Economy’s Fragility - Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2FjaDBIMVZFMHJiNTFxeFFlSmdDdzJ4ODdYdWhCYkxTYjN2VkhlRXhSVUFmSDRRTDZmTE01RGt3NFh3aUcwdGhBaV9fMmFQUDItM2s1bmJTdFVfZEdDdWJBMHJITnRWeWtOTTFGT2YxdGMweGZqSlR0aURPVUNDZnV1ZV83TzR4NDExNFZvTXlYUE9FTENDdHltcHo?oc=5",
-        "published": "Wed, 16 Dec 2026 15:26:26 GMT"
-      },
       {
         "title": "2027 Equities Outlook - Lord, Abbett & Co LLC",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NKNDRERTNIaGlQWm9GYnRWRzh0S05Id2RtdVFJSXFXaTkya0JrY1NRX3l3amxDSXVDOHBqczVqYi0xNFNMRXJsRTgxR0JRZjBpZXpMRlpnUE1ONVYzNm5tMTUzSnlyaGNCeFR3Sm1UTngyN2s0bmNNNDNTaE9WZXJwWG1kN0s4OTRrVnhQUFJuX0MwUGt5dUtZdw?oc=5",
         "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Labor’s Falling Share of Income Is Increasing the Economy’s Fragility - Council on Foreign Relations",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2FjaDBIMVZFMHJiNTFxeFFlSmdDdzJ4ODdYdWhCYkxTYjN2VkhlRXhSVUFmSDRRTDZmTE01RGt3NFh3aUcwdGhBaV9fMmFQUDItM2s1bmJTdFVfZEdDdWJBMHJITnRWeWtOTTFGT2YxdGMweGZqSlR0aURPVUNDZnV1ZV83TzR4NDExNFZvTXlYUE9FTENDdHltcHo?oc=5",
+        "published": "Wed, 16 Dec 2026 15:26:26 GMT"
       },
       {
         "title": "Daily: Market outlook remains constructive despite Fed, AI jitters - UBS",
@@ -45,19 +45,24 @@
     ],
     "crypto": [
       {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC cools after 6% bounce while ETH, XRP consolidate - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
-        "published": "Wed, 23 Dec 2026 03:23:49 GMT"
+        "title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVzk5TnhJdVB1bVNoSlNSSFZtRzlnY0x1b0EtM1d4M0c3ZFRHeFR6VjQyeFU3UUpNSWM4Rzdkc2dkaUJacHlaRkljNDA5dXU0dGhFazYwamFrNkJzUGJOVUs2MURnaWtYRVRVZHFES0RmQVgyNEVwN1I3eDZ6MzF4WlRYMlFLNkt5MUxUTk82ay1BVzJqWmF4OWptQ2VBWDFvSXljN0JqMXJjeV9r?oc=5",
+        "published": "Thu, 24 Dec 2026 01:46:30 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
-        "published": "Wed, 23 Dec 2026 02:03:39 GMT"
+        "title": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hpYlU5SDVORy1rZzJEQ2ZhdUFwOXNVcEtLU1JpZEo5T0VoOHB3azd1NWRkT2VoUEhtVEx3a3UwdjBXY29aSzVuQWx2OFBhS1A0cjlMYnVoLXFsNGFlMDNMQjVMLVZUMDByU2RVZW91MG5RSkFuX2NhcHctRGxtZDV4bzRKd1hCSE1LTktUWW1iUkI0ODRpMkI3UEczc1Jma0FyaGl3cm1XQUI4RjRPZEVUaldLUGtIZEdXZ2o4a18?oc=5",
+        "published": "Wed, 23 Dec 2026 23:47:00 GMT"
       },
       {
         "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2gzOU1WZGNKRUtIWDlGd1ZqczNUdUM4dWVfMkg3NjFjVkFZMGtqQ21JZ3FIczRKdjdCY29qNW9HX0oyTm9yR0FROWF5enBsaGlBMVdCOV91UV9QUmROeGRFdmtTVnI4SVREa090aHVjU0hSRjhjaTZCUVU4Z2VPcWNObkFGR2txb2FvUW5EaFQ3VE1paTVmRjVpajg5VjYzZjBGaHNySy11a1BPUDJV?oc=5",
         "published": "Tue, 22 Dec 2026 11:26:00 GMT"
+      },
+      {
+        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC cools after 6% bounce while ETH, XRP consolidate - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
+        "published": "Wed, 23 Dec 2026 03:23:49 GMT"
       },
       {
         "title": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027 - Investing.com",
@@ -70,14 +75,9 @@
         "published": "Wed, 23 Dec 2026 07:58:42 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
-        "published": "Wed, 23 Dec 2026 02:03:00 GMT"
-      },
-      {
-        "title": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXpkLVRLaWlJWWI5RHI5V19ocmVYNEVKRy1lcVB6eWpHT3BhMHkyTXVORUR5Vm5iUDU1TWR2Sm9wNzFDWV9iN0JwMG95VktyYlAxUzNXVXJKS0hZOGVKY1d5bk8zUjU2Q0Y5UWZnTURoYTh6ZHJ2TVlVRDkxNTlUR0lYMVp3Y3NsQUtLN2tRRlRqdlRNQXZ4OUJiOVRDWUxFOVFVLVF0VC1kOFdOdzBzU25Fa3VxREdkaUREdzBfdmxjUQ?oc=5",
-        "published": "Wed, 23 Dec 2026 21:37:00 GMT"
+        "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3VLbEVHOFhLZHdpQ1UtMnczYjFqYnZLeWNXc3NDZU9ad3dSdnFXU29sUEdBZjllMmpGb21FRTRiNGxVMUpGVTVzUTl0bzlPSV9tOW96ZTA5RHFGbU05VzcyMGNlbHlYNlEwZUU1NDRPLWZkSndyX0RaSktpQWxrTTNQcE1BXzh6alM2UnRabkJWRzRiOVliSDV5RTQ4WWNsYzRaNmc2Z3RqUG1oaGVrYmNIOXVnZjdYY1F6WEN1QjNwTGpYSVFCR2Jmc05RVDE4?oc=5",
+        "published": "Tue, 22 Dec 2026 11:06:01 GMT"
       },
       {
         "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin - BeInCrypto",
