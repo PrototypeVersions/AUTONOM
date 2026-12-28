@@ -1,11 +1,9 @@
 {
   "market": {
-    "status": "degraded",
-    "last_success_at": "2026-12-25T19:38:37.865556+00:00",
-    "last_attempt_at": "2026-12-28T09:51:15.165286+00:00",
-    "errors": [
-      "Stock reference quote delayed: SPY 2026-12-24, expected session 2026-12-25; possible exchange holiday/provider lag."
-    ]
+    "status": "ok",
+    "last_success_at": "2026-12-28T21:30:41.077996+00:00",
+    "last_attempt_at": "2026-12-28T21:30:41.077996+00:00",
+    "errors": []
   },
   "agent": {
     "connected": false,

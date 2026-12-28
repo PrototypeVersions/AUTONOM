@@ -1,7 +1,17 @@
 {
-  "as_of": "2026-12-28T09:51:15.165286+00:00",
+  "as_of": "2026-12-28T21:30:41.077996+00:00",
   "items": {
     "stocks": [
+      {
+        "title": "US Stocks Rode an Earnings Boom in 2026. What’s Next? - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
+        "published": "Mon, 28 Dec 2026 11:00:00 GMT"
+      },
+      {
+        "title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027 - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5",
+        "published": "Mon, 28 Dec 2026 17:53:00 GMT"
+      },
       {
         "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
@@ -31,19 +41,24 @@
         "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
         "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate - Goldman Sachs",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXJSam1KZ1d3Z2dsQlhYa19WRE9PWURGWEg4TDhsUXc4dmRmYzRPUTd1ZXZ6ZFA4dWVpMWxqSnBIOGZuRjVmOGY0VVk5a0xjVkgyVkRwWUtxbkdLRWhMTksxNW40VUp5aHdmNVlDN0hUWEFrQnJrRXZNSHVLazAzQTlmT0JqTmIzTndlNXhUYXJSSzFKZHZKQUFtU1FsNDBqYWZqMzQzVHEwUTNuOWc?oc=5",
-        "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "U.S. Earnings Are Exceptional. Stocks Are Playing Catch-Up - J.P. Morgan",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhLYk9NYm10UElPSUlfcEdVMzNGNTRIMmc2ZFVnMjI2UHI0ZjJoSm5EbWZ2VERpZm9Sajh1d2JSVTBFbVRXX3YyQjRYR21uQm8ta1VsdVoxN2g1Z2JkWDNlZF9Zekt1UFdudENKNVl3ZkEyZTJFRk9vM3M0RnptVmp5dmVGOHc5d3VmcnRSdkQtaTI1c0NYRmVyWWlnZUtYcmNMMzBqejBrUVR2NnVCSVI3ZkNxUGU3TEYzRHJCMkFxRzY4elEyUGJfSUJ5N0E?oc=5",
-        "published": "Fri, 28 Aug 2026 07:00:00 GMT"
       }
     ],
     "crypto": [
+      {
+        "title": "TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUnRFT09ZcjhkcFRrRHpTRDIyVTJxVENNQzRoTEJ3Mm5rb2p6ZW5ZSjY2ckEzSW5tZVZ2cjB2bkJpaUZYamdqUU5HbTZ4NDdpRE5RdjZGaVh0M0ZTeTRfOGdjUm04RFpXWVFVeDl4QXhaNHFSa05QMDR0UlZick1sckFIcGZTWUtjbUg0VXRHb01MMnlxYkNhN216WFNuNlpKcW5QX1RKajkzTktDOXdHTDhMSHJLYmpITHc1dll0c040dHZmRXBGeTBUVWFKY0VITDBvS2NzMmZweVgxZDVZbWU4VDU3dlVWelN3MGxsM2Y?oc=5",
+        "published": "Mon, 28 Dec 2026 18:58:00 GMT"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYUtzQmVkZ2JURTlpMHo1NVM3aUo1UFFfelNweUVkbVNaWkdwTGpaT3pMMTdRYjF3dEo3UDBuNmtDS09kSUhEOG1mOFJOaGxjR0VqMlVxUUJoTjEtRDZtZWlIYUVtMGFHX0ZuZzg1a0lmNXU0VkNnYjQyOGFVQ2VpcVFHWnFkekdla2ZUZE1HZlNZU21nZW5UVktmdEdGNFdLWUN3RXJwNE1HTmRXR3N5NVJsbGRrZXFzTTB6dEdUajdkTmhyNkhYZC1FdFpoejBKYldfVWlvbUVybk52bGJlT2hUWjVSVjZEMXYtU1Vac1RLRXBBRUxJMlc3NXFDQVBiNW1vOA?oc=5",
+        "published": "Thu, 24 Dec 2026 22:21:22 GMT"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmo5UVZhbmhoLXpjVWhPNUdsYXhUWHI3SEhiSG5ralBHMHYxZVI0LV81dExKRXQyQ1d4MDFuRldpV1Q5bXFBcUVZNHAxTTBCVWFhQ19qUl9KdXl4aEFjMWFNUVpPT1gwRUlYc1NzdVo2eldjb0JoOXZaUHVKNWQzQkFxLXk2OGJFb0QxNHJsWHJOMkFHeXc?oc=5",
+        "published": "Thu, 24 Dec 2026 22:41:22 GMT"
+      },
       {
         "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlJIdlNrV21iRDBNZEVXVmpWZlRwMVBtWGlfNXBRdm5lTFc5a3FHaXpJN2VsUElHSUo5SHM3OE51ekVQV1VhNVVUdjYtaTdHZmlUUGZpUmZnRE9zWGdOLUQ2RXQ2bHlSdlJqZ1NfU3J5ZGxiMUNxZ0o2dklHZ2Q0bmlTRnYyTVROOVlzRjlvUF9GMmFsaEdpb2NGVC1rOE13N2w5cmFpek5zY21wdlR5SHJDTUx2UWhJaEJyaXhR?oc=5",
@@ -52,17 +67,12 @@
       {
         "title": "Bitcoin, Ethereum and XRP Price Prediction for 2027 - Coinpedia",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEp0UHdXSTFhVm5QdHF0ekVCVjlHd2VQM05HNHM1VXNndVZjSXJWZ1h0YUwwNExxeGdUY0I4YXl2TnNGSm0zaUxtWFNQOUphUFFxMHRPNG1GMGtHNnBKS0pIeDVSX2tGc1M1Q21uR1pHdmNWcjY0a28waGZjaEdrUk5nM0bSAYoBQVVfeXFMTzE2ZmxERHNiVXoyN0xER3I0TkhDd3dWYy1GcVdfem1fWDd3V0pPNjY1WGdiQVY3OUJDSzdZMlJIMUVOalVSdkhEb1BRNjlxdVFmYmpJOG1VTXQ0alJNbzAxbVlnX3NLdk9HWnlwbEFNTGFURTJZYWhTUV9aQmFjN2tXOGV4Vm1US1B3?oc=5",
-        "published": "Mon, 28 Dec 2026 07:47:24 GMT"
+        "published": "Mon, 28 Dec 2026 10:37:33 GMT"
       },
       {
-        "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmo5UVZhbmhoLXpjVWhPNUdsYXhUWHI3SEhiSG5ralBHMHYxZVI0LV81dExKRXQyQ1d4MDFuRldpV1Q5bXFBcUVZNHAxTTBCVWFhQ19qUl9KdXl4aEFjMWFNUVpPT1gwRUlYc1NzdVo2eldjb0JoOXZaUHVKNWQzQkFxLXk2OGJFb0QxNHJsWHJOMkFHeXc?oc=5",
-        "published": "Thu, 24 Dec 2026 22:41:22 GMT"
-      },
-      {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0VMenJIeEZVd1lzNkw2U2dRTTQwelc5TG5iTE13alRQRmZzdmNwc3dRWllUNUhRSm10M1hFTjl4ZnJhTWNXbFdYYWRFZDhIZ0JiQWduV1AxRmJYdVlLNVFjOVFrZUFDdkdmMWxrN2QtT0NncTNnRkJ1T243cktEbzE4aHoxdXV5Wlp6M3NxVDJDaTB5akJYS2ZVbzE1ZHZxX0hMeXFIMkhfcHl6?oc=5",
-        "published": "Mon, 28 Dec 2026 02:17:23 GMT"
+        "title": "XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmFFTUNVS1dGazRuNGVaWllHeVhQOExhdTQ4aFBUWmNSZm1qcTFiZjlUdFE4SFhyMTZRTENGcWtJSUVFOXBDNUZwdndIc1ZpZWNYV29sTW5OQW9kYXNXUHNtMm1lLThObkFfVHlHWFc5cUtpTFd3eXd0YkxCSEpwdEdZV3dpY2psNXN6NE5ZUWpJajlsUk9VVkN4NlhGLWFNOXB3?oc=5",
+        "published": "Mon, 28 Dec 2026 17:02:08 GMT"
       },
       {
         "title": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - Webull",
@@ -70,19 +80,9 @@
         "published": "Fri, 25 Dec 2026 16:56:16 GMT"
       },
       {
-        "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5",
-        "published": "Sun, 27 Dec 2026 13:01:00 GMT"
-      },
-      {
-        "title": "Bitcoin falls below $48,100 amid broader crypto market downturn on December 28, 2026 - UkrMedia News",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiclpCNThST2Zua3J1YWk4RUQ1TWxHNEZCVjI3eFBIV0tHNzRZOG12Rm5adi1PS3ptZHhXc0NFN0JPMHR6MzdLSHlPV3NhdXhYdnBzcUlabm5NVzgwakhncU5Bb2pEaXZpb0o2c2FyaXN6Sl9C?oc=5",
-        "published": "Mon, 28 Dec 2026 08:54:42 GMT"
-      },
-      {
-        "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC Consolidation Before the Next Bull Market - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTFpzd2FCNzRXcl9BYjdWSTg5U0lSU0w3Q2tnWHhqRXNiNE5jeUY5STItcERxblNxaGctWGRTOHVIdnNjblRIb1J4N2VtTi1aWXg4Ukpobk5oTGxCWWFwMVBaRkh2Qzh2alE2ZmVaRnpKMGRXNmVjYVo4Qkx6SkthT0JDUGNDd09TT1dmNENjQkNvVi00eWxhSGNGTHotWGEwNGdhX0Z0R1FXVXVCVkFiWnRMU0puRDcza1k1Q1piQVJfVFhQa0h3Q2J4UkRFb3hRcFFocWdMMFk0Qk5nZlhDdEZTZ0dDWEEwb3d3cEl3XzRGdVJDamQyazJjdTFBT3cxT0U0RnRoUkV1Zm9nSHpOOUhXT3ZCZm1FR3Y4VDdXOXZLYmZKZlE?oc=5",
-        "published": "Mon, 28 Dec 2026 02:17:23 GMT"
+        "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5",
+        "published": "Mon, 28 Dec 2026 10:33:05 GMT"
       }
     ]
   }
