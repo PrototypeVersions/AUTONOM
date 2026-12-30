@@ -1598,5 +1598,22 @@
     "risk_notes": "$50 exceeds $10 minimum, below 35% cap (~$348), one asset, sufficient cash, no pending orders. Estimated fee $0.05 plus slippage $0.025; future eligible open governs. 10% decline on ~$54.77 exposure costs ~$5.48. Holiday liquidity, dollar strength, geopolitical and wallet-transfer supply risk; ETF estimates may revise. Cash alternative avoids downside but risks missing recovery. Paper only; no fill claimed.",
     "title": "BUY BTC",
     "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
+  },
+  {
+    "type": "fill",
+    "at": "2026-12-30T02:54:55.615897+00:00",
+    "id": "crypto_20261228_autonom-fill",
+    "decision_id": "crypto_20261228_autonom",
+    "portfolio": "crypto",
+    "action": "BUY",
+    "symbol": "BTC",
+    "quantity": 0.0010206372,
+    "price": 48989.00226,
+    "reference_open": 48964.52,
+    "fee": 0.05,
+    "bar_date": "2026-12-29",
+    "model": "AUTONOM engine",
+    "title": "BUY BTC paper fill",
+    "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
   }
 ]
