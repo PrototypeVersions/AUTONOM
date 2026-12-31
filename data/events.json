@@ -1615,5 +1615,28 @@
     "model": "AUTONOM engine",
     "title": "BUY BTC paper fill",
     "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+  },
+  {
+    "type": "decision",
+    "at": "2026-12-31T13:28:33.053158+00:00",
+    "id": "stock_20261231_autonom",
+    "portfolio": "stocks",
+    "action": "SELL",
+    "symbol": "SPY",
+    "amount_usd": 75.0,
+    "decision_at_utc": "2026-12-31T13:27:30+00:00",
+    "model": "OpenAI GPT-6.2 (ChatGPT)",
+    "thesis": "Strategy v1, Nov 11. Reduce SPY by $75, retaining roughly $25 exposure rather than exiting completely. December 18 filled BUY explicitly calls for reconsideration on two joint declining completed sessions in SPY/RSP/IWM with renewed yield pressure. Dec 28/29/30 closes respectively SPY 738.58/736.27/729.61, RSP 217.72/217.38/215.38, IWM 267.21/266.58/262.45 (Yahoo historical data). SPY remains above 688.57 but the second condition is now met: Dec 31 Barron's premarket report puts 10-year yield at 5.135%, versus Dec 30 WSJ reported 5.055%; Fed minutes reinforce tightening risk. AP reports broad Dec 30 losses, Russell 2000 -1.5%, S&P -0.8%. Futures down about 0.5% at 7:36 ET per Yahoo, not executable quotes. Collector Dec 31 09:28 UTC completed Dec 30 closes: QQQ 669.63, AAPL 339.98, AMZN 271.84, GOOGL 282.05, MSFT 462.17, NVDA 136.67, TSLA 387.54, XLE 62.67, XLV 180.70, SGOV 100.40. All except MSFT and flat SGOV declined from their session opens; XLE relatively resilient but oil shock is not sufficient independent sector thesis. RSP reduces concentration but also declining; IWM rate sensitive; QQQ and single names concentrate tech risk; XLV lacks stronger thesis; SGOV distributions unmodeled. No untracked candidate. Cash alternative preferred for majority of assets; keeping existing full stake or adding $75 broad exposure (about 17.6% total) is affordable but inconsistent with renewed breadth/rate warning. Retain residual diversified participation because absolute price threshold has not broken and year-end liquidity can distort signals. Original November/December earlier thesis already reduced Dec 10; latest Dec 18 $75 buy filled at 717.32845569, now reconsidered on explicit condition. Cash 894.455, 0.13705547365 SPY shares, marked equity 994.45, benchmark 951.49, no pending orders. State and events show no today's ID; matching inbox 404. November already reviewed; December not yet complete. No strategy revision. Reassess Jan 4 completed session and Jan 8 jobs data; consider rebuilding if SPY/RSP/IWM recover together and yields stabilize, reconsider residual if SPY closes below 688.57. Benchmark advantage primarily cash exposure, not proven skill.",
+    "sources": [
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/market.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/state.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/agent-stocks.json",
+      "https://github.com/PrototypeVersions/AUTONOM/blob/main/data/events.json",
+      "https://finance.yahoo.com/quote/SPY/history/?p=SPY",
+      "https://finance.yahoo.com/quote/RSP/history/?p=RSP"
+    ],
+    "risk_notes": "$75 sale above $10 minimum and below marked holding value near $100; estimated fee $0.075 plus slippage $0.0375; residual roughly 2.5% of equity at current marks, actual future eligible open may differ. Hypothetical $75 buy below 35% cap, ample cash, one position. Gap, holiday liquidity, rate and missed rebound risks; no fill claimed. Paper only.",
+    "title": "SELL SPY",
+    "note": "First observed by AUTONOM engine; model identity comes from submitted metadata and is not cryptographically verified."
   }
 ]
