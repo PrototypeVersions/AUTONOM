@@ -1,139 +1,139 @@
 {
-  "as_of": "2026-12-30T20:36:49.851185+00:00",
+  "as_of": "2026-12-31T02:55:55.131891+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
-        "date": "2026-12-29",
-        "open": 344.30999756,
-        "close": 343.3999939,
+        "date": "2026-12-30",
+        "open": 342.27999878,
+        "close": 339.98001099,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "AMZN": {
-        "date": "2026-12-29",
-        "open": 273.29000854,
-        "close": 273.98999023,
+        "date": "2026-12-30",
+        "open": 274.48001099,
+        "close": 271.83999634,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "GOOGL": {
-        "date": "2026-12-29",
-        "open": 289.36999512,
-        "close": 285.54998779,
+        "date": "2026-12-30",
+        "open": 284.98001099,
+        "close": 282.04998779,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "MSFT": {
-        "date": "2026-12-29",
-        "open": 465.29998779,
-        "close": 461.83999634,
+        "date": "2026-12-30",
+        "open": 460.44000244,
+        "close": 462.17001343,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "NVDA": {
-        "date": "2026-12-29",
-        "open": 141.86000061,
-        "close": 140.11000061,
+        "date": "2026-12-30",
+        "open": 140.38000488,
+        "close": 136.66999817,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "QQQ": {
-        "date": "2026-12-29",
-        "open": 676.4699707,
-        "close": 674.7199707,
+        "date": "2026-12-30",
+        "open": 676.36999512,
+        "close": 669.63000488,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "SPY": {
-        "date": "2026-12-29",
-        "open": 737.66998291,
-        "close": 736.27001953,
+        "date": "2026-12-30",
+        "open": 736.41998291,
+        "close": 729.60998535,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "TSLA": {
-        "date": "2026-12-29",
-        "open": 385.58999634,
-        "close": 384.23999023,
+        "date": "2026-12-30",
+        "open": 388.0,
+        "close": 387.54000854,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "IWM": {
-        "date": "2026-12-29",
-        "open": 266.82998657,
-        "close": 266.57998657,
+        "date": "2026-12-30",
+        "open": 266.70999146,
+        "close": 262.45001221,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "RSP": {
-        "date": "2026-12-29",
-        "open": 217.61999512,
-        "close": 217.38000488,
+        "date": "2026-12-30",
+        "open": 217.30000305,
+        "close": 215.38000488,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "SGOV": {
-        "date": "2026-12-29",
-        "open": 100.38999939,
-        "close": 100.38999939,
+        "date": "2026-12-30",
+        "open": 100.40000153,
+        "close": 100.40000153,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "XLE": {
-        "date": "2026-12-29",
-        "open": 62.58000183,
-        "close": 63.11000061,
+        "date": "2026-12-30",
+        "open": 62.77000046,
+        "close": 62.66999817,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       },
       "XLV": {
-        "date": "2026-12-29",
-        "open": 181.19000244,
-        "close": 181.71000671,
+        "date": "2026-12-30",
+        "open": 181.67999268,
+        "close": 180.69999695,
         "source": "Yahoo daily chart",
-        "bar_start_utc": "2026-12-29T14:30:00+00:00"
+        "bar_start_utc": "2026-12-30T14:30:00+00:00"
       }
     },
     "crypto": {
       "ADA": {
-        "date": "2026-12-29",
-        "open": 0.12343,
-        "close": 0.12262,
+        "date": "2026-12-30",
+        "open": 0.12264,
+        "close": 0.12639,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-29T00:00:00+00:00"
+        "bar_start_utc": "2026-12-30T00:00:00+00:00"
       },
       "BTC": {
-        "date": "2026-12-29",
-        "open": 48964.52,
-        "close": 48029.25,
+        "date": "2026-12-30",
+        "open": 48029.25,
+        "close": 49949.03,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-29T00:00:00+00:00",
+        "bar_start_utc": "2026-12-30T00:00:00+00:00",
         "trend": {
-          "sma_20": 47070.418,
-          "sma_20_five_days_earlier": 46526.101,
-          "return_5d": -0.02342555
+          "sma_20": 47223.668,
+          "sma_20_five_days_earlier": 46868.692,
+          "return_5d": 0.00151885
         }
       },
       "ETH": {
-        "date": "2026-12-29",
-        "open": 1573.1,
-        "close": 1535.93,
+        "date": "2026-12-30",
+        "open": 1535.96,
+        "close": 1594.43,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-29T00:00:00+00:00"
+        "bar_start_utc": "2026-12-30T00:00:00+00:00"
       },
       "LINK": {
-        "date": "2026-12-29",
-        "open": 7.58,
-        "close": 7.4,
+        "date": "2026-12-30",
+        "open": 7.404,
+        "close": 7.626,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-29T00:00:00+00:00"
+        "bar_start_utc": "2026-12-30T00:00:00+00:00"
       },
       "SOL": {
-        "date": "2026-12-29",
-        "open": 60.05,
-        "close": 59.29,
+        "date": "2026-12-30",
+        "open": 59.3,
+        "close": 60.34,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-29T00:00:00+00:00"
+        "bar_start_utc": "2026-12-30T00:00:00+00:00"
       }
     }
   }
