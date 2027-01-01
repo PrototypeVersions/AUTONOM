@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T03:53:31.886495+00:00",
+  "as_of": "2027-01-01T09:48:55.052624+00:00",
   "recent_decisions": [
     {
       "type": "decision",
@@ -145,48 +145,93 @@
     }
   },
   "prior_month": {
-    "month": "2026-11",
+    "month": "2026-12",
     "decision_ids": [
-      "crypto_20261106_223441_gpt6_hold",
-      "crypto_20261107_223208_gpt6_hold",
-      "crypto_20261108_222814_gpt6_hold",
-      "crypto_20261109_222926_gpt6_hold",
-      "crypto_20261110_223036_gpt6_hold",
-      "crypto_20261111_222547_gpt6_hold",
-      "crypto_20261112_autonom",
-      "crypto_20261113_autonom",
-      "crypto_20261114_autonom",
-      "crypto_20261115_autonom",
-      "crypto_20261116_autonom",
-      "crypto_20261117_autonom",
-      "crypto_20261118_autonom",
-      "crypto_20261119_autonom",
-      "crypto_20261120_autonom",
-      "crypto_20261121_autonom",
-      "crypto_20261122_autonom",
-      "crypto_20261123_autonom",
-      "crypto_20261124_autonom",
-      "crypto_20261125_autonom",
-      "crypto_20261126_autonom",
-      "crypto_20261127_autonom",
-      "crypto_20261128_autonom",
-      "crypto_20261129_autonom",
-      "crypto_20261130_autonom"
+      "crypto_20261201_autonom",
+      "crypto_20261202_autonom",
+      "crypto_20261203_autonom",
+      "crypto_20261204_autonom",
+      "crypto_20261205_autonom",
+      "crypto_20261206_autonom",
+      "crypto_20261207_autonom",
+      "crypto_20261209_autonom",
+      "crypto_20261211_autonom",
+      "crypto_20261213_autonom",
+      "crypto_20261214_autonom",
+      "crypto_20261215_autonom",
+      "crypto_20261216_autonom",
+      "crypto_20261217_autonom",
+      "crypto_20261220_autonom",
+      "crypto_20261223_autonom",
+      "crypto_20261228_autonom",
+      "crypto_20261231_autonom"
     ],
-    "fills": [],
+    "fills": [
+      {
+        "type": "fill",
+        "at": "2026-12-11T04:25:14.770192+00:00",
+        "id": "crypto_20261209_autonom-fill",
+        "decision_id": "crypto_20261209_autonom",
+        "portfolio": "crypto",
+        "action": "BUY",
+        "symbol": "BTC",
+        "quantity": 0.000990836,
+        "price": 50462.43861,
+        "reference_open": 50437.22,
+        "fee": 0.05,
+        "bar_date": "2026-12-10",
+        "model": "AUTONOM engine",
+        "title": "BUY BTC paper fill",
+        "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+      },
+      {
+        "type": "fill",
+        "at": "2026-12-19T01:30:36.369581+00:00",
+        "id": "crypto_20261217_autonom-fill",
+        "decision_id": "crypto_20261217_autonom",
+        "portfolio": "crypto",
+        "action": "SELL",
+        "symbol": "BTC",
+        "quantity": 0.0008938854,
+        "price": 44748.464575,
+        "reference_open": 44770.85,
+        "fee": 0.04,
+        "bar_date": "2026-12-18",
+        "model": "AUTONOM engine",
+        "title": "SELL BTC paper fill",
+        "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+      },
+      {
+        "type": "fill",
+        "at": "2026-12-30T02:54:55.615897+00:00",
+        "id": "crypto_20261228_autonom-fill",
+        "decision_id": "crypto_20261228_autonom",
+        "portfolio": "crypto",
+        "action": "BUY",
+        "symbol": "BTC",
+        "quantity": 0.0010206372,
+        "price": 48989.00226,
+        "reference_open": 48964.52,
+        "fee": 0.05,
+        "bar_date": "2026-12-29",
+        "model": "AUTONOM engine",
+        "title": "BUY BTC paper fill",
+        "note": "Filled at next eligible daily open reference price with modeled slippage and fee; not an executable broker fill."
+      }
+    ],
     "start_mark": {
-      "date": "2026-11-05",
-      "equity": 1000.0,
-      "benchmark": 1000.0,
-      "cash": 1000.0
-    },
-    "end_mark": {
       "date": "2026-11-30",
       "equity": 1000.0,
       "benchmark": 783.733536,
       "cash": 1000.0
     },
-    "valuations": 26,
-    "mean_cash_fraction": 1.0
+    "end_mark": {
+      "date": "2026-12-31",
+      "equity": 994.974692,
+      "benchmark": 649.155854,
+      "cash": 939.86
+    },
+    "valuations": 31,
+    "mean_cash_fraction": 0.981204
   }
 }
