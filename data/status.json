@@ -1,25 +1,9 @@
 {
   "market": {
-    "status": "degraded",
-    "last_success_at": "2027-01-01T03:53:31.886495+00:00",
-    "last_attempt_at": "2027-01-01T09:48:55.052624+00:00",
-    "errors": [
-      "stocks/AAPL: HTTP Error 429: Too Many Requests",
-      "stocks/AMZN: HTTP Error 429: Too Many Requests",
-      "stocks/GOOGL: HTTP Error 429: Too Many Requests",
-      "stocks/IWM: HTTP Error 429: Too Many Requests",
-      "stocks/MSFT: HTTP Error 429: Too Many Requests",
-      "stocks/NVDA: HTTP Error 429: Too Many Requests",
-      "stocks/QQQ: HTTP Error 429: Too Many Requests",
-      "stocks/RSP: HTTP Error 429: Too Many Requests",
-      "stocks/SGOV: HTTP Error 429: Too Many Requests",
-      "stocks/SPY: HTTP Error 429: Too Many Requests",
-      "stocks/TSLA: HTTP Error 429: Too Many Requests",
-      "stocks/XLE: HTTP Error 429: Too Many Requests",
-      "stocks/XLV: HTTP Error 429: Too Many Requests",
-      "news/stocks: HTTP Error 503: Service Unavailable",
-      "news/crypto: HTTP Error 503: Service Unavailable"
-    ]
+    "status": "ok",
+    "last_success_at": "2027-01-01T18:52:13.449990+00:00",
+    "last_attempt_at": "2027-01-01T18:52:13.449990+00:00",
+    "errors": []
   },
   "agent": {
     "connected": false,
