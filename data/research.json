@@ -1,16 +1,11 @@
 {
-  "as_of": "2026-12-31T22:27:47.617629+00:00",
+  "as_of": "2027-01-01T03:01:27.710911+00:00",
   "items": {
     "stocks": [
       {
         "title": "U.S. Earnings Are Exceptional. Stocks Are Playing Catch-Up - J.P. Morgan",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmhLYk9NYm10UElPSUlfcEdVMzNGNTRIMmc2ZFVnMjI2UHI0ZjJoSm5EbWZ2VERpZm9Sajh1d2JSVTBFbVRXX3YyQjRYR21uQm8ta1VsdVoxN2g1Z2JkWDNlZF9Zekt1UFdudENKNVl3ZkEyZTJFRk9vM3M0RnptVmp5dmVGOHc5d3VmcnRSdkQtaTI1c0NYRmVyWWlnZUtYcmNMMzBqejBrUVR2NnVCSVI3ZkNxUGU3TEYzRHJCMkFxRzY4elEyUGJfSUJ5N0E?oc=5",
         "published": "Fri, 28 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
-        "published": "Sat, 26 Dec 2026 05:17:29 GMT"
       },
       {
         "title": "Labor’s Falling Share of Income Is Increasing the Economy’s Fragility - Council on Foreign Relations",
@@ -28,31 +23,36 @@
         "published": "Thu, 19 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
+        "published": "Sat, 26 Dec 2026 05:17:29 GMT"
+      },
+      {
         "title": "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
         "published": "Wed, 18 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "2027 economic and market outlook - Fidelity Investments",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-        "published": "Wed, 25 Nov 2026 15:35:19 GMT"
-      },
-      {
         "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
         "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "2027 economic and market outlook - Fidelity Investments",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+        "published": "Wed, 25 Nov 2026 15:35:19 GMT"
       }
     ],
     "crypto": [
       {
+        "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmtib2ZsTE9LM3o4YWNmZXNtd2JTMDdaSG02em9wWTlsMHRZVnI3cnJ3cnFGNEJaZU52UEFWLVZfTDQ4SEduTkRXM0pwTWIzNzNBV3V3XzQwaW1SRlNUaGg2MGs4WjZTOWdodHVNdzkxbk5KQ2JOR21nc0Q5WG5TZURKNTlhRC1SS1NQSERSa0lUMFY0c1NzQnRPd19LYnRvaWk3YlpLSmZSWmhid1JFbjBlajcwLUU?oc=5",
+        "published": "Thu, 31 Dec 2026 22:14:00 GMT"
+      },
+      {
         "title": "What Could $10,000 in XRP or Ethereum Be Worth by 2029? - 24/7 Wall St.",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGcxVXFyZEI5SGU0RGE4ZnR6cmt4ZGZsTGFDc2o0c3ZVY0Z6Uy1QX3c5LTVZZ28yX01YTXAxR3k1ZmtaeXp4Q1BZS0JISk5WUlZGdHh1d2NqVVIzb01qTFpWT0ttWXBKTXVMRm93WV9XdTZ3emptSzNUTmtBVE9IaXBCdS1CeVhqak04ZW0yQnZIYzlaMGxDMmVIRUdydkdQcGl4Y3NNZF9UNnItR3VHRQ?oc=5",
         "published": "Thu, 31 Dec 2026 21:27:00 GMT"
-      },
-      {
-        "title": "Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2UtOXVTV01HWjdaYjBreVdsWUp4blBfLUhVRWp4U1BDdzhDQ3hhTkRid0k4QVlkMURDUzVuQVRFZDc0SkN5aUpzOGZ5RldLak1Zd01pR0ZIWDNScXhHVHVmc2JpTGNJMkNwWWtDenFxa2xlU3Y3YTc0NDFiNWtNXzI2MWRxR2hLN0ZNcnlOdE1lWFNYallB?oc=5",
-        "published": "Tue, 29 Dec 2026 13:47:16 GMT"
       },
       {
         "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - The Motley Fool",
@@ -60,9 +60,9 @@
         "published": "Thu, 31 Dec 2026 21:54:04 GMT"
       },
       {
-        "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlJIdlNrV21iRDBNZEVXVmpWZlRwMVBtWGlfNXBRdm5lTFc5a3FHaXpJN2VsUElHSUo5SHM3OE51ekVQV1VhNVVUdjYtaTdHZmlUUGZpUmZnRE9zWGdOLUQ2RXQ2bHlSdlJqZ1NfU3J5ZGxiMUNxZ0o2dklHZ2Q0bmlTRnYyTVROOVlzRjlvUF9GMmFsaEdpb2NGVC1rOE13N2w5cmFpek5zY21wdlR5SHJDTUx2UWhJaEJyaXhR?oc=5",
-        "published": "Sun, 27 Dec 2026 22:07:00 GMT"
+        "title": "Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2UtOXVTV01HWjdaYjBreVdsWUp4blBfLUhVRWp4U1BDdzhDQ3hhTkRid0k4QVlkMURDUzVuQVRFZDc0SkN5aUpzOGZ5RldLak1Zd01pR0ZIWDNScXhHVHVmc2JpTGNJMkNwWWtDenFxa2xlU3Y3YTc0NDFiNWtNXzI2MWRxR2hLN0ZNcnlOdE1lWFNYallB?oc=5",
+        "published": "Tue, 29 Dec 2026 13:47:16 GMT"
       },
       {
         "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -70,19 +70,19 @@
         "published": "Thu, 31 Dec 2026 10:53:29 GMT"
       },
       {
-        "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVjhmcXZwOU9KTlFKSDlmdW5LcmtueDlOZjRkS01HWG1DSnZzakdCeXc4aGNYNjhxSDJiOHlCd2pIRG45STRnMHFZLVRMc3lTcV94X0lSVHhyRUhvLWY0OFBidTZubV9WcFdZcWRYNW80ZGEzQW1FVmZUemRIN3NzWmxGNktLWXllSlBfZUg0WHppQjk3WF9lMnV5cW9GeEQ5LTd2d29pZGRQNGNG?oc=5",
-        "published": "Thu, 31 Dec 2026 01:54:07 GMT"
-      },
-      {
-        "title": "Yearender 2026: Crypto market cap falls 38% to $1.83 trillion; Bitcoin, Ethereum lose over 40% - Fortune India",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMDlvOHZaQ3BMV2xpbFkzdWpBMDZlVkQwLUN5aXc5aGVQSmY4b3MtS1JWdVBQTG05R1pGUUpia3JvaWcwSVdwWTlKWVJzQkpWcDF2R09yYUliUkFLUUtuNTZmT3JjSmJIU1FwUFhzclNhcWVKNW9qVHBndXdxaHM2ODZtLWxkejk0cmRYUlZDRExQLVY1UzNSN0dlVzB0U01hWHZhaExMRFR4TmFsb3RIb2hGeHFxTzVkbFFNN3g0NHVNSldYODdNdjFfRnBRZW1vX2dfU2lLS3BtdTk4M0s00gHsAUFVX3lxTE5MVzdpMlMyc29hQVJkVDluT2tFZzRCQ2RkV1Iwd21RNk5uaGFtVXVnR0FPNmcwV0FnNG15bmV5TjZYQ29Xd015QWNsQ2ZFMUJ2M09qS0U3eHktNW81bkh0eU9OTEh1ZTZBX2sxVkJTWnlSbEtOeFNHSVVWOVVjN002U1RjNjh6TU5IOVJjVi1Kajh1ZnplWGRabHhMUm9EanhzU2lzMDc1a01jejJIX2lPWS13TE03aEVhMGFQWWlqWmJud3BYeE81cm1LYTllTmJiU1c1V0JHZ1E0ZzVOWGw2dEtxdnpOWkV6SkZS?oc=5",
-        "published": "Thu, 31 Dec 2026 07:06:14 GMT"
-      },
-      {
         "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2d6S24zSkFneW1Rek1HWlBjUjdZZ1BNZTVlbzFDeU0wTVNZcjR4b2RPTzZFRzhuU2wxM1huSmgzVklkUjBuZU9pNTdZNHlGT0ZXb2YyTVI2S1RpUi1wVmJOU2JQX1hpRW1WczVEdmd2cWlici1rTVc4cDJ3YThDSTZ6ZWtIRGN6a3ljV1dfNjcxN3hjQWc?oc=5",
         "published": "Mon, 28 Dec 2026 22:46:38 GMT"
+      },
+      {
+        "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
+        "published": "Mon, 28 Dec 2026 21:33:00 GMT"
+      },
+      {
+        "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdEpwckRrV3plNUdMMVNYS2NOYlRFMWFVYmZGTkF4VFhfNXMtU2Zab0NKVG1SVGt2Y0dTUXFBM0pxYUFYS2NTcGpnMEpNVVdrQTFZOFU3M2xuYWd2WGNQR0plQTZhWk1KN3RhcVVwWE9sUDN3cTdnX1VYWXFRSzVPMkljYXpLS3VxczRhMmJSWGZhcmZCUHBKWS1wOHZNVFprblJJMlcxdk10QkJKX2E1UmR4elhYRzh1SEdyMzZvanBhcmx3NDlKcThTU1R6UFNTVkZyX1lfUDlyWlQ3eXpYNnljYXVoQmNSaXJqWnpyVzBueFdpQm1JLWJSMEEwR2RzR0w4RU5WUQ?oc=5",
+        "published": "Mon, 28 Dec 2026 22:26:38 GMT"
       }
     ]
   }
