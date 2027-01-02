@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T21:12:32.366362+00:00",
+  "as_of": "2027-01-02T02:49:23.565356+00:00",
   "prices": {
     "stocks": {
       "AAPL": {
@@ -96,44 +96,44 @@
     },
     "crypto": {
       "ADA": {
-        "date": "2026-12-31",
-        "open": 0.12647,
-        "close": 0.12457,
+        "date": "2027-01-01",
+        "open": 0.12457,
+        "close": 0.12232,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-31T00:00:00+00:00"
+        "bar_start_utc": "2027-01-01T00:00:00+00:00"
       },
       "BTC": {
-        "date": "2026-12-31",
-        "open": 49950.12,
-        "close": 49315.76,
+        "date": "2027-01-01",
+        "open": 49315.77,
+        "close": 47320.01,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-31T00:00:00+00:00",
+        "bar_start_utc": "2027-01-01T00:00:00+00:00",
         "trend": {
-          "sma_20": 47342.73,
-          "sma_20_five_days_earlier": 47014.3595,
-          "return_5d": 0.00024136
+          "sma_20": 47328.406,
+          "sma_20_five_days_earlier": 47106.86,
+          "return_5d": -0.03916967
         }
       },
       "ETH": {
-        "date": "2026-12-31",
-        "open": 1594.43,
-        "close": 1597.38,
+        "date": "2027-01-01",
+        "open": 1597.13,
+        "close": 1548.18,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-31T00:00:00+00:00"
+        "bar_start_utc": "2027-01-01T00:00:00+00:00"
       },
       "LINK": {
-        "date": "2026-12-31",
-        "open": 7.629,
-        "close": 7.395,
+        "date": "2027-01-01",
+        "open": 7.397,
+        "close": 7.208,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-31T00:00:00+00:00"
+        "bar_start_utc": "2027-01-01T00:00:00+00:00"
       },
       "SOL": {
-        "date": "2026-12-31",
-        "open": 60.35,
-        "close": 59.72,
+        "date": "2027-01-01",
+        "open": 59.71,
+        "close": 58.56,
         "source": "Coinbase Exchange daily candle",
-        "bar_start_utc": "2026-12-31T00:00:00+00:00"
+        "bar_start_utc": "2027-01-01T00:00:00+00:00"
       }
     }
   }
